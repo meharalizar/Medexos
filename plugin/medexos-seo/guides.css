@@ -1,0 +1,4 @@
+.medexos-seo-flow { margin: 2rem 0; padding: 1.25rem; background: #eaf1fa; color: #18354a; border-radius: .75rem; }
+.medexos-seo-flow figcaption { font-weight: 700; margin-bottom: .75rem; }
+.medexos-seo-flow ol { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: .85rem; margin: 0; padding: 0; list-style-position: inside; }
+.medexos-seo-flow li { background: #fff; border-top: .25rem solid #07466b; padding: 1rem; border-radius: .4rem; }
