@@ -3,7 +3,7 @@
 /* 1. Split Hero */
 .hero {
 	display: grid;
-	grid-template-columns: 1fr 1fr;
+	grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
 	gap: 24px;
 	align-items: stretch;
 }
@@ -20,8 +20,8 @@
 }
 
 .hero-copy {
-	padding: clamp(36px, 5vw, 80px);
-	min-height: clamp(500px, 38vw, 640px);
+	padding: clamp(36px, 4.5vw, 72px);
+	min-height: clamp(480px, 35vw, 580px);
 	display: flex;
 	flex-direction: column;
 	justify-content: center;
@@ -39,7 +39,7 @@
 }
 
 .hero h1 {
-	font-size: clamp(2.75rem, 4.2vw, 4.5rem);
+	font-size: clamp(2.75rem, 4.1vw, 4.4rem);
 	font-weight: 700;
 	line-height: 1.08;
 	letter-spacing: -0.035em;
@@ -62,12 +62,12 @@
 }
 
 .hero-art {
-	min-height: clamp(500px, 38vw, 640px);
+	min-height: clamp(480px, 35vw, 580px);
 	background: var(--mx-white);
 	display: flex;
-	align-items: center;
+	align-items: stretch;
 	justify-content: center;
-	padding: clamp(16px, 2.5vw, 32px);
+	padding: 0;
 	box-shadow: var(--mx-shadow);
 }
 
@@ -75,8 +75,23 @@
 	display: block;
 	width: 100%;
 	height: 100%;
-	max-height: 580px;
-	object-fit: contain;
+	object-fit: cover;
+	object-position: var(--mx-hero-focal-desktop, 56% center);
+}
+
+.mx-hero-clean-media img {
+	display: block;
+	width: 100%;
+	object-fit: cover;
+	object-position: var(--mx-hero-focal-desktop, 56% center);
+}
+
+@media (max-width: 1024px) {
+	.mx-hero-clean-media img {
+		height: auto !important;
+		aspect-ratio: 1672 / 941;
+		object-position: var(--mx-hero-focal-mobile, center center);
+	}
 }
 
 /* Shared Section Rhythm */
@@ -757,6 +772,688 @@
 	margin-top: 2px;
 }
 
+/* DOPPKON-Aligned Contact Page Layout */
+.contact-hero-grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+	gap: clamp(24px, 4vw, 48px);
+	align-items: stretch;
+}
+
+.contact-quick-box {
+	background: var(--mx-navy-deep);
+	color: var(--mx-white);
+	border-radius: var(--mx-radius);
+	padding: clamp(28px, 3.5vw, 40px);
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	gap: 20px;
+}
+
+.contact-quick-box h2,
+.contact-quick-box h3 {
+	color: var(--mx-white);
+	margin: 0 0 8px;
+	font-size: 1.3rem;
+}
+
+.contact-quick-box p {
+	color: rgba(255, 255, 255, 0.84);
+	margin: 0;
+	font-size: 0.95rem;
+}
+
+.contact-detail-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	flex-direction: column;
+	gap: 14px;
+}
+
+.contact-detail-row {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	padding-bottom: 12px;
+	border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.contact-detail-row:last-child {
+	padding-bottom: 0;
+	border-bottom: 0;
+}
+
+.contact-detail-label {
+	font-family: var(--mx-font-display);
+	font-size: 0.78rem;
+	font-weight: 700;
+	letter-spacing: 0.05em;
+	text-transform: uppercase;
+	color: rgba(255, 255, 255, 0.68);
+}
+
+.contact-detail-value {
+	font-family: var(--mx-font-display);
+	font-size: 1.02rem;
+	font-weight: 600;
+	color: var(--mx-white);
+}
+
+.contact-detail-value a:hover {
+	text-decoration: underline;
+	text-underline-offset: 4px;
+}
+
+.contact-main-grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+	gap: 28px;
+	align-items: start;
+}
+
+.contact-office-stack {
+	display: flex;
+	flex-direction: column;
+	gap: 22px;
+}
+
+.address-meta {
+	margin: 8px 0 0;
+	padding: 16px;
+	background: var(--mx-surface-tint);
+	border: 1px solid var(--mx-border);
+	border-radius: var(--mx-radius);
+	font-style: normal;
+	color: var(--mx-ink);
+	font-size: 0.95rem;
+	line-height: 1.6;
+}
+
+.social-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin-top: 12px;
+}
+
+/* DOPPKON-Aligned Contact Showcase (Pale Blue Canvas + White Cards + Large Media) */
+.mx-contact-split-hero {
+	display: grid;
+	grid-template-columns: minmax(0, 0.96fr) minmax(0, 1.04fr);
+	gap: clamp(22px, 3vw, 34px);
+	align-items: stretch;
+}
+
+.mx-contact-white-card {
+	background: var(--mx-white);
+	border: 1px solid var(--mx-border);
+	border-radius: var(--mx-radius);
+	box-shadow: var(--mx-shadow);
+	padding: clamp(28px, 4vw, 48px);
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	gap: 24px;
+}
+
+.mx-contact-white-card h1 {
+	font-size: clamp(2.15rem, 3.6vw, 3.2rem);
+	font-weight: 700;
+	line-height: 1.1;
+	letter-spacing: -0.03em;
+	color: var(--mx-navy);
+	margin: 10px 0 14px;
+	text-wrap: balance;
+}
+
+.mx-contact-icon-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+
+.mx-contact-icon-row {
+	display: grid;
+	grid-template-columns: 42px minmax(0, 1fr);
+	gap: 14px;
+	align-items: start;
+	padding-bottom: 16px;
+	border-bottom: 1px solid var(--mx-border);
+}
+
+.mx-contact-icon-row:last-child {
+	padding-bottom: 0;
+	border-bottom: 0;
+}
+
+.mx-contact-icon-box {
+	width: 42px;
+	height: 42px;
+	border-radius: 6px;
+	background: var(--mx-surface-tint);
+	border: 1px solid var(--mx-border-strong);
+	color: var(--mx-navy);
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	flex-shrink: 0;
+}
+
+.mx-contact-icon-label {
+	display: block;
+	font-family: var(--mx-font-display);
+	font-size: 0.78rem;
+	font-weight: 700;
+	letter-spacing: 0.05em;
+	text-transform: uppercase;
+	color: var(--mx-muted);
+	margin-bottom: 3px;
+}
+
+.mx-contact-icon-val {
+	display: block;
+	font-family: var(--mx-font-display);
+	font-size: 1.02rem;
+	font-weight: 600;
+	color: var(--mx-navy);
+	line-height: 1.45;
+}
+
+.mx-contact-icon-val a {
+	color: var(--mx-navy);
+}
+
+.mx-contact-icon-val a:hover {
+	color: var(--mx-crimson);
+	text-decoration: underline;
+	text-underline-offset: 4px;
+}
+
+.mx-contact-media-card {
+	margin: 0;
+	background: var(--mx-white);
+	border: 1px solid var(--mx-border);
+	border-radius: var(--mx-radius);
+	box-shadow: var(--mx-shadow);
+	overflow: hidden;
+	display: flex;
+	flex-direction: column;
+}
+
+.mx-contact-media-card img {
+	width: 100%;
+	height: 100%;
+	min-height: 400px;
+	object-fit: cover;
+	object-position: center;
+	display: block;
+	flex: 1 1 auto;
+}
+
+.mx-contact-media-caption {
+	margin: 0;
+	padding: 12px 18px;
+	background: var(--mx-surface-tint);
+	border-top: 1px solid var(--mx-border);
+	font-size: 0.83rem;
+	line-height: 1.45;
+	color: var(--mx-muted);
+}
+
+/* Portrait & Introduction Section (Muhammad Omer + Separate Authentic Medexos Logo) */
+.mx-contact-owner-panel {
+	background: var(--mx-white);
+	border: 1px solid var(--mx-border);
+	border-radius: var(--mx-radius);
+	box-shadow: var(--mx-shadow);
+	padding: clamp(28px, 4.2vw, 52px);
+	display: grid;
+	grid-template-columns: minmax(0, 0.74fr) minmax(0, 1.26fr);
+	gap: clamp(28px, 4.5vw, 56px);
+	align-items: center;
+}
+
+.mx-owner-portrait-wrap {
+	margin: 0;
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.mx-owner-portrait-frame {
+	background: var(--mx-white);
+	border: 1px solid var(--mx-border);
+	border-radius: var(--mx-radius);
+	overflow: hidden;
+	aspect-ratio: 1 / 1;
+	display: flex;
+	align-items: flex-end;
+	justify-content: center;
+}
+
+.mx-owner-portrait-frame img {
+	width: 100%;
+	height: 100%;
+	object-fit: contain;
+	object-position: center bottom;
+	display: block;
+}
+
+.mx-owner-portrait-caption {
+	font-size: 0.82rem;
+	line-height: 1.45;
+	color: var(--mx-muted);
+}
+
+.mx-owner-intro-copy {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 14px;
+}
+
+.mx-owner-brand-logo {
+	display: inline-flex;
+	align-items: center;
+	padding-bottom: 14px;
+	margin-bottom: 4px;
+	border-bottom: 1px solid var(--mx-border);
+	width: 100%;
+}
+
+.mx-owner-brand-logo img {
+	width: auto;
+	height: 44px;
+	max-width: 220px;
+	object-fit: contain;
+	display: block;
+}
+
+.mx-owner-intro-copy h2 {
+	font-size: clamp(1.75rem, 2.8vw, 2.35rem);
+	color: var(--mx-navy);
+	margin: 0;
+	line-height: 1.15;
+}
+
+.mx-owner-role {
+	font-family: var(--mx-font-display);
+	font-size: 0.96rem;
+	font-weight: 600;
+	color: var(--mx-muted);
+	margin: -4px 0 4px;
+}
+
+.mx-owner-intro-copy p {
+	margin: 0;
+	color: var(--mx-muted);
+	font-size: 0.98rem;
+	line-height: 1.68;
+	max-width: 62ch;
+}
+
+/* Visual Placeholder Map & Verified Address Section */
+.mx-contact-map-grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+	gap: clamp(22px, 3vw, 34px);
+	align-items: stretch;
+}
+
+.mx-contact-map-frame {
+	margin: 0;
+	background: var(--mx-white);
+	border: 1px solid var(--mx-border);
+	border-radius: var(--mx-radius);
+	box-shadow: var(--mx-shadow);
+	overflow: hidden;
+	display: flex;
+	flex-direction: column;
+}
+
+.mx-contact-map-frame img {
+	width: 100%;
+	height: 100%;
+	min-height: 360px;
+	max-height: 460px;
+	object-fit: cover;
+	object-position: 54% 46%;
+	display: block;
+	flex: 1 1 auto;
+}
+
+.mx-contact-address-card {
+	background: var(--mx-white);
+	border: 1px solid var(--mx-border);
+	border-radius: var(--mx-radius);
+	box-shadow: var(--mx-shadow);
+	padding: clamp(28px, 3.6vw, 40px);
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	gap: 18px;
+}
+
+.mx-contact-address-card h2,
+.mx-contact-address-card h3 {
+	font-size: clamp(1.4rem, 2.1vw, 1.75rem);
+	color: var(--mx-navy);
+	margin: 6px 0 0;
+}
+
+.mx-map-placeholder-note {
+	margin: 0;
+	padding: 14px 16px;
+	background: var(--mx-surface-tint);
+	border: 1px solid var(--mx-border-strong);
+	border-radius: var(--mx-radius);
+	font-size: 0.87rem;
+	line-height: 1.55;
+	color: var(--mx-ink);
+}
+
+/* Clean Staging Legal Completion Notice (Hairline Border, Zero Slop) */
+.staging-completion-note {
+	background: var(--mx-surface-tint);
+	border: 1px solid var(--mx-border-strong);
+	border-radius: var(--mx-radius);
+	padding: 22px 26px;
+	margin: 0 0 28px;
+	max-width: 960px;
+	color: var(--mx-ink);
+	font-size: 0.94rem;
+	line-height: 1.6;
+}
+
+.staging-completion-note strong {
+	color: var(--mx-navy);
+	font-family: var(--mx-font-display);
+}
+
+.staging-completion-note ul {
+	margin: 10px 0 0;
+	padding-left: 20px;
+	color: var(--mx-muted);
+}
+
+/* Quote Band (Quality & About DOPPKON structure) */
+.quote-band {
+	background: var(--mx-navy-deep);
+	color: var(--mx-white);
+	border-radius: var(--mx-radius);
+	padding: clamp(36px, 5vw, 68px);
+	box-shadow: var(--mx-shadow);
+}
+
+.quote-band .ref-kicker {
+	color: #9dc5ea;
+}
+
+.quote-band blockquote {
+	margin: 14px 0 0;
+	font-family: var(--mx-font-display);
+	font-size: clamp(1.5rem, 2.7vw, 2.35rem);
+	font-weight: 700;
+	line-height: 1.26;
+	letter-spacing: -0.025em;
+	color: var(--mx-white);
+	max-width: 960px;
+}
+
+.quote-band p {
+	color: rgba(255, 255, 255, 0.84);
+	margin: 18px 0 0;
+	max-width: 720px;
+}
+
+/* Commercial Catalogue Pillar Pages */
+.catalogue-pillar-hero {
+	background-color: var(--mx-white);
+	background-image: repeating-linear-gradient(
+		150deg,
+		transparent 0 39px,
+		rgba(7, 70, 107, 0.03) 40px,
+		transparent 41px
+	);
+	border: 1px solid var(--mx-border);
+	border-radius: var(--mx-radius);
+	box-shadow: var(--mx-shadow);
+	padding: clamp(32px, 4.5vw, 64px);
+	display: grid;
+	grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+	gap: clamp(28px, 4.5vw, 56px);
+	align-items: center;
+}
+
+.catalogue-pillar-hero h1 {
+	font-size: clamp(2.1rem, 3.4vw, 3.15rem);
+	font-weight: 700;
+	line-height: 1.14;
+	letter-spacing: -0.03em;
+	color: var(--mx-navy);
+	margin: 12px 0 18px;
+}
+
+.catalogue-spec-bar {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px 18px;
+	margin: 22px 0 6px;
+	padding-top: 16px;
+	border-top: 1px solid var(--mx-border-strong);
+	font-family: var(--mx-font-display);
+	font-size: 0.86rem;
+	font-weight: 600;
+	color: var(--mx-navy);
+}
+
+.spec-group-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 22px;
+	margin-top: 28px;
+}
+
+.spec-group-card {
+	background: var(--mx-white);
+	border: 1px solid var(--mx-border);
+	border-radius: var(--mx-radius);
+	box-shadow: var(--mx-shadow);
+	padding: 28px 26px;
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.spec-series-code {
+	font-family: var(--mx-font-display);
+	font-size: 0.78rem;
+	font-weight: 700;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	color: var(--mx-crimson);
+}
+
+.spec-group-card h3 {
+	font-size: 1.18rem;
+	color: var(--mx-navy);
+	margin: 0;
+}
+
+.spec-group-card p {
+	font-size: 0.95rem;
+	color: var(--mx-muted);
+	margin: 0;
+}
+
+/* Procurement Checklist Infographic Flow */
+.procurement-flow {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 18px;
+	margin-top: 28px;
+	list-style: none;
+	padding: 0;
+}
+
+.procurement-step {
+	background: var(--mx-white);
+	border: 1px solid var(--mx-border-strong);
+	border-top: 4px solid var(--mx-navy);
+	border-radius: var(--mx-radius);
+	padding: 24px 22px;
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.procurement-step-num {
+	font-family: var(--mx-font-display);
+	font-size: 0.8rem;
+	font-weight: 700;
+	letter-spacing: 0.06em;
+	color: var(--mx-crimson);
+	font-variant-numeric: tabular-nums;
+}
+
+.procurement-step h3 {
+	font-size: 1.05rem;
+	color: var(--mx-navy);
+	margin: 0;
+}
+
+.procurement-step p {
+	font-size: 0.92rem;
+	color: var(--mx-muted);
+	margin: 0;
+}
+
+/* Dual Request Catalogue + Request Quote Action Grid */
+.catalogue-action-grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+	gap: 26px;
+	align-items: start;
+}
+
+.quote-action-card {
+	background: var(--mx-navy-deep);
+	color: var(--mx-white);
+	border-radius: var(--mx-radius);
+	padding: clamp(28px, 3.5vw, 40px);
+	display: flex;
+	flex-direction: column;
+	gap: 14px;
+	box-shadow: var(--mx-shadow);
+}
+
+.quote-action-card .ref-kicker {
+	color: #9dc5ea;
+}
+
+.quote-action-card h3 {
+	color: var(--mx-white);
+	font-size: 1.45rem;
+	margin: 0;
+}
+
+.quote-action-card p {
+	color: rgba(255, 255, 255, 0.84);
+	font-size: 0.96rem;
+	margin: 0;
+}
+
+.quote-action-list {
+	list-style: none;
+	padding: 0;
+	margin: 8px 0 4px;
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	font-size: 0.93rem;
+	color: rgba(255, 255, 255, 0.92);
+}
+
+.quote-action-list li::before {
+	content: '✓ ';
+	color: #9dc5ea;
+	font-weight: 700;
+}
+
+/* Supporting Buying Guides Strip */
+.guides-strip {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 20px;
+	margin-top: 28px;
+}
+
+.guide-card {
+	background: var(--mx-white);
+	border: 1px solid var(--mx-border);
+	border-radius: var(--mx-radius);
+	padding: 24px 22px;
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	box-shadow: var(--mx-shadow);
+}
+
+.guide-card h3 {
+	font-size: 1.05rem;
+	color: var(--mx-navy);
+	margin: 0;
+}
+
+.guide-card p {
+	font-size: 0.9rem;
+	color: var(--mx-muted);
+	margin: 0;
+}
+
+/* Disciplines Directory Grid */
+.disciplines-grid {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 18px;
+	margin-top: 28px;
+}
+
+.discipline-item {
+	background: var(--mx-white);
+	border: 1px solid var(--mx-border);
+	border-radius: var(--mx-radius);
+	padding: 24px;
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	box-shadow: var(--mx-shadow);
+	transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.discipline-item:hover {
+	transform: translateY(-2px);
+	box-shadow: var(--mx-shadow-lift);
+}
+
+.discipline-item h3 {
+	font-size: 1.1rem;
+	color: var(--mx-navy);
+	margin: 0;
+}
+
+.discipline-item p {
+	font-size: 0.92rem;
+	color: var(--mx-muted);
+	margin: 0;
+}
+
 /* 7. Footer */
 .footer {
 	max-width: none;
@@ -789,6 +1486,21 @@
 	font-size: 0.9375rem;
 	color: rgba(255, 255, 255, 0.74);
 	max-width: 340px;
+}
+
+.footer-address {
+	margin: 14px 0 0;
+	font-style: normal;
+	font-size: 0.88rem;
+	line-height: 1.55;
+	color: rgba(255, 255, 255, 0.74);
+}
+
+.footer-social {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	margin-top: 16px;
 }
 
 .footer-heading {
@@ -845,12 +1557,15 @@
 @media (max-width: 1080px) {
 	.portfolio .grid,
 	.medexos-catalogue-grid,
-	.steps-grid {
+	.steps-grid,
+	.procurement-flow,
+	.guides-strip {
 		grid-template-columns: repeat(2, minmax(0, 1fr));
 	}
 
 	.pillars-grid,
-	.contact-channels {
+	.contact-channels,
+	.disciplines-grid {
 		grid-template-columns: repeat(2, minmax(0, 1fr));
 	}
 
@@ -862,9 +1577,30 @@
 @media (max-width: 960px) {
 	.hero,
 	.page-hero,
-	.two-col-grid {
+	.two-col-grid,
+	.contact-hero-grid,
+	.contact-main-grid,
+	.mx-contact-split-hero,
+	.mx-contact-owner-panel,
+	.mx-contact-map-grid,
+	.catalogue-pillar-hero,
+	.catalogue-action-grid,
+	.spec-group-grid {
 		grid-template-columns: 1fr;
 		gap: 20px;
+	}
+
+	.mx-contact-media-card img {
+		min-height: 280px;
+		max-height: 420px;
+	}
+
+	.mx-owner-portrait-frame {
+		max-width: 360px;
+	}
+
+	.mx-contact-map-frame img {
+		min-height: 240px;
 	}
 
 	.hero-copy,
@@ -873,11 +1609,16 @@
 	}
 
 	.hero-art {
-		padding: 24px;
+		padding: 0;
 	}
 
 	.hero-art img {
-		max-height: 420px;
+		width: 100%;
+		height: auto;
+		aspect-ratio: 1672 / 941;
+		max-height: none;
+		object-fit: cover;
+		object-position: var(--mx-hero-focal-mobile, center center);
 	}
 
 	.page-hero-media img {
@@ -943,6 +1684,9 @@
 	.pillars-grid,
 	.steps-grid,
 	.contact-channels,
+	.procurement-flow,
+	.guides-strip,
+	.disciplines-grid,
 	.footer-inner {
 		grid-template-columns: 1fr;
 	}
@@ -950,7 +1694,8 @@
 
 @media (max-width: 560px) {
 	.hero-copy,
-	.page-hero {
+	.page-hero,
+	.catalogue-pillar-hero {
 		padding: 28px 22px;
 	}
 
@@ -958,8 +1703,15 @@
 		font-size: clamp(2.25rem, 9.5vw, 2.9rem);
 	}
 
+	.hero-art {
+		padding: 0;
+	}
+
 	.hero-art img {
-		max-height: 310px;
+		width: 100%;
+		height: auto;
+		aspect-ratio: 1672 / 941;
+		max-height: none;
 	}
 
 	.audience-panel,

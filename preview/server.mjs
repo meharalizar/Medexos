@@ -2,12 +2,13 @@ import http from 'node:http';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { PAGES, CATALOGUE_PAGES, ALL_PREVIEW_PAGES, renderPageHtml } from './pages.mjs';
+import { PAGES, CATALOGUE_PAGES, GUIDE_PAGES, ALL_PREVIEW_PAGES, renderPageHtml } from './pages.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..');
 const themeDir = path.join(rootDir, 'medexos-surgical');
 const themeAssetsDir = path.join(themeDir, 'assets');
+const muAssetsDir = path.join(rootDir, 'mu-plugins', 'medexos-core', 'assets');
 const pluginCoversDir = path.join(rootDir, 'plugin', 'medexos-catalogue-requests', 'assets', 'covers');
 const previewCatalogueScript = path.join(__dirname, 'preview-catalogue.js');
 const elementorDir = path.join(rootDir, 'elementor-templates');
@@ -31,6 +32,11 @@ function isInside(parentDir, targetPath) {
 }
 
 function resolveAllowedAsset(urlPathname) {
+	// Never serve PHP source files via the static preview server.
+	if (urlPathname.toLowerCase().endsWith('.php')) {
+		return null;
+	}
+
 	if (urlPathname === '/medexos-surgical/style.css') {
 		return path.join(themeDir, 'style.css');
 	}
@@ -44,6 +50,16 @@ function resolveAllowedAsset(urlPathname) {
 
 	if (urlPathname === '/preview/preview-catalogue.js') {
 		return previewCatalogueScript;
+	}
+
+	if (
+		urlPathname.startsWith('/mu-plugins/medexos-core/assets/') &&
+		(urlPathname.endsWith('.jpg') || urlPathname.endsWith('.css'))
+	) {
+		const candidate = path.resolve(rootDir, `.${urlPathname}`);
+		if (isInside(muAssetsDir, candidate)) {
+			return candidate;
+		}
 	}
 
 	if (urlPathname.startsWith('/plugin/medexos-catalogue-requests/assets/covers/') && urlPathname.endsWith('.jpg')) {
@@ -75,9 +91,9 @@ const server = http.createServer(async (req, res) => {
 			return;
 		}
 
-		// Trailing-slash normalization for multipage routes (e.g. /who-we-are -> /who-we-are/)
+		// Trailing-slash normalization for multipage routes (preserving query string)
 		if (pathname !== '/' && !pathname.endsWith('/') && ALL_PREVIEW_PAGES[`${pathname}/`]) {
-			res.writeHead(301, { Location: `${pathname}/` });
+			res.writeHead(301, { Location: `${pathname}/${requestUrl.search}` });
 			res.end();
 			return;
 		}
@@ -124,6 +140,6 @@ const host = '0.0.0.0';
 
 server.listen(port, host, () => {
 	console.log(
-		`Medexos Surgical multipage preview running at http://${host}:${port} (${Object.keys(PAGES).length} site routes + ${Object.keys(CATALOGUE_PAGES).length} catalogue preview routes)`
+		`Medexos Surgical multipage preview running at http://${host}:${port} (${Object.keys(PAGES).length} site routes + ${Object.keys(CATALOGUE_PAGES).length} commercial catalogue routes + ${Object.keys(GUIDE_PAGES).length} buying guides)`
 	);
 });

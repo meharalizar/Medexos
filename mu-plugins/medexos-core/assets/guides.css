@@ -1,0 +1,35 @@
+.medexos-seo-flow {
+	margin: 2rem 0;
+	padding: 1.5rem;
+	background: #eaf1fa;
+	color: #18354a;
+	border: 1px solid rgba(7, 70, 107, 0.16);
+	border-radius: 6px;
+}
+
+.medexos-seo-flow figcaption {
+	font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+	font-weight: 700;
+	font-size: 1rem;
+	color: #07466b;
+	margin-bottom: 1rem;
+}
+
+.medexos-seo-flow ol {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+	gap: 0.9rem;
+	margin: 0;
+	padding: 0;
+	list-style-position: inside;
+}
+
+.medexos-seo-flow li {
+	background: #ffffff;
+	border: 1px solid rgba(7, 70, 107, 0.12);
+	border-top: 3px solid #07466b;
+	padding: 1rem 1.1rem;
+	border-radius: 6px;
+	font-weight: 600;
+	color: #1e2c3a;
+}

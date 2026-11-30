@@ -1,17 +1,21 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { BUSINESS, CATALOGUES, SUPPORTING_GUIDES } from './catalogues-data.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..');
 const outDir = path.join(rootDir, 'elementor-templates');
 
 const ASSET_BASE = '/wp-content/themes/medexos-surgical/assets/';
-const WHATSAPP_URL = 'https://wa.me/923296324928';
+const COVER_BASE = '/wp-content/mu-plugins/medexos-core/assets/covers/';
+const WHATSAPP_URL = BUSINESS.whatsappUrl;
 
 const COLORS = {
 	navy: '#07466b',
 	navyDark: '#053350',
+	navyDeep: '#062c48',
+	crimson: '#a3192a',
 	ink: '#1e2c3a',
 	muted: '#4b5c6e',
 	white: '#ffffff',
@@ -74,9 +78,9 @@ function sectionBox(id, extraSettings, elements) {
 		{
 			content_width: 'boxed',
 			boxed_width: px(1370),
-			padding: box(40, 16, 40, 16),
+			padding: box(36, 16, 36, 16),
 			padding_tablet: box(28, 16, 28, 16),
-			padding_mobile: box(24, 12, 24, 12),
+			padding_mobile: box(22, 12, 22, 12),
 			...extraSettings,
 		},
 		elements,
@@ -97,8 +101,8 @@ function cardPanel(id, extraSettings, elements) {
 			border_width: box(1, 1, 1, 1),
 			border_color: COLORS.border,
 			border_radius: box(6, 6, 6, 6),
-			padding: box(36, 32, 36, 32),
-			padding_mobile: box(24, 20, 24, 20),
+			padding: box(32, 28, 32, 28),
+			padding_mobile: box(22, 18, 22, 18),
 			...extraSettings,
 		},
 		elements,
@@ -106,11 +110,11 @@ function cardPanel(id, extraSettings, elements) {
 	);
 }
 
-function kickerWidget(id, text) {
+function kickerWidget(id, text, color = COLORS.navy) {
 	return widget(id, 'heading', {
 		title: text,
 		header_size: 'p',
-		title_color: COLORS.navy,
+		title_color: color,
 		typography_typography: 'custom',
 		typography_font_family: 'Plus Jakarta Sans',
 		typography_font_size: px(15),
@@ -127,10 +131,10 @@ function headingWidget(id, title, tag = 'h2', size = 44, extra = {}) {
 		typography_font_family: 'Plus Jakarta Sans',
 		typography_font_size: px(size),
 		typography_font_size_tablet: px(Math.max(24, Math.round(size * 0.78))),
-		typography_font_size_mobile: px(Math.max(22, Math.round(size * 0.66))),
+		typography_font_size_mobile: px(Math.max(20, Math.round(size * 0.66))),
 		typography_font_weight: '700',
-		typography_line_height: em(tag === 'h1' ? 1.12 : 1.2),
-		typography_letter_spacing: px(size >= 36 ? -1.1 : -0.4),
+		typography_line_height: em(tag === 'h1' ? 1.12 : 1.22),
+		typography_letter_spacing: px(size >= 36 ? -1.1 : -0.35),
 		...extra,
 	});
 }
@@ -215,9 +219,10 @@ function buttonRow(id, buttons) {
 	);
 }
 
-function imageWidget(id, fileName, alt, opts = {}) {
+function imageWidget(id, urlOrFile, alt, opts = {}) {
+	const url = urlOrFile.startsWith('/') ? urlOrFile : `${ASSET_BASE}${urlOrFile}`;
 	const settings = {
-		image: { url: `${ASSET_BASE}${fileName}`, id: '', alt },
+		image: { url, id: '', alt },
 		image_size: 'full',
 		width: pct(100),
 		height: px(opts.height || 460),
@@ -238,7 +243,7 @@ function imageWidget(id, fileName, alt, opts = {}) {
 	return widget(id, 'image', settings);
 }
 
-function iconListWidget(id, items, idPrefix) {
+function iconListWidget(id, items, idPrefix, textColor = COLORS.navy, iconColor = COLORS.navy) {
 	return widget(id, 'icon-list', {
 		icon_list: items.map((text, idx) => ({
 			_id: `${idPrefix}${idx + 1}`,
@@ -246,9 +251,9 @@ function iconListWidget(id, items, idPrefix) {
 			selected_icon: { value: 'fas fa-check-circle', library: 'fa-solid' },
 		})),
 		space_between: px(12),
-		icon_color: COLORS.navy,
+		icon_color: iconColor,
 		icon_size: px(20),
-		text_color: COLORS.navy,
+		text_color: textColor,
 		text_indent: px(10),
 		icon_typography_typography: 'custom',
 		icon_typography_font_family: 'Plus Jakarta Sans',
@@ -294,7 +299,7 @@ function subpageHero(nextId, { kicker, title, lead, buttons = [], image = null }
 		},
 		[
 			kickerWidget(nextId(), kicker),
-			headingWidget(nextId(), title, 'h1', 50),
+			headingWidget(nextId(), title, 'h1', 48),
 			textWidget(nextId(), `<p>${lead}</p>`, { typography_font_size: px(17) }),
 			...(buttons.length ? [buttonRow(nextId(), buttons)] : []),
 		],
@@ -315,7 +320,7 @@ function subpageHero(nextId, { kicker, title, lead, buttons = [], image = null }
 				},
 				[
 					imageWidget(nextId(), image.file, image.alt, {
-						height: 360,
+						height: image.height || 360,
 						heightTablet: 340,
 						heightMobile: image.portrait ? 310 : 270,
 						fit: image.fit || 'cover',
@@ -344,7 +349,7 @@ function subpageHero(nextId, { kicker, title, lead, buttons = [], image = null }
 				border_width: box(1, 1, 1, 1),
 				border_color: COLORS.border,
 				border_radius: box(6, 6, 6, 6),
-				padding: box(56, 60, 56, 60),
+				padding: box(52, 56, 52, 56),
 				padding_tablet: box(36, 28, 36, 28),
 				padding_mobile: box(26, 20, 26, 20),
 				css_classes: 'mx-hero-pattern',
@@ -355,8 +360,12 @@ function subpageHero(nextId, { kicker, title, lead, buttons = [], image = null }
 	]);
 }
 
-function contactCtaBand(nextId, heading = "Have a question? We're here to help.", copy = 'Speak with our team via WhatsApp, telephone, or email for product specifications, catalogues, or commercial enquiries.') {
-	return sectionBox(nextId(), { padding: box(16, 16, 72, 16), padding_mobile: box(12, 12, 48, 12) }, [
+function contactCtaBand(
+	nextId,
+	heading = "Have a question? We're here to help.",
+	copy = 'Reach our Sialkot team via WhatsApp, telephone, email, or our structured Contact & Quotation page for catalogues, specifications, and B2B pricing.'
+) {
+	return sectionBox(nextId(), { padding: box(16, 16, 68, 16), padding_mobile: box(12, 12, 44, 12) }, [
 		container(
 			nextId(),
 			{
@@ -365,14 +374,14 @@ function contactCtaBand(nextId, heading = "Have a question? We're here to help."
 				flex_direction_tablet: 'column',
 				flex_direction_mobile: 'column',
 				flex_align_items: 'center',
-				flex_gap: gap(56, 28),
+				flex_gap: gap(52, 26),
 				background_background: 'classic',
 				background_color: COLORS.white,
 				border_border: 'solid',
 				border_width: box(1, 1, 1, 1),
 				border_color: COLORS.border,
 				border_radius: box(6, 6, 6, 6),
-				padding: box(56, 60, 56, 60),
+				padding: box(52, 56, 52, 56),
 				padding_tablet: box(36, 28, 36, 28),
 				padding_mobile: box(26, 20, 26, 20),
 			},
@@ -388,10 +397,7 @@ function contactCtaBand(nextId, heading = "Have a question? We're here to help."
 						flex_gap: gap(12),
 						padding: box(0, 0, 0, 0),
 					},
-					[
-						kickerWidget(nextId(), 'Direct enquiry'),
-						headingWidget(nextId(), heading, 'h2', 40),
-					],
+					[kickerWidget(nextId(), 'Direct enquiry'), headingWidget(nextId(), heading, 'h2', 38)],
 					true
 				),
 				container(
@@ -409,8 +415,8 @@ function contactCtaBand(nextId, heading = "Have a question? We're here to help."
 						textWidget(nextId(), `<p>${copy}</p>`),
 						buttonRow(nextId(), [
 							buttonWidget(nextId(), 'WhatsApp Enquiry', WHATSAPP_URL, 'primary', { external: true, icon: 'whatsapp' }),
-							buttonWidget(nextId(), 'Contact page', '/contact/', 'white'),
-							buttonWidget(nextId(), '+92 329 6324928', 'tel:+923296324928', 'white', { icon: 'none' }),
+							buttonWidget(nextId(), 'Contact & Quote', '/contact/', 'white'),
+							buttonWidget(nextId(), BUSINESS.phone, BUSINESS.phoneHref, 'white', { icon: 'none' }),
 						]),
 					],
 					true
@@ -434,10 +440,13 @@ function wrapTemplate(title, content) {
 	};
 }
 
+// =========================================================================
+// 1. HOME
+// =========================================================================
 function buildHomeTemplate() {
 	const id = makeIdFactory('mxhm');
 	return wrapTemplate('Medexos Surgical — Home', [
-		// 1. Split Hero
+		// 1. Split Hero (medexos-homepage-hero-clean.png, 1672x941 landscape)
 		sectionBox(
 			id(),
 			{
@@ -454,10 +463,10 @@ function buildHomeTemplate() {
 					id(),
 					{
 						content_width: 'full',
-						width: pct(50),
+						width: pct(46),
 						width_tablet: pct(100),
 						width_mobile: pct(100),
-						min_height: px(560),
+						min_height: px(540),
 						min_height_tablet: px(0),
 						flex_direction: 'column',
 						flex_justify_content: 'center',
@@ -468,7 +477,7 @@ function buildHomeTemplate() {
 						border_width: box(1, 1, 1, 1),
 						border_color: COLORS.border,
 						border_radius: box(6, 6, 6, 6),
-						padding: box(64, 64, 64, 64),
+						padding: box(60, 56, 60, 56),
 						padding_tablet: box(40, 32, 40, 32),
 						padding_mobile: box(28, 20, 28, 20),
 						css_classes: 'mx-hero-pattern',
@@ -488,12 +497,12 @@ function buildHomeTemplate() {
 						}),
 						textWidget(
 							id(),
-							'<p>Explore our surgical instrument portfolio for human healthcare and veterinary applications, backed by responsive product and commercial support.</p>',
+							'<p>Explore seven dedicated surgical instrument and veterinary orthopedic catalogues, backed by responsive specification and wholesale B2B support from Sialkot.</p>',
 							{ typography_font_size: px(17) }
 						),
 						buttonRow(id(), [
 							buttonWidget(id(), 'Who we are', '/who-we-are/', 'primary'),
-							buttonWidget(id(), 'Our portfolio', '/portfolio/', 'soft'),
+							buttonWidget(id(), 'Catalogue downloads', '/portfolio/', 'soft'),
 						]),
 					],
 					true
@@ -502,29 +511,37 @@ function buildHomeTemplate() {
 					id(),
 					{
 						content_width: 'full',
-						width: pct(50),
+						width: pct(54),
 						width_tablet: pct(100),
 						width_mobile: pct(100),
-						min_height: px(560),
+						min_height: px(540),
 						min_height_tablet: px(0),
 						flex_direction: 'column',
 						flex_justify_content: 'center',
-						flex_align_items: 'center',
+						flex_align_items: 'stretch',
 						background_background: 'classic',
 						background_color: COLORS.white,
 						border_border: 'solid',
 						border_width: box(1, 1, 1, 1),
 						border_color: COLORS.border,
 						border_radius: box(6, 6, 6, 6),
-						padding: box(24, 24, 24, 24),
+						overflow: 'hidden',
+						padding: box(0, 0, 0, 0),
+						css_classes: 'mx-hero-clean-media',
 					},
 					[
-						imageWidget(id(), 'surgical-instruments-blueprint.jpg', 'Technical engineering blueprint of Medexos surgical instruments', {
-							height: 540,
-							heightTablet: 380,
-							heightMobile: 300,
-							fit: 'contain',
-						}),
+						imageWidget(
+							id(),
+							'medexos-homepage-hero-clean.png',
+							'Precision brushed stainless steel surgical instrument joint paired with technical elevation drawings',
+							{
+								height: 540,
+								heightTablet: 420,
+								heightMobile: 240,
+								fit: 'cover',
+								position: '56% center',
+							}
+						),
 					],
 					true
 				),
@@ -541,9 +558,9 @@ function buildHomeTemplate() {
 				flex_direction_mobile: 'column',
 				flex_align_items: 'center',
 				flex_gap: gap(72, 36),
-				padding: box(96, 16, 96, 16),
-				padding_tablet: box(60, 16, 56, 16),
-				padding_mobile: box(48, 12, 44, 12),
+				padding: box(88, 16, 88, 16),
+				padding_tablet: box(56, 16, 52, 16),
+				padding_mobile: box(44, 12, 40, 12),
 			},
 			[
 				container(
@@ -581,11 +598,11 @@ function buildHomeTemplate() {
 						headingWidget(id(), 'Our dedication is to surgical instrumentation.', 'h2', 46),
 						textWidget(
 							id(),
-							'<p>Medexos Surgical Enterprises offers a focused portfolio of instruments across surgical specialities. We work closely with clinical buyers and distribution partners to understand exact requirements and share product documentation.</p><p>From individual instrument enquiries to full catalogue requests and ongoing B2B supply discussions, our team is ready to assist.</p>'
+							'<p>Medexos Surgical Enterprises supplies surgical instruments and veterinary orthopedic implants across seven dedicated catalogue lines. We work closely with clinical buyers, hospital procurement teams, and international distributors to verify item codes, materials, and supply requirements.</p><p>From individual specialty catalogues to ongoing wholesale, bulk order, and private-label discussions, our team in Sialkot is ready to assist.</p>'
 						),
 						textWidget(
 							id(),
-							'<p><strong>Human &amp; Veterinary Ranges &middot; Catalogue Information &middot; Direct B2B Enquiries</strong></p>',
+							'<p><strong>7 Specialty Catalogues &middot; Human &amp; Veterinary Ranges &middot; Wholesale &amp; B2B Supply</strong></p>',
 							{
 								text_color: COLORS.navy,
 								typography_font_family: 'Plus Jakarta Sans',
@@ -613,7 +630,7 @@ function buildHomeTemplate() {
 				_element_id: 'professionals',
 				flex_direction: 'column',
 				flex_gap: gap(28),
-				padding: box(24, 16, 96, 16),
+				padding: box(24, 16, 88, 16),
 				padding_tablet: box(20, 16, 56, 16),
 			},
 			[
@@ -654,11 +671,11 @@ function buildHomeTemplate() {
 								headingWidget(id(), 'Supporting the people who use our instruments.', 'h3', 25),
 								textWidget(
 									id(),
-									'<p>Browse our instrument ranges for human and veterinary applications and contact our team to discuss product specifications and catalogue details.</p>'
+									'<p>Browse our instrument ranges across orthopedic spine, ophthalmic microsurgery, plastic surgery, laryngoscopes, liposuction cannulas, retractor systems, and veterinary orthopedic implants.</p>'
 								),
 								iconListWidget(
 									id(),
-									['Specialist product ranges', 'Catalogue information', 'Responsive product enquiries'],
+									['Seven specialty product catalogues', 'Item-code and material reference sheets', 'Direct specification support'],
 									'hmpl'
 								),
 								buttonRow(id(), [buttonWidget(id(), 'Learn more', '/for-professionals/', 'soft')]),
@@ -676,12 +693,14 @@ function buildHomeTemplate() {
 								css_classes: 'mx-overlap-media',
 							},
 							[
-								imageWidget(
-									id(),
-									'healthcare-professional.jpg',
-									'Healthcare professional in clinical coat with stethoscope',
-									{ height: 500, heightTablet: 360, heightMobile: 320, fit: 'cover', position: 'top center', portrait: true }
-								),
+								imageWidget(id(), 'healthcare-professional.jpg', 'Healthcare professional in clinical coat with stethoscope', {
+									height: 500,
+									heightTablet: 360,
+									heightMobile: 320,
+									fit: 'cover',
+									position: 'top center',
+									portrait: true,
+								}),
 							],
 							true
 						),
@@ -698,7 +717,7 @@ function buildHomeTemplate() {
 				_element_id: 'business',
 				flex_direction: 'column',
 				flex_gap: gap(28),
-				padding: box(24, 16, 96, 16),
+				padding: box(24, 16, 88, 16),
 				padding_tablet: box(20, 16, 56, 16),
 			},
 			[
@@ -739,12 +758,14 @@ function buildHomeTemplate() {
 								css_classes: 'mx-overlap-media',
 							},
 							[
-								imageWidget(
-									id(),
-									'b2b-consultant.jpg',
-									'Medical equipment B2B consultant in a surgical instruments showroom',
-									{ height: 500, heightTablet: 360, heightMobile: 320, fit: 'cover', position: 'top center', portrait: true }
-								),
+								imageWidget(id(), 'b2b-consultant.jpg', 'Medical equipment B2B consultant in a surgical instruments showroom', {
+									height: 500,
+									heightTablet: 360,
+									heightMobile: 320,
+									fit: 'cover',
+									position: 'top center',
+									portrait: true,
+								}),
 							],
 							true
 						),
@@ -764,15 +785,15 @@ function buildHomeTemplate() {
 								headingWidget(id(), 'Your partner for surgical instrument enquiries.', 'h3', 25),
 								textWidget(
 									id(),
-									'<p>Looking for a dependable surgical instrument supplier? Explore our commercial partnership approach or speak with our team about catalogue and volume requirements.</p>'
+									'<p>Looking for a dependable surgical instrument manufacturer and wholesale supplier? Explore our commercial partnership model or request quotations for bulk and distributor supply.</p>'
 								),
 								iconListWidget(
 									id(),
-									['Catalogue enquiries', 'Product information', 'Commercial & B2B enquiries'],
+									['Wholesale and distributor quotations', 'Complete specialty catalogue PDFs', 'Structured B2B & OEM enquiries'],
 									'hmbl'
 								),
 								buttonRow(id(), [
-									buttonWidget(id(), 'Learn more', '/b2b-partnerships/', 'white'),
+									buttonWidget(id(), 'B2B Partnerships', '/b2b-partnerships/', 'white'),
 									buttonWidget(id(), 'For B2B / Sales', '/for-b2b-sales/', 'primary'),
 								]),
 							],
@@ -791,14 +812,17 @@ function buildHomeTemplate() {
 				_element_id: 'catalogues',
 				flex_direction: 'column',
 				flex_gap: gap(14),
-				padding: box(24, 16, 96, 16),
+				padding: box(24, 16, 88, 16),
 				padding_tablet: box(20, 16, 56, 16),
 			},
 			[
 				kickerWidget(id(), 'Explore our portfolio'),
 				headingWidget(id(), 'Our catalogues.', 'h2', 46),
-				textWidget(id(), '<p>Discover our surgical instrument ranges across human and veterinary applications.</p>'),
-				buttonRow(id(), [buttonWidget(id(), 'View full portfolio', '/portfolio/', 'white')]),
+				textWidget(
+					id(),
+					'<p>Open any of our seven dedicated catalogue pages to inspect verified product groupings, request the approved PDF catalogue by email, or submit a quotation request.</p>'
+				),
+				buttonRow(id(), [buttonWidget(id(), 'Catalogue downloads', '/portfolio/', 'white')]),
 				widget(id(), 'shortcode', { shortcode: '[medexos_catalogues]' }),
 			]
 		),
@@ -808,15 +832,18 @@ function buildHomeTemplate() {
 	]);
 }
 
+// =========================================================================
+// 2. ABOUT MEDEXOS (DOPPKON /en/who-we-are/ structure)
+// =========================================================================
 function buildAboutTemplate() {
 	const id = makeIdFactory('mxab');
 	return wrapTemplate('Medexos Surgical — About Medexos', [
 		subpageHero(id, {
 			kicker: 'Who we are',
 			title: 'Medexos Surgical Enterprises.',
-			lead: 'A dedicated partner for surgical instruments across human healthcare and veterinary applications — focused on clear product information, responsive enquiry handling, and reliable commercial collaboration.',
+			lead: 'Based in Sialkot, Pakistan, Medexos Surgical Enterprises supplies precision surgical instruments and veterinary orthopedic implants across seven specialized product catalogues — built around transparent communication, item-level documentation, and reliable B2B collaboration.',
 			buttons: [
-				buttonWidget(id(), 'Explore our portfolio', '/portfolio/', 'primary'),
+				buttonWidget(id(), 'Catalogue downloads', '/portfolio/', 'primary'),
 				buttonWidget(id(), 'Quality practices', '/quality/', 'white'),
 			],
 			image: {
@@ -826,13 +853,9 @@ function buildAboutTemplate() {
 				position: 'center center',
 			},
 		}),
-		sectionBox(id(), { flex_direction: 'column', flex_gap: gap(20), padding: box(48, 16, 48, 16) }, [
-			kickerWidget(id(), 'Company overview'),
-			headingWidget(id(), 'Focused on surgical instrumentation and direct customer support.', 'h2', 40),
-			textWidget(
-				id(),
-				'<p>Medexos Surgical Enterprises works with healthcare professionals, purchasing teams, and B2B distribution partners who require dependable surgical instrument ranges and straightforward technical communication.</p><p>Rather than treating product selection as a catalogue-only transaction, our team supports enquiries from initial range discovery through specification queries and ongoing B2B supply discussions.</p>'
-			),
+		sectionBox(id(), { flex_direction: 'column', flex_gap: gap(20), padding: box(44, 16, 40, 16) }, [
+			kickerWidget(id(), 'Three core principles'),
+			headingWidget(id(), 'How we approach surgical instrumentation and buyer support.', 'h2', 38),
 			container(
 				id(),
 				{
@@ -841,29 +864,38 @@ function buildAboutTemplate() {
 					flex_direction_tablet: 'column',
 					flex_direction_mobile: 'column',
 					flex_gap: gap(22),
-					padding: box(12, 0, 0, 0),
+					padding: box(10, 0, 0, 0),
 				},
 				[
 					cardPanel(id(), { width: pct(33.33), width_tablet: pct(100), width_mobile: pct(100) }, [
 						headingWidget(id(), '01', 'p', 28, { title_color: COLORS.navy }),
-						headingWidget(id(), 'Clinical & Veterinary Breadth', 'h3', 20, { title_color: COLORS.navy }),
-						textWidget(id(), '<p>Instrument portfolios structured around practical surgical specialities for both human and veterinary clinical environments.</p>'),
+						headingWidget(id(), 'Seven Focused Specialties', 'h3', 20, { title_color: COLORS.navy }),
+						textWidget(
+							id(),
+							'<p>Dedicated product catalogues spanning Orthopedic Spinal, Titanium Ophthalmic, Laryngoscopes, Liposuction Cannulas, Plastic Surgery, Retractor Systems, and Veterinary Orthopedic Implants.</p>'
+						),
 					]),
 					cardPanel(id(), { width: pct(33.33), width_tablet: pct(100), width_mobile: pct(100) }, [
 						headingWidget(id(), '02', 'p', 28, { title_color: COLORS.navy }),
-						headingWidget(id(), 'Clear Catalogue Documentation', 'h3', 20, { title_color: COLORS.navy }),
-						textWidget(id(), '<p>Dedicated speciality catalogues and direct team assistance so buyers can verify instrument patterns before ordering.</p>'),
+						headingWidget(id(), 'Specification-First Quoting', 'h3', 20, { title_color: COLORS.navy }),
+						textWidget(
+							id(),
+							'<p>Every enquiry is reviewed against verified item codes, material grades (such as AISI 304 stainless steel, titanium, and Tungsten Carbide inserts), and buyer documentation needs.</p>'
+						),
 					]),
 					cardPanel(id(), { width: pct(33.33), width_tablet: pct(100), width_mobile: pct(100) }, [
 						headingWidget(id(), '03', 'p', 28, { title_color: COLORS.navy }),
-						headingWidget(id(), 'Direct Commercial Communication', 'h3', 20, { title_color: COLORS.navy }),
-						textWidget(id(), '<p>Responsive WhatsApp, phone, and email channels connecting healthcare teams and trade partners directly with Medexos.</p>'),
+						headingWidget(id(), 'Direct Sialkot Access', 'h3', 20, { title_color: COLORS.navy }),
+						textWidget(
+							id(),
+							'<p>Direct communication with our office at Head Marala Road, Kotli Loharan, Sialkot via email, telephone, and WhatsApp — no intermediary delays.</p>'
+						),
 					]),
 				],
 				true
 			),
 		]),
-		sectionBox(id(), { flex_direction: 'column', flex_gap: gap(18), padding: box(16, 16, 48, 16) }, [
+		sectionBox(id(), { flex_direction: 'column', flex_gap: gap(18), padding: box(16, 16, 44, 16) }, [
 			container(
 				id(),
 				{
@@ -895,15 +927,15 @@ function buildAboutTemplate() {
 							padding: box(0, 0, 0, 0),
 						},
 						[
-							kickerWidget(id(), 'Our approach & capabilities'),
-							headingWidget(id(), 'How we support clinical and trade partners.', 'h2', 36),
+							kickerWidget(id(), 'Capabilities & commercial scope'),
+							headingWidget(id(), 'Built for both clinical teams and international distributors.', 'h2', 34),
 							iconListWidget(
 								id(),
 								[
-									'Instrument range consultation across human and veterinary portfolios',
-									'Catalogue supply and product sheet enquiries',
-									'Direct B2B, distributor, and purchasing support',
-									'Quality documentation requests handled directly by our team',
+									'Seven structured PDF catalogues with exact item-code reference tables',
+									'Bulk wholesale, distributor onboarding, and private-label enquiries',
+									'Item-specific product documentation and compatibility verification',
+									'Human healthcare and small-animal veterinary orthopedic ranges',
 								],
 								'abcl'
 							),
@@ -924,12 +956,10 @@ function buildAboutTemplate() {
 							padding: box(0, 0, 0, 0),
 						},
 						[
-							imageWidget(
-								id(),
-								'surgical-instruments-blueprint.jpg',
-								'Technical engineering blueprint of Medexos surgical instruments',
-								{ height: 380, fit: 'contain' }
-							),
+							imageWidget(id(), 'surgical-instruments-blueprint.jpg', 'Technical engineering blueprint of Medexos surgical instruments', {
+								height: 380,
+								fit: 'contain',
+							}),
 						],
 						true
 					),
@@ -937,20 +967,27 @@ function buildAboutTemplate() {
 				true
 			),
 		]),
-		contactCtaBand(id, 'Want to learn more about Medexos?', 'Contact our team directly to discuss our surgical instrument ranges or request company and catalogue documentation.'),
+		contactCtaBand(
+			id,
+			'Want to discuss our capabilities or request catalogues?',
+			'Reach Medexos Surgical Enterprises in Sialkot directly to review our instrument ranges or initiate a trade discussion.'
+		),
 	]);
 }
 
+// =========================================================================
+// 3. FOR PROFESSIONALS (DOPPKON /en/for-professionals/ structure)
+// =========================================================================
 function buildProfessionalsTemplate() {
 	const id = makeIdFactory('mxpr');
 	return wrapTemplate('Medexos Surgical — For Professionals', [
 		subpageHero(id, {
 			kicker: 'For Healthcare & Veterinary Professionals',
 			title: 'Instruments built around clinical requirements.',
-			lead: 'Discover surgical instrument ranges for human healthcare and veterinary practice, review catalogue options, and request specific product details directly from the Medexos team.',
+			lead: 'Explore seven specialty surgical catalogues covering human healthcare and veterinary orthopedic procedures, review exact item dimensions and edge grades, and request specification details directly from Medexos.',
 			buttons: [
-				buttonWidget(id(), 'Browse catalogues', '/portfolio/', 'primary'),
-				buttonWidget(id(), 'Request product info', '/contact/', 'white'),
+				buttonWidget(id(), 'Catalogue downloads', '/portfolio/', 'primary'),
+				buttonWidget(id(), 'Request product info', '/contact/?enquiry=specification', 'white'),
 			],
 			image: {
 				file: 'healthcare-professional.jpg',
@@ -960,9 +997,9 @@ function buildProfessionalsTemplate() {
 				portrait: true,
 			},
 		}),
-		sectionBox(id(), { flex_direction: 'column', flex_gap: gap(18), padding: box(48, 16, 48, 16) }, [
-			kickerWidget(id(), 'How we help clinicians'),
-			headingWidget(id(), 'Straightforward range discovery and enquiry support.', 'h2', 40),
+		sectionBox(id(), { flex_direction: 'column', flex_gap: gap(18), padding: box(44, 16, 40, 16) }, [
+			kickerWidget(id(), 'Clinical enquiry workflow'),
+			headingWidget(id(), 'Four clear steps from specialty selection to instrument delivery.', 'h2', 38),
 			container(
 				id(),
 				{
@@ -970,64 +1007,75 @@ function buildProfessionalsTemplate() {
 					flex_direction: 'row',
 					flex_direction_tablet: 'column',
 					flex_direction_mobile: 'column',
-					flex_gap: gap(22),
+					flex_gap: gap(20),
 					padding: box(10, 0, 0, 0),
 				},
 				[
-					cardPanel(id(), { width: pct(33.33), width_tablet: pct(100), width_mobile: pct(100) }, [
-						headingWidget(id(), '01', 'p', 28, { title_color: COLORS.navy }),
-						headingWidget(id(), 'Browse Speciality Ranges', 'h3', 20, { title_color: COLORS.navy }),
-						textWidget(id(), '<p>Explore our product portfolio covering human surgical disciplines and veterinary instrument sets.</p>'),
+					cardPanel(id(), { width: pct(25), width_tablet: pct(100), width_mobile: pct(100) }, [
+						headingWidget(id(), '01', 'p', 26, { title_color: COLORS.crimson }),
+						headingWidget(id(), 'Select Specialty', 'h3', 19, { title_color: COLORS.navy }),
+						textWidget(id(), '<p>Open the matching catalogue page for orthopedic spine, ophthalmic, airway, aesthetic, retractor, or veterinary sets.</p>'),
 					]),
-					cardPanel(id(), { width: pct(33.33), width_tablet: pct(100), width_mobile: pct(100) }, [
-						headingWidget(id(), '02', 'p', 28, { title_color: COLORS.navy }),
-						headingWidget(id(), 'Request Pattern Details', 'h3', 20, { title_color: COLORS.navy }),
-						textWidget(id(), '<p>Share your required instrument patterns, lengths, or speciality focus by WhatsApp, phone, or email.</p>'),
+					cardPanel(id(), { width: pct(25), width_tablet: pct(100), width_mobile: pct(100) }, [
+						headingWidget(id(), '02', 'p', 26, { title_color: COLORS.crimson }),
+						headingWidget(id(), 'Inspect Codes', 'h3', 19, { title_color: COLORS.navy }),
+						textWidget(id(), '<p>Request the approved PDF catalogue by email and verify bite sizes, tip widths, hub fittings, or blade profiles.</p>'),
 					]),
-					cardPanel(id(), { width: pct(33.33), width_tablet: pct(100), width_mobile: pct(100) }, [
-						headingWidget(id(), '03', 'p', 28, { title_color: COLORS.navy }),
-						headingWidget(id(), 'Receive Catalogue Sheets', 'h3', 20, { title_color: COLORS.navy }),
-						textWidget(id(), '<p>Our team provides relevant catalogue pages and product documentation to support your clinical review.</p>'),
+					cardPanel(id(), { width: pct(25), width_tablet: pct(100), width_mobile: pct(100) }, [
+						headingWidget(id(), '03', 'p', 26, { title_color: COLORS.crimson }),
+						headingWidget(id(), 'Confirm Variants', 'h3', 19, { title_color: COLORS.navy }),
+						textWidget(id(), '<p>Check straight vs. curved tips, edge tiers (Supercut / TC), locking options, and compatibility in writing.</p>'),
+					]),
+					cardPanel(id(), { width: pct(25), width_tablet: pct(100), width_mobile: pct(100) }, [
+						headingWidget(id(), '04', 'p', 26, { title_color: COLORS.crimson }),
+						headingWidget(id(), 'Request Quotation', 'h3', 19, { title_color: COLORS.navy }),
+						textWidget(id(), '<p>Submit your itemized reference list via our Contact page or WhatsApp for a written quotation and documentation pack.</p>'),
 					]),
 				],
 				true
 			),
 		]),
-		sectionBox(id(), { flex_direction: 'column', flex_gap: gap(18), padding: box(16, 16, 48, 16) }, [
-			cardPanel(id(), { padding: box(48, 52, 48, 52), padding_mobile: box(26, 20, 26, 20) }, [
-				kickerWidget(id(), 'Product information checklist'),
-				headingWidget(id(), 'What to include in a clinical product enquiry', 'h2', 34),
-				textWidget(id(), '<p>To help our team respond quickly with the most relevant catalogue sections, share any of the following details:</p>'),
+		sectionBox(id(), { flex_direction: 'column', flex_gap: gap(18), padding: box(16, 16, 44, 16) }, [
+			cardPanel(id(), { padding: box(44, 48, 44, 48), padding_mobile: box(26, 20, 26, 20) }, [
+				kickerWidget(id(), 'Specialty catalogue directory'),
+				headingWidget(id(), 'Explore all seven clinical & veterinary ranges', 'h2', 34),
+				textWidget(
+					id(),
+					'<p>Each Medexos catalogue page summarizes verified product families from the PDF, outlines what to specify before ordering, and provides direct PDF catalogue delivery plus quotation links.</p>'
+				),
 				iconListWidget(
 					id(),
-					[
-						'Clinical discipline (human surgical speciality or veterinary practice)',
-						'Specific instrument type, pattern name, or reference description',
-						'Whether you need full speciality catalogues or individual item details',
-						'Your preferred response channel (WhatsApp, phone, or email)',
-					],
-					'prcl'
+					CATALOGUES.map((c) => `${c.title} (${c.editionMeta} · ${c.codeSeries})`),
+					'prdr'
 				),
 				buttonRow(id(), [
-					buttonWidget(id(), 'View Product Portfolio', '/portfolio/', 'primary'),
-					buttonWidget(id(), 'Contact our team', '/contact/', 'soft'),
+					buttonWidget(id(), 'Open Catalogue Hub', '/portfolio/', 'primary'),
+					buttonWidget(id(), 'Read Buying Guide', '/surgical-instrument-buying-guide/', 'soft'),
+					buttonWidget(id(), 'Contact Our Team', '/contact/', 'white'),
 				]),
 			]),
 		]),
-		contactCtaBand(id, 'Need details on a specific instrument?', 'Speak directly with Medexos Surgical Enterprises to request product information or catalogue documentation.'),
+		contactCtaBand(
+			id,
+			'Need details on a specific instrument pattern?',
+			'Send us the catalogue reference code or clinical description via WhatsApp, phone, or our Contact page.'
+		),
 	]);
 }
 
+// =========================================================================
+// 4. FOR B2B / SALES (DOPPKON /en/for-b2b-sales/ structure)
+// =========================================================================
 function buildB2bSalesTemplate() {
 	const id = makeIdFactory('mxb2');
 	return wrapTemplate('Medexos Surgical — For B2B / Sales', [
 		subpageHero(id, {
-			kicker: 'For Distributors, Procurement & Trade Buyers',
-			title: 'B2B surgical instrument supply & enquiries.',
-			lead: 'Medexos Surgical Enterprises supports medical distributors, purchasing departments, and commercial sales partners with responsive catalogue access, product information, and structured trade enquiries.',
+			kicker: 'For Distributors, Procurement & Wholesale Buyers',
+			title: 'B2B surgical instrument wholesale & commercial supply.',
+			lead: 'Medexos Surgical Enterprises supports regional distributors, hospital tenders, and OEM buyers with direct factory communication from Sialkot, complete PDF catalogues, and structured item-level quotations.',
 			buttons: [
 				buttonWidget(id(), 'Start a B2B partnership', '/b2b-partnerships/', 'primary'),
-				buttonWidget(id(), 'View catalogues', '/portfolio/', 'white'),
+				buttonWidget(id(), 'Request wholesale quote', '/contact/?enquiry=quote', 'white'),
 			],
 			image: {
 				file: 'b2b-consultant.jpg',
@@ -1037,9 +1085,9 @@ function buildB2bSalesTemplate() {
 				portrait: true,
 			},
 		}),
-		sectionBox(id(), { flex_direction: 'column', flex_gap: gap(18), padding: box(48, 16, 48, 16) }, [
-			kickerWidget(id(), 'Commercial support'),
-			headingWidget(id(), 'Supported B2B and purchasing enquiries.', 'h2', 40),
+		sectionBox(id(), { flex_direction: 'column', flex_gap: gap(18), padding: box(44, 16, 40, 16) }, [
+			kickerWidget(id(), 'What we offer trade buyers'),
+			headingWidget(id(), 'Structured commercial support for distributors and institutional procurement.', 'h2', 38),
 			container(
 				id(),
 				{
@@ -1053,24 +1101,33 @@ function buildB2bSalesTemplate() {
 				[
 					cardPanel(id(), { width: pct(33.33), width_tablet: pct(100), width_mobile: pct(100) }, [
 						headingWidget(id(), '01', 'p', 28, { title_color: COLORS.navy }),
-						headingWidget(id(), 'Distributor Catalogue Supply', 'h3', 20, { title_color: COLORS.navy }),
-						textWidget(id(), '<p>Request speciality catalogues and range overviews tailored to your regional clinical or veterinary market.</p>'),
+						headingWidget(id(), 'Wholesale & Bulk Orders', 'h3', 20, { title_color: COLORS.navy }),
+						textWidget(
+							id(),
+							'<p>Line-item quotations across individual reference codes, complete surgical trays, and recurring regional distributor restock orders.</p>'
+						),
 					]),
 					cardPanel(id(), { width: pct(33.33), width_tablet: pct(100), width_mobile: pct(100) }, [
 						headingWidget(id(), '02', 'p', 28, { title_color: COLORS.navy }),
-						headingWidget(id(), 'Purchasing & Quotation Support', 'h3', 20, { title_color: COLORS.navy }),
-						textWidget(id(), '<p>Submit instrument lists or target range requirements for direct commercial follow-up with our sales team.</p>'),
+						headingWidget(id(), 'Private-Label & OEM Enquiries', 'h3', 20, { title_color: COLORS.navy }),
+						textWidget(
+							id(),
+							'<p>Share your target specification, packaging, and marking preferences so our team can confirm feasible configurations in writing.</p>'
+						),
 					]),
 					cardPanel(id(), { width: pct(33.33), width_tablet: pct(100), width_mobile: pct(100) }, [
 						headingWidget(id(), '03', 'p', 28, { title_color: COLORS.navy }),
-						headingWidget(id(), 'Quality & Documentation Requests', 'h3', 20, { title_color: COLORS.navy }),
-						textWidget(id(), '<p>Coordinate product documentation and quality verification inquiries directly before placing trade orders.</p>'),
+						headingWidget(id(), 'Tender & Documentation Coordination', 'h3', 20, { title_color: COLORS.navy }),
+						textWidget(
+							id(),
+							'<p>Request available product specifications, labelling information, and supporting documentation matched to your exact quoted item list.</p>'
+						),
 					]),
 				],
 				true
 			),
 		]),
-		sectionBox(id(), { flex_direction: 'column', flex_gap: gap(18), padding: box(16, 16, 48, 16) }, [
+		sectionBox(id(), { flex_direction: 'column', flex_gap: gap(18), padding: box(16, 16, 44, 16) }, [
 			container(
 				id(),
 				{
@@ -1083,44 +1140,52 @@ function buildB2bSalesTemplate() {
 					border_width: box(1, 1, 1, 1),
 					border_color: COLORS.borderStrong,
 					border_radius: box(6, 6, 6, 6),
-					padding: box(48, 52, 48, 52),
+					padding: box(44, 48, 44, 48),
 					padding_mobile: box(26, 20, 26, 20),
 				},
 				[
-					kickerWidget(id(), 'Next steps for trade buyers'),
-					headingWidget(id(), 'How a commercial enquiry moves forward', 'h2', 34),
+					kickerWidget(id(), 'How a B2B enquiry moves forward'),
+					headingWidget(id(), 'From catalogue shortlist to written commercial offer', 'h2', 34),
 					iconListWidget(
 						id(),
 						[
-							'Review available ranges in our Product Portfolio',
-							'Share your target market, instrument categories, and enquiry volume',
-							'Discuss documentation, quality requirements, and commercial terms with our team',
+							'1. Shortlist your priority specialty catalogues in the Medexos Product Portfolio',
+							'2. Share destination market, customer channel, and itemized reference codes',
+							'3. Confirm material grades, packaging, and documentation requirements',
+							'4. Receive a written quotation and evaluation schedule directly from Sialkot',
 						],
 						'b2sl'
 					),
 					buttonRow(id(), [
 						buttonWidget(id(), 'Explore B2B Partnerships', '/b2b-partnerships/', 'primary'),
-						buttonWidget(id(), 'View Product Portfolio', '/portfolio/', 'white'),
-						buttonWidget(id(), 'Contact Sales', '/contact/', 'white'),
+						buttonWidget(id(), 'Read Distributor Guide', '/surgical-instrument-distributor-guide/', 'white'),
+						buttonWidget(id(), 'Catalogue Downloads', '/portfolio/', 'white'),
 					]),
 				],
 				true
 			),
 		]),
-		contactCtaBand(id, 'Planning a B2B or distributor order?', 'Reach out to discuss catalogue supply, product specifications, and commercial partnership options.'),
+		contactCtaBand(
+			id,
+			'Planning a wholesale or distributor order?',
+			'Send your itemized requirements through our Contact page or message us directly on WhatsApp.'
+		),
 	]);
 }
 
+// =========================================================================
+// 5. B2B PARTNERSHIPS (DOPPKON /en/b2b-2/ concise landing page)
+// =========================================================================
 function buildB2bPartnershipsTemplate() {
 	const id = makeIdFactory('mxbp');
 	return wrapTemplate('Medexos Surgical — B2B Partnerships', [
 		subpageHero(id, {
 			kicker: 'B2B Partnerships',
-			title: 'Start a commercial partnership with Medexos.',
-			lead: 'A focused entry point for medical distributors, trade buyers, and regional partners looking to evaluate Medexos Surgical Enterprises for long-term surgical instrument supply.',
+			title: 'Start a commercial distribution partnership with Medexos.',
+			lead: 'A direct, focused entry point for regional surgical distributors, importers, and procurement partners evaluating Medexos Surgical Enterprises for recurring instrument and veterinary implant supply.',
 			buttons: [
-				buttonWidget(id(), 'WhatsApp Enquiry', WHATSAPP_URL, 'primary', { external: true, icon: 'whatsapp' }),
-				buttonWidget(id(), 'Contact our team', '/contact/', 'white'),
+				buttonWidget(id(), 'Request partnership review', '/contact/?enquiry=partnership', 'primary'),
+				buttonWidget(id(), 'WhatsApp Enquiry', WHATSAPP_URL, 'white', { external: true, icon: 'whatsapp' }),
 			],
 			image: {
 				file: 'b2b-consultant.jpg',
@@ -1130,7 +1195,7 @@ function buildB2bPartnershipsTemplate() {
 				portrait: true,
 			},
 		}),
-		sectionBox(id(), { flex_direction: 'column', flex_gap: gap(18), padding: box(48, 16, 48, 16) }, [
+		sectionBox(id(), { flex_direction: 'column', flex_gap: gap(18), padding: box(40, 16, 44, 16) }, [
 			container(
 				id(),
 				{
@@ -1144,13 +1209,14 @@ function buildB2bPartnershipsTemplate() {
 				[
 					cardPanel(id(), { width: pct(50), width_tablet: pct(100), width_mobile: pct(100) }, [
 						kickerWidget(id(), 'Why partner with Medexos'),
-						headingWidget(id(), 'Direct access from enquiry to catalogue review.', 'h2', 30),
+						headingWidget(id(), 'Direct manufacturer access across seven product lines.', 'h2', 28),
 						iconListWidget(
 							id(),
 							[
-								'Dedicated point of contact for distributor and trade enquiries',
-								'Human healthcare and veterinary surgical instrument portfolios',
-								'Prompt responses via WhatsApp, telephone, and email',
+								'Single point of contact in Sialkot for quotes, catalogues, and documentation',
+								'Seven complete specialty PDFs spanning human surgical & veterinary orthopedic ranges',
+								'Transparent item-code quoting for repeat distributor stock orders',
+								'Direct WhatsApp, telephone, and email follow-up',
 							],
 							'bpwl'
 						),
@@ -1165,15 +1231,16 @@ function buildB2bPartnershipsTemplate() {
 							border_color: COLORS.borderStrong,
 						},
 						[
-							kickerWidget(id(), 'Start the conversation'),
-							headingWidget(id(), 'Tell us about your market and requirements.', 'h2', 30),
+							kickerWidget(id(), 'What to share first'),
+							headingWidget(id(), 'Introduce your market and priority ranges.', 'h2', 28),
 							textWidget(
 								id(),
-								'<p>Share your company name, target surgical categories, and whether you are seeking general catalogues or specific product quotations. Our team will follow up directly.</p>'
+								'<p>Include your company name, country/region, priority Medexos catalogues, and estimated initial order scope. Our commercial team will respond directly with catalogue access and next steps.</p>'
 							),
 							buttonRow(id(), [
-								buttonWidget(id(), 'For B2B / Sales Overview', '/for-b2b-sales/', 'white'),
-								buttonWidget(id(), 'Product Portfolio', '/portfolio/', 'primary'),
+								buttonWidget(id(), 'Open Contact Form', '/contact/?enquiry=partnership', 'primary'),
+								buttonWidget(id(), 'For B2B / Sales', '/for-b2b-sales/', 'white'),
+								buttonWidget(id(), 'Product Portfolio', '/portfolio/', 'white'),
 							]),
 						]
 					),
@@ -1181,20 +1248,27 @@ function buildB2bPartnershipsTemplate() {
 				true
 			),
 		]),
-		contactCtaBand(id, 'Ready to begin a partnership enquiry?', 'Message us directly on WhatsApp or visit the Contact page to connect with Medexos Surgical Enterprises.'),
+		contactCtaBand(
+			id,
+			'Ready to evaluate a Medexos distribution partnership?',
+			'Message our team on WhatsApp or send a structured partnership enquiry on the Contact page.'
+		),
 	]);
 }
 
+// =========================================================================
+// 6. QUALITY (DOPPKON /en/quality/ quote-led structure, strictly verified claims)
+// =========================================================================
 function buildQualityTemplate() {
 	const id = makeIdFactory('mxql');
 	return wrapTemplate('Medexos Surgical — Quality', [
 		subpageHero(id, {
 			kicker: 'Quality & Documentation',
-			title: 'Committed to reliable surgical instrumentation.',
-			lead: 'Medexos Surgical Enterprises prioritizes clear product specifications, responsive documentation support, and transparent communication with clinical and B2B buyers.',
+			title: 'Built on specification accuracy and transparent product records.',
+			lead: 'Medexos Surgical Enterprises supports clinical and B2B procurement teams with clearly coded catalogues, verified material callouts across our product lines, and direct documentation follow-up against quoted item references.',
 			buttons: [
-				buttonWidget(id(), 'Request quality documentation', '/contact/', 'primary'),
-				buttonWidget(id(), 'Explore portfolio', '/portfolio/', 'white'),
+				buttonWidget(id(), 'Request documentation', '/contact/?enquiry=documentation', 'primary'),
+				buttonWidget(id(), 'Documentation guide', '/surgical-instrument-documentation-guide/', 'white'),
 			],
 			image: {
 				file: 'manufacturing-precision.jpg',
@@ -1203,9 +1277,35 @@ function buildQualityTemplate() {
 				position: 'center center',
 			},
 		}),
-		sectionBox(id(), { flex_direction: 'column', flex_gap: gap(20), padding: box(48, 16, 48, 16) }, [
-			kickerWidget(id(), 'Confirmed Medexos practices'),
-			headingWidget(id(), 'How we handle quality enquiries and product documentation.', 'h2', 40),
+		sectionBox(id(), { padding: box(16, 16, 28, 16) }, [
+			container(
+				id(),
+				{
+					content_width: 'full',
+					flex_direction: 'column',
+					flex_gap: gap(14),
+					background_background: 'classic',
+					background_color: COLORS.navyDeep,
+					border_radius: box(6, 6, 6, 6),
+					padding: box(44, 52, 44, 52),
+					padding_mobile: box(28, 22, 28, 22),
+				},
+				[
+					kickerWidget(id(), 'Our quality principle', '#9dc5ea'),
+					headingWidget(
+						id(),
+						'“Reliable surgical procurement begins when every item code, material grade, and documentation requirement is confirmed clearly in writing before an order is placed.”',
+						'h2',
+						30,
+						{ title_color: COLORS.white }
+					),
+				],
+				true
+			),
+		]),
+		sectionBox(id(), { flex_direction: 'column', flex_gap: gap(20), padding: box(32, 16, 44, 16) }, [
+			kickerWidget(id(), 'Verified catalogue practices'),
+			headingWidget(id(), 'Material specifications and documentation transparency across our ranges.', 'h2', 36),
 			container(
 				id(),
 				{
@@ -1219,37 +1319,53 @@ function buildQualityTemplate() {
 				[
 					cardPanel(id(), { width: pct(33.33), width_tablet: pct(100), width_mobile: pct(100) }, [
 						headingWidget(id(), '01', 'p', 28, { title_color: COLORS.navy }),
-						headingWidget(id(), 'Specification Clarity', 'h3', 20, { title_color: COLORS.navy }),
-						textWidget(id(), '<p>We work directly with buyers to clarify instrument patterns, intended human or veterinary applications, and catalogue details before order confirmation.</p>'),
+						headingWidget(id(), 'Documented Catalogue Specs', 'h3', 20, { title_color: COLORS.navy }),
+						textWidget(
+							id(),
+							'<p>Our catalogues specify concrete technical details where published — including titanium ophthalmic micro-forceps, AISI 304 ISO 7376 compatible laryngoscopes, Tungsten Carbide and Supercut scissors, and sharpness-tested Kerrison bone punches.</p>'
+						),
 					]),
 					cardPanel(id(), { width: pct(33.33), width_tablet: pct(100), width_mobile: pct(100) }, [
 						headingWidget(id(), '02', 'p', 28, { title_color: COLORS.navy }),
-						headingWidget(id(), 'Direct Documentation Requests', 'h3', 20, { title_color: COLORS.navy }),
-						textWidget(id(), '<p>Customers and procurement teams can request current product sheets and available compliance documentation directly via email, telephone, or WhatsApp.</p>'),
+						headingWidget(id(), 'Item-Level Documentation', 'h3', 20, { title_color: COLORS.navy }),
+						textWidget(
+							id(),
+							'<p>Procurement and quality teams can request product specifications, labelling details, and available compliance records tied directly to the item codes and destination market on their quotation.</p>'
+						),
 					]),
 					cardPanel(id(), { width: pct(33.33), width_tablet: pct(100), width_mobile: pct(100) }, [
 						headingWidget(id(), '03', 'p', 28, { title_color: COLORS.navy }),
-						headingWidget(id(), 'Responsive Follow-Up', 'h3', 20, { title_color: COLORS.navy }),
-						textWidget(id(), '<p>Questions regarding handling, range suitability, or commercial documentation are routed directly to our team for timely answers.</p>'),
+						headingWidget(id(), 'Written Compatibility Checks', 'h3', 20, { title_color: COLORS.navy }),
+						textWidget(
+							id(),
+							'<p>For modular assemblies such as retractor frames/blades, cannula hub connectors, and veterinary TTA implant sets, our team confirms fitting and sizing compatibility in writing prior to dispatch.</p>'
+						),
 					]),
 				],
 				true
 			),
 		]),
-		contactCtaBand(id, 'Need quality or product documentation?', 'Contact our team directly to request current documentation for your evaluation or procurement process.'),
+		contactCtaBand(
+			id,
+			'Need product specifications or compliance documentation?',
+			'Send your shortlisted item codes and destination market to receive direct documentation guidance from Medexos.'
+		),
 	]);
 }
 
+// =========================================================================
+// 7. PORTFOLIO / CATALOGUE DOWNLOADS HUB (DOPPKON /en/portfolio/)
+// =========================================================================
 function buildPortfolioTemplate() {
 	const id = makeIdFactory('mxpf');
 	return wrapTemplate('Medexos Surgical — Product Portfolio / Catalogues', [
 		subpageHero(id, {
-			kicker: 'Product Portfolio',
-			title: 'Surgical instrument catalogues.',
-			lead: 'Browse our surgical instrument ranges across human healthcare and veterinary applications. Published Medexos catalogues appear automatically below and link directly to their individual catalogue pages.',
+			kicker: 'Catalogue Downloads Hub',
+			title: 'Seven surgical instrument catalogues.',
+			lead: 'Browse our complete portfolio covering human surgical specialties and veterinary orthopedic implants. Select any catalogue below to inspect verified product groupings, request the approved PDF link by email, or submit a quotation enquiry.',
 			buttons: [
-				buttonWidget(id(), 'Request a catalogue', '/contact/', 'primary'),
-				buttonWidget(id(), 'For B2B / Sales', '/for-b2b-sales/', 'white'),
+				buttonWidget(id(), 'Request wholesale quote', '/contact/?enquiry=quote', 'primary'),
+				buttonWidget(id(), 'WhatsApp Enquiry', WHATSAPP_URL, 'white', { external: true, icon: 'whatsapp' }),
 			],
 			image: {
 				file: 'surgical-instruments-blueprint.jpg',
@@ -1257,34 +1373,47 @@ function buildPortfolioTemplate() {
 				fit: 'contain',
 			},
 		}),
-		sectionBox(id(), { _element_id: 'catalogues', flex_direction: 'column', flex_gap: gap(14), padding: box(40, 16, 64, 16) }, [
-			kickerWidget(id(), 'Available ranges'),
-			headingWidget(id(), 'Our catalogues.', 'h2', 42),
+		sectionBox(id(), { _element_id: 'catalogues', flex_direction: 'column', flex_gap: gap(14), padding: box(36, 16, 48, 16) }, [
+			kickerWidget(id(), 'Available editions'),
+			headingWidget(id(), 'Request any Medexos PDF catalogue.', 'h2', 40),
 			textWidget(
 				id(),
-				'<p>Select a published catalogue below to explore available instrument sets, or contact our team if you require a specific surgical speciality sheet.</p>'
+				'<p>Every Medexos catalogue has its own dedicated page with item-code families, procurement checklists, direct PDF email delivery, and quotation links.</p>'
 			),
 			widget(id(), 'shortcode', { shortcode: '[medexos_catalogues]' }),
 		]),
-		contactCtaBand(id, 'Looking for a specific instrument or speciality range?', 'Contact Medexos Surgical Enterprises to request product sheets or discuss your catalogue requirements.'),
+		sectionBox(id(), { flex_direction: 'column', flex_gap: gap(18), padding: box(12, 16, 44, 16) }, [
+			cardPanel(id(), { background_color: COLORS.softBlue, border_color: COLORS.borderStrong, padding: box(40, 44, 40, 44) }, [
+				kickerWidget(id(), 'Supporting procurement resources'),
+				headingWidget(id(), 'Practical buying & documentation guides', 'h2', 32),
+				textWidget(
+					id(),
+					'<p>Use our four buyer preparation guides to organize reference codes, verify component compatibility, and prepare distributor or documentation requests.</p>'
+				),
+				buttonRow(id(), [
+					buttonWidget(id(), 'Surgical Buying Guide', '/surgical-instrument-buying-guide/', 'white'),
+					buttonWidget(id(), 'Spinal & Retractor Guide', '/orthopedic-spinal-and-retractor-buying-guide/', 'white'),
+					buttonWidget(id(), 'Documentation Guide', '/surgical-instrument-documentation-guide/', 'white'),
+					buttonWidget(id(), 'Distributor Guide', '/surgical-instrument-distributor-guide/', 'white'),
+				]),
+			]),
+		]),
+		contactCtaBand(
+			id,
+			'Looking for a specific instrument or bulk pricing?',
+			'Contact Medexos Surgical Enterprises with your catalogue codes or target specialty requirements.'
+		),
 	]);
 }
 
+// =========================================================================
+// 8. CONTACT (DOPPKON /en/contact/ hierarchy & verified Medexos details)
+// =========================================================================
 function buildContactTemplate() {
 	const id = makeIdFactory('mxct');
 	return wrapTemplate('Medexos Surgical — Contact', [
-		subpageHero(id, {
-			kicker: 'Contact Medexos Surgical Enterprises',
-			title: 'We are here to help with your enquiry.',
-			lead: 'Reach our team directly via WhatsApp, telephone, or email for product information, catalogue requests, and B2B commercial discussions.',
-			buttons: [
-				buttonWidget(id(), 'WhatsApp Enquiry', WHATSAPP_URL, 'primary', { external: true, icon: 'whatsapp' }),
-				buttonWidget(id(), 'Email our team', 'mailto:info@medexossurgical.com', 'white', { icon: 'none' }),
-			],
-		}),
-		sectionBox(id(), { flex_direction: 'column', flex_gap: gap(20), padding: box(40, 16, 64, 16) }, [
-			kickerWidget(id(), 'Verified contact channels'),
-			headingWidget(id(), 'Direct ways to reach our team.', 'h2', 38),
+		// Split Contact Hero with dark quick-info card (DOPPKON /en/contact/ pattern)
+		sectionBox(id(), { padding: box(0, 16, 28, 16), padding_mobile: box(0, 12, 20, 12) }, [
 			container(
 				id(),
 				{
@@ -1292,31 +1421,159 @@ function buildContactTemplate() {
 					flex_direction: 'row',
 					flex_direction_tablet: 'column',
 					flex_direction_mobile: 'column',
-					flex_gap: gap(22),
-					padding: box(8, 0, 0, 0),
+					flex_align_items: 'stretch',
+					flex_gap: gap(28),
+					background_background: 'classic',
+					background_color: COLORS.white,
+					border_border: 'solid',
+					border_width: box(1, 1, 1, 1),
+					border_color: COLORS.border,
+					border_radius: box(6, 6, 6, 6),
+					padding: box(48, 52, 48, 52),
+					padding_tablet: box(32, 24, 32, 24),
+					padding_mobile: box(24, 18, 24, 18),
+					css_classes: 'mx-hero-pattern',
 				},
 				[
-					cardPanel(id(), { width: pct(33.33), width_tablet: pct(100), width_mobile: pct(100) }, [
-						headingWidget(id(), 'WhatsApp Enquiry', 'h3', 22, { title_color: COLORS.navy }),
-						textWidget(id(), '<p>Fastest channel for product questions, catalogue requests, and initial B2B introductions. Default number: <strong>+92 329 6324928</strong>.</p>'),
-						buttonRow(id(), [
-							buttonWidget(id(), 'Message on WhatsApp', WHATSAPP_URL, 'primary', { external: true, icon: 'whatsapp' }),
-						]),
-					]),
-					cardPanel(id(), { width: pct(33.33), width_tablet: pct(100), width_mobile: pct(100) }, [
-						headingWidget(id(), 'Telephone', 'h3', 22, { title_color: COLORS.navy }),
-						textWidget(id(), '<p>Speak directly with Medexos Surgical Enterprises for urgent product or commercial queries.</p><p><strong>+92 329 6324928</strong></p>'),
-						buttonRow(id(), [
-							buttonWidget(id(), 'Call +92 329 6324928', 'tel:+923296324928', 'white', { icon: 'none' }),
-						]),
-					]),
-					cardPanel(id(), { width: pct(33.33), width_tablet: pct(100), width_mobile: pct(100) }, [
-						headingWidget(id(), 'Email', 'h3', 22, { title_color: COLORS.navy }),
-						textWidget(id(), '<p>Send instrument lists, catalogue requests, or formal procurement enquiries to our inbox.</p><p><strong>info@medexossurgical.com</strong></p>'),
-						buttonRow(id(), [
-							buttonWidget(id(), 'info@medexossurgical.com', 'mailto:info@medexossurgical.com', 'white', { icon: 'none' }),
-						]),
-					]),
+					container(
+						id(),
+						{
+							content_width: 'full',
+							width: pct(56),
+							width_tablet: pct(100),
+							width_mobile: pct(100),
+							flex_direction: 'column',
+							flex_justify_content: 'center',
+							flex_gap: gap(14),
+							padding: box(0, 0, 0, 0),
+						},
+						[
+							kickerWidget(id(), 'Direct communication'),
+							headingWidget(id(), 'Contact.', 'h1', 54),
+							textWidget(
+								id(),
+								'<p>Whether you need an approved specialty catalogue PDF, an itemized wholesale quotation, or a commercial distribution discussion, reach Medexos Surgical Enterprises directly using the form or verified channels alongside.</p>',
+								{ typography_font_size: px(17) }
+							),
+							buttonRow(id(), [
+								buttonWidget(id(), 'WhatsApp Enquiry', WHATSAPP_URL, 'primary', { external: true, icon: 'whatsapp' }),
+								buttonWidget(id(), 'Catalogue Downloads', '/portfolio/', 'soft'),
+							]),
+						],
+						true
+					),
+					container(
+						id(),
+						{
+							content_width: 'full',
+							width: pct(44),
+							width_tablet: pct(100),
+							width_mobile: pct(100),
+							flex_direction: 'column',
+							flex_justify_content: 'space-between',
+							flex_gap: gap(14),
+							background_background: 'classic',
+							background_color: COLORS.navyDeep,
+							border_radius: box(6, 6, 6, 6),
+							padding: box(32, 32, 32, 32),
+							padding_mobile: box(24, 20, 24, 20),
+						},
+						[
+							kickerWidget(id(), 'Medexos Surgical Enterprises', '#9dc5ea'),
+							headingWidget(id(), 'Direct office & trade channels', 'h2', 24, { title_color: COLORS.white }),
+							textWidget(
+								id(),
+								`<p><strong>Telephone &amp; WhatsApp</strong><br><a href="${BUSINESS.phoneHref}">${BUSINESS.phone}</a></p><p><strong>Email</strong><br><a href="mailto:${BUSINESS.email}">${BUSINESS.email}</a></p><p><strong>Address</strong><br>${BUSINESS.addressLine}<br>${BUSINESS.city} &ndash; ${BUSINESS.postalCode}, ${BUSINESS.country}</p>`,
+								{ text_color: COLORS.white }
+							),
+							buttonRow(id(), [
+								buttonWidget(id(), 'Instagram', BUSINESS.social.instagram, 'white', { external: true, icon: 'none' }),
+								buttonWidget(id(), 'LinkedIn', BUSINESS.social.linkedin, 'white', { external: true, icon: 'none' }),
+							]),
+						],
+						true
+					),
+				],
+				true
+			),
+		]),
+
+		// Main Enquiry / Quotation Form + Office Address & Routing Card
+		sectionBox(id(), { _element_id: 'enquiry-form', padding: box(20, 16, 48, 16) }, [
+			container(
+				id(),
+				{
+					content_width: 'full',
+					flex_direction: 'row',
+					flex_direction_tablet: 'column',
+					flex_direction_mobile: 'column',
+					flex_align_items: 'flex-start',
+					flex_gap: gap(28),
+					padding: box(0, 0, 0, 0),
+				},
+				[
+					cardPanel(
+						id(),
+						{
+							width: pct(60),
+							width_tablet: pct(100),
+							width_mobile: pct(100),
+							padding: box(40, 40, 40, 40),
+							padding_mobile: box(24, 20, 24, 20),
+						},
+						[
+							kickerWidget(id(), 'Write to us'),
+							headingWidget(id(), 'Send a quotation or product enquiry', 'h2', 32),
+							textWidget(
+								id(),
+								'<p>Select your enquiry type and relevant catalogue range below. Include reference codes, quantities, and destination market if you are requesting a written commercial quotation.</p>'
+							),
+							widget(id(), 'shortcode', { shortcode: '[medexos_contact_form]' }),
+						]
+					),
+					container(
+						id(),
+						{
+							content_width: 'full',
+							width: pct(40),
+							width_tablet: pct(100),
+							width_mobile: pct(100),
+							flex_direction: 'column',
+							flex_gap: gap(22),
+							padding: box(0, 0, 0, 0),
+						},
+						[
+							cardPanel(id(), {}, [
+								kickerWidget(id(), 'Manufacturing & export location'),
+								headingWidget(id(), 'Sialkot Office Address', 'h3', 22, { title_color: COLORS.navy }),
+								textWidget(
+									id(),
+									`<p><strong>${BUSINESS.name}</strong><br>${BUSINESS.addressLine}<br>${BUSINESS.city} &ndash; ${BUSINESS.postalCode}, ${BUSINESS.country}</p>`
+								),
+								buttonRow(id(), [
+									buttonWidget(id(), 'Open in Google Maps', BUSINESS.mapsSearchUrl, 'soft', { external: true }),
+								]),
+							]),
+							cardPanel(id(), { background_color: COLORS.softBlue, border_color: COLORS.borderStrong }, [
+								kickerWidget(id(), 'Faster routing'),
+								headingWidget(id(), 'What helps us quote faster', 'h3', 22, { title_color: COLORS.navy }),
+								iconListWidget(
+									id(),
+									[
+										'Catalogue name and exact item codes (e.g., MRP, MTA, MLY, MLC, MPC, MI)',
+										'Required quantities per code or complete procedure tray count',
+										'Destination country and any required product documentation',
+									],
+									'cthl'
+								),
+								buttonRow(id(), [
+									buttonWidget(id(), 'Browse Catalogues', '/portfolio/', 'primary'),
+									buttonWidget(id(), 'Buying Guide', '/surgical-instrument-buying-guide/', 'white'),
+								]),
+							]),
+						],
+						true
+					),
 				],
 				true
 			),
@@ -1324,153 +1581,405 @@ function buildContactTemplate() {
 	]);
 }
 
-function buildLegalTemplate(prefix, pageTitle, lead, reviewItems, sections) {
+// =========================================================================
+// 9–11. LEGAL PAGES (Kept as Drafts with review notices)
+// =========================================================================
+function buildLegalTemplate(slug, prefix, title, subtitle, reviewItems, sections) {
 	const id = makeIdFactory(prefix);
-	const docChildren = [
-		reviewNoticeBox(
-			id,
-			'Draft Legal Page — Review Required Before Publishing',
-			`<p>Keep this WordPress page in <strong>Draft</strong> status until Medexos Surgical Enterprises reviews and completes every flagged item below. Once approved and published, the theme footer automatically adds the link.</p><ul>${reviewItems.map((item) => `<li><strong>[REVIEW REQUIRED]</strong> ${item}</li>`).join('')}</ul>`
-		),
-	];
-
-	for (const sec of sections) {
-		docChildren.push(headingWidget(id(), sec.heading, 'h2', 24, { title_color: COLORS.navy, _margin: box(16, 0, 0, 0) }));
-		docChildren.push(textWidget(id(), sec.body));
-	}
-
-	return wrapTemplate(`Medexos Surgical — ${pageTitle} (Draft)`, [
+	return wrapTemplate(`Medexos Surgical — ${title} (Draft)`, [
 		subpageHero(id, {
-			kicker: 'Draft for Review',
-			title: pageTitle,
-			lead,
+			kicker: 'Draft legal page — review before publishing',
+			title,
+			lead: subtitle,
 		}),
-		sectionBox(id(), { flex_direction: 'column', padding: box(24, 16, 72, 16) }, [
-			cardPanel(id(), { padding: box(48, 52, 48, 52), padding_mobile: box(24, 20, 24, 20) }, docChildren),
+		sectionBox(id(), { flex_direction: 'column', flex_gap: gap(20), padding: box(24, 16, 68, 16) }, [
+			reviewNoticeBox(
+				id,
+				'REVIEW REQUIRED — Keep as Draft Until Legal Approval',
+				`<p>Confirm the following Medexos Surgical Enterprises details with legal counsel before publishing <code>/${slug}/</code>:</p><ul>${reviewItems.map((item) => `<li>${item}</li>`).join('')}</ul>`
+			),
+			cardPanel(id(), { padding: box(44, 48, 44, 48), padding_mobile: box(24, 20, 24, 20) }, [
+				...sections.flatMap((sec) => [
+					headingWidget(id(), sec.heading, 'h2', 24, { title_color: COLORS.navy }),
+					textWidget(id(), sec.body),
+				]),
+			]),
 		]),
 	]);
 }
 
-const TEMPLATES = {
-	'home.json': buildHomeTemplate(),
-	'who-we-are.json': buildAboutTemplate(),
-	'for-professionals.json': buildProfessionalsTemplate(),
-	'for-b2b-sales.json': buildB2bSalesTemplate(),
-	'b2b-partnerships.json': buildB2bPartnershipsTemplate(),
-	'quality.json': buildQualityTemplate(),
-	'portfolio.json': buildPortfolioTemplate(),
-	'contact.json': buildContactTemplate(),
-	'legal-notice.json': buildLegalTemplate(
-		'mxln',
-		'Legal Notice',
-		'Draft corporate and website publisher notice for Medexos Surgical Enterprises. Complete all flagged fields before publishing.',
-		[
-			'Full registered legal name and business entity type (e.g., sole proprietorship, partnership, private limited company).',
-			'Registered physical street address, city, postal code, and country.',
-			'Authorized representative / director name(s).',
-			'Company registration number, tax / NTN / VAT / sales tax registration numbers (as applicable).',
-			'Applicable regulatory authority disclosures, if required in your jurisdiction.',
-		],
-		[
-			{
-				heading: '1. Website Publisher',
-				body: '<p><strong>Medexos Surgical Enterprises</strong><br>[REVIEW REQUIRED: Legal entity form and registered street address, city, postal code, country]</p>',
-			},
-			{
-				heading: '2. Represented By',
-				body: '<p>[REVIEW REQUIRED: Full name(s) and title(s) of authorized managing director(s) or legal representative(s).]</p>',
-			},
-			{
-				heading: '3. Contact Details',
-				body: '<p>Telephone / WhatsApp: +92 329 6324928<br>Email: info@medexossurgical.com</p>',
-			},
-			{
-				heading: '4. Registration & Tax Information',
-				body: '<p>[REVIEW REQUIRED: Commercial register / SECP / chamber registration number and applicable tax or VAT identifiers.]</p>',
-			},
-			{
-				heading: '5. Responsibility for Content & External Links',
-				body: '<p>Information on this website is maintained for product and commercial enquiry purposes. [REVIEW REQUIRED: Confirm jurisdiction-specific liability and copyright notices with legal counsel before publishing.]</p>',
-			},
-		]
-	),
-	'privacy-policy.json': buildLegalTemplate(
-		'mxpp',
-		'Privacy Policy',
-		'Draft privacy notice outlining how Medexos Surgical Enterprises handles enquiry and website data. Complete all flagged policy decisions before publishing.',
-		[
-			'Name and registered physical address of the Data Controller.',
-			'Web hosting provider name, server location, and log retention period.',
-			'Disclosure of external services used on the live WordPress site (WhatsApp click-to-chat, Google Fonts or self-hosted fonts, contact form plugins, analytics, or cookie consent tool).',
-			'Applicable data protection laws (e.g., GDPR for EU visitors, UK GDPR, or local regulations) and data retention periods.',
-		],
-		[
-			{
-				heading: '1. Data Controller',
-				body: '<p><strong>Medexos Surgical Enterprises</strong><br>[REVIEW REQUIRED: Registered postal address]<br>Email: info@medexossurgical.com<br>Telephone: +92 329 6324928</p>',
-			},
-			{
-				heading: '2. Hosting & Server Access Logs',
-				body: '<p>[REVIEW REQUIRED: Insert your WordPress hosting provider name, data centre region, and server log retention period for technical security and site delivery.]</p>',
-			},
-			{
-				heading: '3. Enquiries via Email, Telephone & WhatsApp',
-				body: '<p>When you contact us by email, telephone, or WhatsApp, we process the contact and enquiry details you share in order to respond to your request. Note that clicking a WhatsApp enquiry link opens WhatsApp (a third-party messaging service governed by its own privacy policy). [REVIEW REQUIRED: Confirm retention timeframe and lawful basis wording.]</p>',
-			},
-			{
-				heading: '4. Fonts, Cookies & Embedded Services',
-				body: '<p>[REVIEW REQUIRED: Document whether Google Fonts are loaded remotely or self-hosted, whether cookies/analytics are enabled, and include your cookie consent policy if applicable.]</p>',
-			},
-			{
-				heading: '5. Your Rights',
-				body: '<p>You may contact info@medexossurgical.com to request information about, correction of, or deletion of personal data you have submitted to us. [REVIEW REQUIRED: Align exact statutory rights and supervisory authority disclosures with your target jurisdictions.]</p>',
-			},
-		]
-	),
-	'terms-and-conditions.json': buildLegalTemplate(
-		'mxtc',
-		'Terms and Conditions',
-		'Draft general terms and conditions for commercial enquiries, quotations, and supply by Medexos Surgical Enterprises. Review with legal counsel before publishing.',
-		[
-			'Governing law, place of performance, and court of jurisdiction.',
-			'Quotation validity period, Incoterms / shipping terms, delivery lead times, and transfer of risk.',
-			'Payment terms, accepted currencies, taxes/customs duties, and title retention clauses.',
-			'Inspection window for incoming goods, warranty duration, returns/repairs policy, and liability limits.',
-			'Medical device / surgical instrument handling, sterilization, and traceability obligations applicable to buyers.',
-		],
-		[
-			{
-				heading: '1. Scope & Applicability',
-				body: '<p>These draft Terms and Conditions are intended to govern commercial quotations, orders, and supply of surgical instruments by Medexos Surgical Enterprises to business and professional buyers. [REVIEW REQUIRED: Confirm whether consumer sales are excluded.]</p>',
-			},
-			{
-				heading: '2. Quotations, Orders & Contract Formation',
-				body: '<p>Product listings and catalogues on this website serve as non-binding product information. A binding contract is formed only upon written order confirmation by Medexos Surgical Enterprises. [REVIEW REQUIRED: Confirm quotation validity and order modification rules.]</p>',
-			},
-			{
-				heading: '3. Pricing, Payment & Delivery Terms',
-				body: '<p>[REVIEW REQUIRED: Specify currency, applicable Incoterms, packaging/freight responsibilities, payment milestones, and late-payment terms.]</p>',
-			},
-			{
-				heading: '4. Inspection, Warranty & Instrument Use',
-				body: '<p>Surgical instruments must be inspected upon receipt and handled, cleaned, sterilized, and maintained only by qualified personnel in accordance with applicable clinical standards. [REVIEW REQUIRED: Define defect notification period, warranty terms, and liability limitations.]</p>',
-			},
-			{
-				heading: '5. Confidentiality, Technical Information & Governing Law',
-				body: '<p>[REVIEW REQUIRED: Confirm confidentiality obligations, intellectual property terms for custom drawings/specifications, governing law, and exclusive jurisdiction.]</p>',
-			},
-		]
-	),
-};
+// =========================================================================
+// 12–18. SEVEN DEDICATED COMMERCIAL CATALOGUE PILLAR PAGES
+// =========================================================================
+function buildCataloguePillarTemplate(cat, index) {
+	const id = makeIdFactory(`mxc${index + 1}`);
+	const quoteUrl = `/contact/?enquiry=quote&catalogue=${cat.slug}`;
+	const coverUrl = `${COVER_BASE}${cat.coverFile}`;
+
+	const relatedCatButtons = cat.relatedCatalogues.map((relSlug) => {
+		const target = CATALOGUES.find((c) => c.slug === relSlug);
+		return buttonWidget(id(), target ? target.title : relSlug, `/${relSlug}/`, 'white');
+	});
+
+	const relatedGuideButtons = cat.relatedGuides.map((gSlug) => {
+		const guide = SUPPORTING_GUIDES.find((g) => g.slug === gSlug);
+		return buttonWidget(id(), guide ? guide.title : gSlug, `/${gSlug}/`, 'soft');
+	});
+
+	return wrapTemplate(`Medexos Surgical — ${cat.title} Catalogue`, [
+		// 1. Commercial Hero with real cover image & dual CTAs
+		sectionBox(id(), { padding: box(0, 16, 28, 16), padding_mobile: box(0, 12, 20, 12) }, [
+			container(
+				id(),
+				{
+					content_width: 'full',
+					flex_direction: 'row',
+					flex_direction_tablet: 'column',
+					flex_direction_mobile: 'column',
+					flex_align_items: 'center',
+					flex_gap: gap(48, 28),
+					background_background: 'classic',
+					background_color: COLORS.white,
+					border_border: 'solid',
+					border_width: box(1, 1, 1, 1),
+					border_color: COLORS.border,
+					border_radius: box(6, 6, 6, 6),
+					padding: box(48, 52, 48, 52),
+					padding_tablet: box(32, 24, 32, 24),
+					padding_mobile: box(24, 18, 24, 18),
+					css_classes: 'mx-hero-pattern',
+				},
+				[
+					container(
+						id(),
+						{
+							content_width: 'full',
+							width: pct(58),
+							width_tablet: pct(100),
+							width_mobile: pct(100),
+							flex_direction: 'column',
+							flex_gap: gap(14),
+							padding: box(0, 0, 0, 0),
+						},
+						[
+							kickerWidget(id(), `Commercial Product Catalogue · ${cat.editionMeta}`),
+							headingWidget(id(), `${cat.title}.`, 'h1', 46),
+							textWidget(id(), `<p>${cat.commercialIntro}</p>`, { typography_font_size: px(16) }),
+							textWidget(
+								id(),
+								`<p><strong>Code Series:</strong> ${cat.codeSeries} &middot; <strong>Edition:</strong> ${cat.editionMeta} &middot; <strong>Supply:</strong> Wholesale, Distributor &amp; Clinic Enquiries</p>`,
+								{
+									text_color: COLORS.navy,
+									typography_font_family: 'Plus Jakarta Sans',
+									typography_font_size: px(14),
+									_border_border: 'solid',
+									_border_width: box(1, 0, 0, 0),
+									_border_color: COLORS.borderStrong,
+									_padding: box(14, 0, 0, 0),
+								}
+							),
+							buttonRow(id(), [
+								buttonWidget(id(), 'Request Catalogue PDF', '#request-catalogue', 'primary'),
+								buttonWidget(id(), 'Request Quote', quoteUrl, 'soft'),
+								buttonWidget(id(), 'WhatsApp Enquiry', WHATSAPP_URL, 'white', { external: true, icon: 'whatsapp' }),
+							]),
+						],
+						true
+					),
+					container(
+						id(),
+						{
+							content_width: 'full',
+							width: pct(42),
+							width_tablet: pct(100),
+							width_mobile: pct(100),
+							background_background: 'classic',
+							background_color: COLORS.tint,
+							border_border: 'solid',
+							border_width: box(1, 1, 1, 1),
+							border_color: COLORS.border,
+							border_radius: box(6, 6, 6, 6),
+							padding: box(20, 20, 20, 20),
+						},
+						[
+							imageWidget(id(), coverUrl, `${cat.title} Medexos PDF catalogue cover`, {
+								height: 440,
+								heightTablet: 360,
+								heightMobile: 300,
+								fit: 'contain',
+							}),
+						],
+						true
+					),
+				],
+				true
+			),
+		]),
+
+		// 2. Verified Product Groupings from the Medexos PDF
+		sectionBox(id(), { flex_direction: 'column', flex_gap: gap(18), padding: box(36, 16, 36, 16) }, [
+			kickerWidget(id(), 'Verified inside this catalogue'),
+			headingWidget(id(), `Product groupings covered in ${cat.title}`, 'h2', 36),
+			textWidget(
+				id(),
+				'<p>Every grouping below reflects the actual instrument families and reference series documented in the approved Medexos PDF catalogue.</p>'
+			),
+			container(
+				id(),
+				{
+					content_width: 'full',
+					flex_direction: 'row',
+					flex_wrap: 'wrap',
+					flex_gap: gap(22),
+					padding: box(8, 0, 0, 0),
+				},
+				cat.groups.map((grp) =>
+					cardPanel(id(), { width: pct(48.5), width_tablet: pct(100), width_mobile: pct(100) }, [
+						kickerWidget(id(), grp.code, COLORS.crimson),
+						headingWidget(id(), grp.title, 'h3', 20, { title_color: COLORS.navy }),
+						textWidget(id(), `<p>${grp.detail}</p>`),
+					])
+				),
+				true
+			),
+		]),
+
+		// 3. Practical Procurement Checklist Infographic
+		sectionBox(id(), { flex_direction: 'column', flex_gap: gap(18), padding: box(16, 16, 36, 16) }, [
+			kickerWidget(id(), 'Buyer preparation checklist'),
+			headingWidget(id(), `How to specify ${cat.shortTitle} orders without quotation delays`, 'h2', 34),
+			container(
+				id(),
+				{
+					content_width: 'full',
+					flex_direction: 'row',
+					flex_direction_tablet: 'column',
+					flex_direction_mobile: 'column',
+					flex_gap: gap(18),
+					padding: box(8, 0, 0, 0),
+				},
+				cat.checklist.map((item) =>
+					cardPanel(
+						id(),
+						{
+							width: pct(25),
+							width_tablet: pct(100),
+							width_mobile: pct(100),
+							border_width: box(4, 1, 1, 1),
+							border_color: COLORS.navy,
+						},
+						[
+							headingWidget(id(), `STEP ${item.step}`, 'p', 14, { title_color: COLORS.crimson }),
+							headingWidget(id(), item.title, 'h3', 18, { title_color: COLORS.navy }),
+							textWidget(id(), `<p>${item.detail}</p>`),
+						]
+					)
+				),
+				true
+			),
+		]),
+
+		// 4. Dual Action: Request Catalogue Form Shortcode + Separate Request Quote Commercial Card
+		sectionBox(id(), { _element_id: 'request-catalogue', padding: box(20, 16, 44, 16) }, [
+			container(
+				id(),
+				{
+					content_width: 'full',
+					flex_direction: 'row',
+					flex_direction_tablet: 'column',
+					flex_direction_mobile: 'column',
+					flex_align_items: 'flex-start',
+					flex_gap: gap(26),
+					padding: box(0, 0, 0, 0),
+				},
+				[
+					cardPanel(
+						id(),
+						{
+							width: pct(58),
+							width_tablet: pct(100),
+							width_mobile: pct(100),
+							padding: box(36, 36, 36, 36),
+							padding_mobile: box(24, 20, 24, 20),
+						},
+						[
+							kickerWidget(id(), 'Instant catalogue request'),
+							headingWidget(id(), `Request the ${cat.title} PDF Catalogue`, 'h2', 30),
+							textWidget(
+								id(),
+								'<p>Complete the form below to receive the approved Medexos PDF download link directly by email. Your request is also routed to our Sialkot sales team if you include notes.</p>'
+							),
+							widget(id(), 'shortcode', { shortcode: `[medexos_catalogue id="${cat.slug}"]` }),
+						]
+					),
+					container(
+						id(),
+						{
+							content_width: 'full',
+							width: pct(42),
+							width_tablet: pct(100),
+							width_mobile: pct(100),
+							flex_direction: 'column',
+							flex_gap: gap(16),
+							background_background: 'classic',
+							background_color: COLORS.navyDeep,
+							border_radius: box(6, 6, 6, 6),
+							padding: box(36, 32, 36, 32),
+							padding_mobile: box(24, 20, 24, 20),
+						},
+						[
+							kickerWidget(id(), 'Wholesale & bulk pricing', '#9dc5ea'),
+							headingWidget(id(), `Request a Written ${cat.shortTitle} Quotation`, 'h3', 26, {
+								title_color: COLORS.white,
+							}),
+							textWidget(
+								id(),
+								'<p>Already have your target item codes or tender schedule? Request a written distributor, hospital, or OEM quotation directly from Medexos Surgical Enterprises.</p>',
+								{ text_color: COLORS.white }
+							),
+							iconListWidget(
+								id(),
+								[
+									'Itemized wholesale & bulk order pricing',
+									'Distributor stock & private-label enquiries',
+									'Written product specification & compatibility checks',
+								],
+								`c${index + 1}ql`,
+								COLORS.white,
+								'#9dc5ea'
+							),
+							buttonRow(id(), [
+								buttonWidget(id(), 'Request Quote', quoteUrl, 'white'),
+								buttonWidget(id(), 'WhatsApp Enquiry', WHATSAPP_URL, 'primary', {
+									external: true,
+									icon: 'whatsapp',
+								}),
+							]),
+						],
+						true
+					),
+				],
+				true
+			),
+		]),
+
+		// 5. Internal Cross-Links (Related Catalogues, Supporting Buying Guides & B2B Pages)
+		sectionBox(id(), { padding: box(0, 16, 64, 16) }, [
+			cardPanel(id(), { background_color: COLORS.softBlue, border_color: COLORS.borderStrong, padding: box(36, 40, 36, 40) }, [
+				kickerWidget(id(), 'Continue exploring'),
+				headingWidget(id(), 'Related catalogues & procurement guides', 'h2', 28),
+				buttonRow(id(), [
+					...relatedCatButtons,
+					...relatedGuideButtons,
+					buttonWidget(id(), 'All 7 Catalogues', '/portfolio/', 'primary'),
+					buttonWidget(id(), 'For B2B / Sales', '/for-b2b-sales/', 'white'),
+				]),
+			]),
+		]),
+	]);
+}
 
 async function run() {
 	await fs.mkdir(outDir, { recursive: true });
-	const names = Object.keys(TEMPLATES);
-	for (const fileName of names) {
-		const json = JSON.stringify(TEMPLATES[fileName], null, 2) + '\n';
-		await fs.writeFile(path.join(outDir, fileName), json, 'utf-8');
+
+	const templates = {
+		'home.json': buildHomeTemplate(),
+		'who-we-are.json': buildAboutTemplate(),
+		'for-professionals.json': buildProfessionalsTemplate(),
+		'for-b2b-sales.json': buildB2bSalesTemplate(),
+		'b2b-partnerships.json': buildB2bPartnershipsTemplate(),
+		'quality.json': buildQualityTemplate(),
+		'portfolio.json': buildPortfolioTemplate(),
+		'contact.json': buildContactTemplate(),
+		'legal-notice.json': buildLegalTemplate(
+			'legal-notice',
+			'mxln',
+			'Legal Notice',
+			'Website publisher identification and legal information for Medexos Surgical Enterprises.',
+			[
+				'Legal entity registration form and registration number',
+				'Authorized representative / managing director name(s)',
+				'Tax / VAT / export registration identifier (if applicable)',
+				'Applicable jurisdiction and dispute notice wording',
+			],
+			[
+				{
+					heading: '1. Publisher Information',
+					body: `<p><strong>Medexos Surgical Enterprises</strong><br>${BUSINESS.addressLine}, ${BUSINESS.city} &ndash; ${BUSINESS.postalCode}, ${BUSINESS.country}<br>Telephone: ${BUSINESS.phone}<br>Email: ${BUSINESS.email}<br><em>[REVIEW REQUIRED: Add company registration number and authorized representative before publishing.]</em></p>`,
+				},
+				{
+					heading: '2. Liability for Content & External Links',
+					body: '<p>Website content is prepared with care for informational and B2B enquiry purposes. External links (such as WhatsApp, Instagram, LinkedIn, or map services) lead to third-party platforms outside the control of Medexos Surgical Enterprises.</p>',
+				},
+				{
+					heading: '3. Intellectual Property',
+					body: '<p>Texts, catalogue layouts, technical graphics, and brand marks published on this website belong to Medexos Surgical Enterprises or their respective licensors and may not be reproduced commercially without written permission.</p>',
+				},
+			]
+		),
+		'privacy-policy.json': buildLegalTemplate(
+			'privacy-policy',
+			'mxpp',
+			'Privacy Policy',
+			'Information on how Medexos Surgical Enterprises processes enquiry and website contact data.',
+			[
+				'Applicable data protection law(s) for Medexos operating and target markets',
+				'Data controller contact details and retention periods for catalogue and quote enquiries',
+				'Third-party processors (web hosting, SMTP mail relay, WhatsApp, Google Fonts)',
+				'Cookie consent configuration if analytics or marketing tags are enabled later',
+			],
+			[
+				{
+					heading: '1. Controller Contact',
+					body: `<p><strong>Medexos Surgical Enterprises</strong>, ${BUSINESS.fullAddress}. Email: ${BUSINESS.email}, Telephone: ${BUSINESS.phone}. <em>[REVIEW REQUIRED: Confirm designated privacy contact before publishing.]</em></p>`,
+				},
+				{
+					heading: '2. Data Collected Through Catalogue & Contact Forms',
+					body: '<p>When you submit a catalogue download request or commercial quotation form, we process your name, email address, company name (if supplied), and enquiry notes solely to deliver the requested catalogue link and respond to your enquiry.</p>',
+				},
+				{
+					heading: '3. External Messaging & Social Links',
+					body: '<p>Clicking WhatsApp Enquiry, Instagram, or LinkedIn opens those external services under their respective privacy policies. No personal data is transferred to those platforms until you choose to follow the link.</p>',
+				},
+			]
+		),
+		'terms-and-conditions.json': buildLegalTemplate(
+			'terms-and-conditions',
+			'mxtc',
+			'Terms and Conditions',
+			'General commercial terms and conditions for Medexos Surgical Enterprises B2B enquiries and supply.',
+			[
+				'Governing law, Incoterms, and place of jurisdiction',
+				'Quotation validity, payment terms, shipping, and inspection/claims periods',
+				'Warranty, reprocessing, and limitation of liability wording for surgical instruments',
+				'Approval by legal counsel before publishing live',
+			],
+			[
+				{
+					heading: '1. Scope of Commercial Enquiries',
+					body: '<p>Product catalogues and website descriptions provided by Medexos Surgical Enterprises are non-binding invitations for commercial and institutional enquiries. Binding supply agreements take effect only upon written order confirmation.</p>',
+				},
+				{
+					heading: '2. Quotations, Pricing & Delivery',
+					body: '<p><em>[REVIEW REQUIRED: Insert approved payment terms, shipping Incoterms, lead-time wording, and export documentation responsibilities before publishing.]</em></p>',
+				},
+				{
+					heading: '3. Inspection, Claims & Governing Law',
+					body: '<p><em>[REVIEW REQUIRED: Insert incoming inspection notice period, defect remedy procedure, and governing law / jurisdiction clause before publishing.]</em></p>',
+				},
+			]
+		),
+	};
+
+	CATALOGUES.forEach((cat, idx) => {
+		templates[cat.templateFile] = buildCataloguePillarTemplate(cat, idx);
+	});
+
+	for (const [fileName, data] of Object.entries(templates)) {
+		await fs.writeFile(path.join(outDir, fileName), `${JSON.stringify(data, null, 2)}\n`, 'utf-8');
 	}
-	console.log(`Generated ${names.length} Elementor Free JSON templates in elementor-templates/.`);
+
+	console.log(`Generated ${Object.keys(templates).length} Elementor Free JSON templates in elementor-templates/.`);
 }
 
 run().catch((err) => {

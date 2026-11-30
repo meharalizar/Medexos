@@ -1,0 +1,111 @@
+{
+  "version": "0.4",
+  "title": "Medexos Surgical — Plastic Surgery Instruments",
+  "type": "page",
+  "content": [
+    {
+      "id": "sec00002",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "w00001",
+          "elType": "widget",
+          "widgetType": "medexos-catalogue-detail",
+          "settings": {
+            "catalogue_slug": "plastic-surgery-instruments",
+            "eyebrow": "Commercial Surgical Catalogue",
+            "custom_intro": "Our flagship 135-page Plastic Surgery Instruments catalogue covers aesthetic, reconstructive, oculoplastic, and nasal procedures with full MPC, MPS, MPJ, MPAM, and MPAN code tables. Distributors and aesthetic surgery buyers can specify scissor edge grades (Standard, Supercut, Tungsten Carbide, and Supercut Plus), TC needle holder jaws, and complete rhinoplasty or blepharoplasty tray configurations.",
+            "show_groups": "yes",
+            "show_checklist": "yes",
+            "show_related_guides": "yes",
+            "quote_btn_label": "Request Quote for This Range"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "sec00004",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "w00003",
+          "elType": "widget",
+          "widgetType": "medexos-request-catalogue-form",
+          "settings": {
+            "catalogue_slug": "plastic-surgery-instruments",
+            "show_quote_panel": "yes",
+            "quote_panel_heading": "Ready for Bulk or Distributor Pricing?",
+            "quote_panel_body": "Already have your catalogue reference codes and quantities? Skip straight to a written wholesale quotation or message our Sialkot export desk on WhatsApp."
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "sec00006",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "w00005",
+          "elType": "widget",
+          "widgetType": "medexos-contact-details",
+          "settings": {
+            "layout": "cta_band",
+            "kicker": "Feel free to send us a request",
+            "heading": "Have a question?\nWe're here to help.",
+            "intro": "Reach our team in Sialkot via WhatsApp, telephone, email, or our structured Contact & Quotation page.",
+            "sub_heading": "Let's talk about your requirements.",
+            "sub_body": "Our team assists with product specifications, approved catalogue PDF requests, and wholesale or distributor quotations.",
+            "show_whatsapp": "yes",
+            "show_address": "yes"
+          },
+          "elements": []
+        }
+      ]
+    }
+  ],
+  "page_settings": {
+    "template": "templates/elementor-full-width.php",
+    "medexos_slug": "plastic-surgery-instruments"
+  }
+}

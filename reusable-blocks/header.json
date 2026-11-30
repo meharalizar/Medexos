@@ -1,0 +1,44 @@
+{
+  "version": "0.4",
+  "title": "Medexos Block — Header",
+  "type": "section",
+  "content": [
+    {
+      "id": "sec00002",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "w00001",
+          "elType": "widget",
+          "widgetType": "medexos-header",
+          "settings": {
+            "menu_slug": "",
+            "show_top_bar": "yes",
+            "show_social_icons": "yes",
+            "show_catalogue_btn": "yes",
+            "show_whatsapp_btn": "yes",
+            "sticky_header": "yes"
+          },
+          "elements": []
+        }
+      ]
+    }
+  ],
+  "page_settings": {
+    "medexos_block_slug": "medexos-block-header",
+    "medexos_block_mode": "editable_copy"
+  }
+}

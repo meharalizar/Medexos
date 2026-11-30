@@ -1,0 +1,67 @@
+{
+  "version": "0.4",
+  "title": "Medexos Block — For Professionals",
+  "type": "section",
+  "content": [
+    {
+      "id": "sec00005",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "w00004",
+          "elType": "widget",
+          "widgetType": "medexos-image-content",
+          "settings": {
+            "variant": "audience_right",
+            "section_heading": "For Professionals",
+            "number_badge": "01",
+            "heading": "Supporting the people who use our instruments.",
+            "body_primary": "Browse our instrument ranges across orthopedic spine, ophthalmic microsurgery, plastic surgery, laryngoscopes, liposuction cannulas, retractor systems, and veterinary implants.",
+            "checklist": [
+              {
+                "_id": "r00001",
+                "text": "Seven specialty product catalogues"
+              },
+              {
+                "_id": "r00002",
+                "text": "Item-code and material reference sheets"
+              },
+              {
+                "_id": "r00003",
+                "text": "Direct specification support"
+              }
+            ],
+            "image": {
+              "id": "",
+              "url": "/wp-content/themes/medexos-surgical/assets/healthcare-professional.jpg"
+            },
+            "image_alt": "Healthcare professional in clinical coat with stethoscope",
+            "primary_btn_text": "Learn more",
+            "primary_btn_link": {
+              "url": "/for-professionals/"
+            },
+            "primary_btn_style": "crimson"
+          },
+          "elements": []
+        }
+      ]
+    }
+  ],
+  "page_settings": {
+    "medexos_block_slug": "medexos-block-for-professionals",
+    "medexos_block_mode": "editable_copy"
+  }
+}

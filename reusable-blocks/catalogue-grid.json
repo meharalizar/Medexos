@@ -1,0 +1,47 @@
+{
+  "version": "0.4",
+  "title": "Medexos Block — Catalogue Grid",
+  "type": "section",
+  "content": [
+    {
+      "id": "sec00002",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "w00001",
+          "elType": "widget",
+          "widgetType": "medexos-catalogue-grid",
+          "settings": {
+            "kicker": "Explore our portfolio",
+            "heading": "Our catalogues.",
+            "intro": "Open any of our seven dedicated catalogue pages to inspect verified product groupings, request the approved PDF catalogue by email, or submit a quotation request.",
+            "show_hub_button": "yes",
+            "columns": "3",
+            "columns_tablet": "2",
+            "columns_mobile": "1",
+            "show_edition_meta": "yes",
+            "cta_label": "View catalogue & request PDF"
+          },
+          "elements": []
+        }
+      ]
+    }
+  ],
+  "page_settings": {
+    "medexos_block_slug": "medexos-block-catalogue-grid",
+    "medexos_block_mode": "editable_copy"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "version": "0.4",
+  "title": "Medexos Block — B2B / Sales",
+  "type": "section",
+  "content": [
+    {
+      "id": "sec00005",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "w00004",
+          "elType": "widget",
+          "widgetType": "medexos-image-content",
+          "settings": {
+            "variant": "audience_left",
+            "section_heading": "For B2B / Sales",
+            "number_badge": "02",
+            "heading": "Your partner for surgical instrument enquiries.",
+            "body_primary": "Looking for a dependable surgical instrument manufacturer and wholesale supplier? Explore our commercial partnership model or request quotations for bulk and distributor supply.",
+            "checklist": [
+              {
+                "_id": "r00001",
+                "text": "Wholesale and distributor quotations"
+              },
+              {
+                "_id": "r00002",
+                "text": "Complete specialty catalogue PDFs"
+              },
+              {
+                "_id": "r00003",
+                "text": "Structured B2B & OEM enquiries"
+              }
+            ],
+            "image": {
+              "id": "",
+              "url": "/wp-content/themes/medexos-surgical/assets/b2b-consultant.jpg"
+            },
+            "image_alt": "Medical equipment B2B consultant in a surgical instruments showroom",
+            "primary_btn_text": "For B2B / Sales",
+            "primary_btn_link": {
+              "url": "/for-b2b-sales/"
+            },
+            "primary_btn_style": "navy",
+            "secondary_btn_text": "B2B Partnerships",
+            "secondary_btn_link": {
+              "url": "/b2b-partnerships/"
+            }
+          },
+          "elements": []
+        }
+      ]
+    }
+  ],
+  "page_settings": {
+    "medexos_block_slug": "medexos-block-b2b",
+    "medexos_block_mode": "editable_copy"
+  }
+}

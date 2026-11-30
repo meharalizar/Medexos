@@ -1,0 +1,53 @@
+{
+  "version": "0.4",
+  "title": "Medexos Block — Hero",
+  "type": "section",
+  "content": [
+    {
+      "id": "sec00002",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "w00001",
+          "elType": "widget",
+          "widgetType": "medexos-hero",
+          "settings": {
+            "kicker": "Your partner for surgical instruments and manufacturing enquiries.",
+            "headline_primary": "MEDEXOS.",
+            "headline_secondary": "surgical\ninstruments.",
+            "lead_text": "Explore seven dedicated surgical instrument and veterinary orthopedic catalogues, backed by responsive specification and wholesale B2B support from Sialkot.",
+            "primary_btn_text": "Who we are",
+            "primary_btn_link": {
+              "url": "/who-we-are/"
+            },
+            "secondary_btn_text": "Catalogue downloads",
+            "secondary_btn_link": {
+              "url": "/portfolio/"
+            },
+            "use_global_hero": "yes",
+            "focal_desktop_override": "inherit",
+            "focal_mobile_override": "inherit"
+          },
+          "elements": []
+        }
+      ]
+    }
+  ],
+  "page_settings": {
+    "medexos_block_slug": "medexos-block-hero",
+    "medexos_block_mode": "editable_copy"
+  }
+}

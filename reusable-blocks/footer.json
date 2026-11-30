@@ -1,0 +1,41 @@
+{
+  "version": "0.4",
+  "title": "Medexos Block — Footer",
+  "type": "section",
+  "content": [
+    {
+      "id": "sec00002",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "w00001",
+          "elType": "widget",
+          "widgetType": "medexos-footer",
+          "settings": {
+            "use_widget_areas": "yes",
+            "columns": "4",
+            "show_contact": "yes"
+          },
+          "elements": []
+        }
+      ]
+    }
+  ],
+  "page_settings": {
+    "medexos_block_slug": "medexos-block-footer",
+    "medexos_block_mode": "editable_copy"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "version": "0.4",
+  "title": "Medexos Block — About",
+  "type": "section",
+  "content": [
+    {
+      "id": "sec00002",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "w00001",
+          "elType": "widget",
+          "widgetType": "medexos-image-content",
+          "settings": {
+            "variant": "intro_split",
+            "kicker": "What we do",
+            "heading": "Our dedication is to surgical instrumentation.",
+            "body_primary": "Medexos Surgical Enterprises supplies surgical instruments and veterinary orthopedic implants across seven dedicated catalogue lines. We work directly with clinical buyers, hospital procurement teams, and international distributors to review item codes, materials, and supply requirements.",
+            "body_secondary": "From individual specialty catalogues to ongoing wholesale, bulk order, and private-label discussions, our team in Sialkot is ready to assist.",
+            "meta_strip": "7 Specialty Catalogues | Human & Veterinary Ranges | Wholesale & B2B Supply",
+            "image": {
+              "id": "",
+              "url": "/wp-content/themes/medexos-surgical/assets/manufacturing-precision.jpg"
+            },
+            "image_alt": "Precision CNC manufacturing, technical blueprint, and finished Medexos surgical instruments",
+            "primary_btn_text": "For professionals",
+            "primary_btn_link": {
+              "url": "/for-professionals/"
+            },
+            "primary_btn_style": "navy",
+            "secondary_btn_text": "For B2B / Sales",
+            "secondary_btn_link": {
+              "url": "/for-b2b-sales/"
+            }
+          },
+          "elements": []
+        }
+      ]
+    }
+  ],
+  "page_settings": {
+    "medexos_block_slug": "medexos-block-about",
+    "medexos_block_mode": "editable_copy"
+  }
+}
