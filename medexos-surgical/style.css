@@ -2,7 +2,7 @@
 Theme Name: Medexos Surgical
 Author: Ali Zar
 Description: Integrated surgical instruments theme for Medexos Surgical Enterprises with Theme Options, Header/Footer Layout Manager, native Medexos widgets, Elementor Free custom widget support, and verified catalogue delivery.
-Version: 2.0.1
+Version: 2.0.2
 Requires at least: 6.0
 Tested up to: 6.7
 Requires PHP: 7.4
@@ -973,4 +973,44 @@ img {
 		transition-duration: 0.01ms !important;
 		animation-duration: 0.01ms !important;
 	}
+}
+
+/* Quality and membership strip, above either footer layout. */
+.mx-credentials {
+	background: #f4f7fb;
+	color: #062c48;
+	border-top: 1px solid #dce6ef;
+}
+.mx-credentials__inner { max-width: 1220px; padding: 1.5rem 1rem; margin: 0 auto; }
+.mx-credentials h2 { margin: 0 0 1rem; font-size: 1.25rem; text-align: center; }
+.mx-credentials ul.mx-credentials__grid {
+	display: grid;
+	grid-template-columns: repeat(6, minmax(0, 1fr));
+	gap: .625rem;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+.mx-credentials__grid li {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: .25rem;
+	text-align: center;
+	background: #fff;
+	border: 1px solid #dce6ef;
+	border-radius: .375rem;
+	padding: .75rem .375rem;
+	line-height: 1.3;
+	overflow-wrap: anywhere;
+}
+.mx-credentials__grid img { display: block; width: min(104px, 100%); height: 48px; object-fit: contain; }
+.mx-credentials__label { font-weight: 700; }
+.mx-credentials__grid small { color: #4b5c6e; font-size: .77rem; }
+@media (max-width: 850px) {
+	.mx-credentials ul.mx-credentials__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 460px) {
+	.mx-credentials ul.mx-credentials__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }

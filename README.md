@@ -3,6 +3,10 @@
 Author: **Ali Zar**  
 Client: **Medexos Surgical Enterprises** (Head Marala Road, Kotli Loharan, Sialkot – 51220, Pakistan)
 
+## Quality and pre-footer update
+
+See the [v2.0.2 staging handoff](handoff/quality-prefooter-2.0.2/) for the pre-footer, the Quality section, and theme packaging instructions. The existing ZIPs in `dist/` remain the v2.0.1 release.
+
 ## Repository & Deliverable Structure (v2.0.1 Staging Release)
 
 - `medexos-surgical/` — Installable WordPress theme (`Version 2.0.1`, `Author: Ali Zar`) with **Appearance -> Medexos Theme Options** (Branding, Header, Contact + legacy WhatsApp migration, Homepage Hero, Footer, Header & Footer Layout Manager, JSON Export/Import), Footer Columns 1–4, optional Catalogue Sidebar, 4 native WordPress widgets, buying guides excluded from header/footer menus, and explicit MU-plugin installer (**Appearance -> Medexos MU Setup**).

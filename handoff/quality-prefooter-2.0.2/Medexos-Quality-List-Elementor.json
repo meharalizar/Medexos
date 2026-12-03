@@ -1,0 +1,46 @@
+{
+  "version": "0.4",
+  "title": "Medexos Quality Standards and Memberships",
+  "type": "section",
+  "content": [
+    {
+      "id": "sec0000a",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "24",
+          "right": "16",
+          "bottom": "24",
+          "left": "16",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "w00008",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Quality standards and memberships",
+            "header_size": "h2"
+          },
+          "elements": []
+        },
+        {
+          "id": "w00009",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<ul><li>ISO 9001</li><li>ISO 13485</li><li>CE marking <small>(Applicable products only)</small></li><li>SIMAP <small>(Membership)</small></li><li>SCCI <small>(Membership)</small></li><li>FDA cGMP <small>(Manufacturing requirements; not FDA approval)</small></li></ul>"
+          },
+          "elements": []
+        }
+      ]
+    }
+  ],
+  "page_settings": []
+}

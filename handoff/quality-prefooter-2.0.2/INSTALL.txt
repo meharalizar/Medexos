@@ -1,0 +1,25 @@
+Medexos Surgical | Quality List and Pre-footer
+Based on the project release at GitHub commit 2f14161.
+
+1. On staging, back up the active Medexos theme and the existing Quality page.
+   Upload only medexos-surgical-theme-2.0.2.zip under Appearance > Themes,
+   not under Plugins. This adds the pre-footer above the existing footer.
+   There is no plugin update or full-site XML import for this change.
+2. Edit the existing Quality page. Import Medexos-Quality-List-Elementor.json
+   into Elementor Saved Templates and insert it before the closing contact
+   section. Remove only the superseded credential section if present.
+   For a page in the block editor, use Medexos-Quality-List.html instead.
+3. Open Preview-Quality-and-Pre-footer.html for an offline layout preview.
+   Check the staging desktop and mobile site before publishing.
+
+Marks are deliberately not bundled. For authorized marks only, add files to
+medexos-surgical/assets/approved-credential-marks/ with these names:
+  iso-9001-certifier.webp      Issuing body's permitted mark
+  iso-13485-certifier.webp     Issuing body's permitted mark
+  ce-mark.webp                Only once applicable device scope is confirmed
+  simap-member.webp           Approved association member artwork
+  scci-member.webp            Approved chamber member artwork
+Do not use the ISO organisation logo or the FDA logo. FDA cGMP is text only
+and does not imply FDA approval. Keep the CE mark tied to the applicable
+products; if a site-wide logo would broaden that scope, leave the mark off
+the strip and use it on the relevant product page instead.
