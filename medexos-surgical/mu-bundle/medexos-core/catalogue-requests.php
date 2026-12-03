@@ -136,6 +136,41 @@ function medexos_core_clean_header_value($value) {
 }
 
 /**
+ * Logs a mail delivery failure without exposing private visitor details (emails).
+ *
+ * @param string   $context Short identifier (e.g. catalogue slug or contact).
+ * @param string[] $errors  Captured wp_mail_failed error messages.
+ */
+function medexos_core_log_mail_failure($context, $errors = array()) {
+	$clean_context = sanitize_key((string) $context);
+	$sanitized     = array();
+	foreach ((array) $errors as $msg) {
+		$msg = preg_replace('/[^\s<>@,;:"\']+@[^\s<>@,;:"\']+/', '[redacted-email]', (string) $msg);
+		$msg = trim(preg_replace('/\s+/', ' ', (string) $msg));
+		if ($msg !== '') {
+			$sanitized[] = substr($msg, 0, 200);
+		}
+	}
+	$detail = !empty($sanitized) ? implode(' | ', $sanitized) : 'wp_mail() returned false';
+	error_log('Medexos mail failure [' . $clean_context . ']: ' . $detail);
+}
+
+/**
+ * Replaces the default "WordPress" sender name with Medexos Surgical Enterprises
+ * while preserving any custom sender name configured by an SMTP plugin.
+ *
+ * @param string $name Current From name.
+ * @return string
+ */
+function medexos_core_mail_from_name($name) {
+	if (trim((string) $name) === '' || strcasecmp(trim((string) $name), 'WordPress') === 0) {
+		$profile = medexos_core_business_profile();
+		return !empty($profile['name']) ? $profile['name'] : 'Medexos Surgical Enterprises';
+	}
+	return $name;
+}
+
+/**
  * Renders the single-catalogue request form & cover layout: [medexos_catalogue id="..."]
  *
  * @param array<string, string> $atts Shortcode attributes.
@@ -306,7 +341,7 @@ function medexos_core_handle_catalogue_request() {
 		$redirect_with('error');
 	}
 
-	$rl_key = medexos_core_rate_limit_key('cat');
+	$rl_key = medexos_core_rate_limit_key('cat_' . $id);
 	if (get_transient($rl_key)) {
 		$redirect_with('rate_limited');
 	}
@@ -317,6 +352,8 @@ function medexos_core_handle_catalogue_request() {
 	$recipient = medexos_core_get_recipient_email();
 
 	if ($pdf_url === '' || !is_email($recipient)) {
+		delete_transient($rl_key);
+		medexos_core_log_mail_failure('catalogue_' . $id, array('Missing approved PDF URL or valid recipient email.'));
 		$redirect_with('mail_error');
 	}
 
@@ -330,6 +367,7 @@ function medexos_core_handle_catalogue_request() {
 	};
 
 	add_action('wp_mail_failed', $capture_fail);
+	add_filter('wp_mail_from_name', 'medexos_core_mail_from_name');
 
 	$clean_title = medexos_core_clean_header_value($item['title']);
 	$clean_email = medexos_core_clean_header_value($email);
@@ -376,12 +414,19 @@ function medexos_core_handle_catalogue_request() {
 	);
 	$ok_admin = wp_mail($recipient, $admin_subject, $admin_body, $admin_headers);
 
+	remove_filter('wp_mail_from_name', 'medexos_core_mail_from_name');
 	remove_action('wp_mail_failed', $capture_fail);
 
 	if (!$ok_requester || !$ok_admin || !empty($mail_errors)) {
-		if (defined('WP_DEBUG') && WP_DEBUG && !empty($mail_errors)) {
-			error_log('Medexos catalogue mail failure (' . $id . '): ' . implode(' | ', $mail_errors));
+		delete_transient($rl_key);
+		$status_flags = array();
+		if (!$ok_requester) {
+			$status_flags[] = 'requester_failed';
 		}
+		if (!$ok_admin) {
+			$status_flags[] = 'admin_failed';
+		}
+		medexos_core_log_mail_failure('catalogue_' . $id, array_merge($status_flags, $mail_errors));
 		$redirect_with('mail_error');
 	}
 
@@ -539,14 +584,17 @@ function medexos_core_handle_contact_submit() {
 	}
 
 	$enquiry_type = sanitize_key(wp_unslash($_POST['enquiry_type'] ?? 'general'));
-	$cat_slug     = sanitize_key(wp_unslash($_POST['catalogue'] ?? ''));
-	$name         = sanitize_text_field(wp_unslash($_POST['name'] ?? ''));
-	$email        = sanitize_email(wp_unslash($_POST['email'] ?? ''));
-	$company      = sanitize_text_field(wp_unslash($_POST['company'] ?? ''));
-	$country      = sanitize_text_field(wp_unslash($_POST['country'] ?? ''));
-	$message      = sanitize_textarea_field(wp_unslash($_POST['message'] ?? ''));
+	if (!in_array($enquiry_type, array('general', 'quote', 'distributor', 'documentation'), true)) {
+		$enquiry_type = 'general';
+	}
+	$cat_slug = sanitize_key(wp_unslash($_POST['catalogue'] ?? ''));
+	$name     = sanitize_text_field(wp_unslash($_POST['name'] ?? ''));
+	$email    = sanitize_email(wp_unslash($_POST['email'] ?? ''));
+	$company  = sanitize_text_field(wp_unslash($_POST['company'] ?? ''));
+	$country  = sanitize_text_field(wp_unslash($_POST['country'] ?? ''));
+	$message  = sanitize_textarea_field(wp_unslash($_POST['message'] ?? ''));
 
-	if ($name === '' || !is_email($email) || $country === '' || $message === '' || strlen($message) > 3000) {
+	if ($name === '' || strlen($name) > 100 || !is_email($email) || $country === '' || $message === '' || strlen($message) > 3000) {
 		$redirect_with('error');
 	}
 
@@ -558,6 +606,8 @@ function medexos_core_handle_contact_submit() {
 
 	$recipient = medexos_core_get_recipient_email();
 	if (!is_email($recipient)) {
+		delete_transient($rl_key);
+		medexos_core_log_mail_failure('contact_' . $enquiry_type, array('Missing valid recipient email.'));
 		$redirect_with('mail_error');
 	}
 
@@ -578,8 +628,23 @@ function medexos_core_handle_contact_submit() {
 		'Reply-To: ' . medexos_core_clean_header_value($name . ' <' . $email . '>'),
 	);
 
+	$mail_errors  = array();
+	$capture_fail = function ($wp_error) use (&$mail_errors) {
+		if (is_wp_error($wp_error)) {
+			$mail_errors[] = $wp_error->get_error_message();
+		}
+	};
+	add_action('wp_mail_failed', $capture_fail);
+	add_filter('wp_mail_from_name', 'medexos_core_mail_from_name');
+
 	$ok = wp_mail($recipient, $subject, $body, $headers);
-	if (!$ok) {
+
+	remove_filter('wp_mail_from_name', 'medexos_core_mail_from_name');
+	remove_action('wp_mail_failed', $capture_fail);
+
+	if (!$ok || !empty($mail_errors)) {
+		delete_transient($rl_key);
+		medexos_core_log_mail_failure('contact_' . $enquiry_type, $mail_errors);
 		$redirect_with('mail_error');
 	}
 
