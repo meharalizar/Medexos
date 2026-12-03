@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 64" width="120" height="64" role="img" aria-label="FDA cGMP">
-  <rect x="2" y="2" width="116" height="60" rx="6" fill="#f3f7fc" stroke="#07466b" stroke-width="2"/>
-  <rect x="2" y="2" width="8" height="60" rx="4" fill="#a3192a"/>
-  <rect x="6" y="2" width="4" height="60" fill="#a3192a"/>
-  <text x="64" y="31" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="15" font-weight="800" fill="#062c48">FDA / cGMP</text>
-  <text x="64" y="45" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="7.5" font-weight="700" letter-spacing="0.6" fill="#4b5c6e">MFG REQUIREMENTS</text>
-</svg>

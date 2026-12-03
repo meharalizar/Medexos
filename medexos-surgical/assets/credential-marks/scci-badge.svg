@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 64" width="120" height="64" role="img" aria-label="SCCI">
-  <rect x="2" y="2" width="116" height="60" rx="6" fill="#ffffff" stroke="#07466b" stroke-width="2"/>
-  <polygon points="24,18 35,24 35,38 24,45 13,38 13,24" fill="#07466b"/>
-  <circle cx="24" cy="31.5" r="4.5" fill="#a3192a"/>
-  <text x="74" y="33" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="800" letter-spacing="1.2" fill="#062c48">SCCI</text>
-  <text x="74" y="46" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="8" font-weight="700" letter-spacing="0.8" fill="#4b5c6e">SIALKOT CHAMBER</text>
-</svg>
