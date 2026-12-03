@@ -151,17 +151,20 @@ function medexos_updater_resolve_elementor_refs($elements) {
 						$node['settings'][$img_key]['id'] = '';
 
 						if (strpos($raw_url, '/wp-content/themes/medexos-surgical/assets/') !== false) {
-							$fname = basename(wp_parse_url($raw_url, PHP_URL_PATH));
+							$parsed_path = (string) wp_parse_url($raw_url, PHP_URL_PATH);
+							$marker      = '/wp-content/themes/medexos-surgical/assets/';
+							$rel_path    = ltrim(substr($parsed_path, strpos($parsed_path, $marker) + strlen($marker)), '/');
+							$fname       = basename($rel_path);
 							// Keep exact approved hero on theme asset path unless admin overrides in Theme Options.
 							if ($fname === 'medexos-homepage-hero-clean.png') {
-								$node['settings'][$img_key]['url'] = $theme_uri . $fname;
+								$node['settings'][$img_key]['url'] = $theme_uri . $rel_path;
 							} else {
 								$matched = medexos_updater_find_target_media($fname);
 								if ($matched) {
 									$node['settings'][$img_key]['id']  = $matched['id'];
 									$node['settings'][$img_key]['url'] = $matched['url'];
 								} else {
-									$node['settings'][$img_key]['url'] = $theme_uri . $fname;
+									$node['settings'][$img_key]['url'] = $theme_uri . $rel_path;
 								}
 							}
 						} elseif (strpos($raw_url, '/wp-content/mu-plugins/medexos-core/assets/covers/') !== false) {

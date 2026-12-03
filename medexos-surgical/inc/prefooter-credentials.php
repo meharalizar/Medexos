@@ -2,9 +2,9 @@
 /**
  * Site-wide Quality Standards & Memberships pre-footer strip.
  *
- * Renders ONLY items explicitly marked "verified": true in
- * assets/quality-credentials.json. Unverified items are omitted cleanly
- * without displaying warning banners or pending badges on the page.
+ * Displays all configured cards from assets/quality-credentials.json above the
+ * site footer. Custom replacement artwork placed in assets/approved-credential-marks/
+ * automatically overrides the default artwork in assets/credential-marks/.
  *
  * @package Medexos_Surgical
  */
@@ -20,16 +20,6 @@ $mx_credential_items = is_readable($mx_credential_file)
 if (!is_array($mx_credential_items) || !$mx_credential_items) {
 	return;
 }
-
-$mx_visible = array();
-foreach ($mx_credential_items as $mx_credential) {
-	if (is_array($mx_credential) && !empty($mx_credential['label']) && !empty($mx_credential['verified'])) {
-		$mx_visible[] = $mx_credential;
-	}
-}
-if (!$mx_visible) {
-	return;
-}
 ?>
 <aside class="mx-credentials" aria-labelledby="mx-credentials-heading">
 	<div class="mx-credentials__inner">
@@ -38,18 +28,21 @@ if (!$mx_visible) {
 			<h2 id="mx-credentials-heading"><?php esc_html_e('Quality Standards & Memberships', 'medexos'); ?></h2>
 		</div>
 		<ul class="mx-credentials__grid">
-			<?php foreach ($mx_visible as $mx_credential) :
+			<?php foreach ($mx_credential_items as $mx_credential) :
+				if (!is_array($mx_credential) || empty($mx_credential['label'])) {
+					continue;
+				}
 				$mx_approved_file  = isset($mx_credential['mark']) ? sanitize_file_name($mx_credential['mark']) : '';
-				$mx_official_file  = isset($mx_credential['official_mark']) ? sanitize_file_name($mx_credential['official_mark']) : '';
+				$mx_default_file   = isset($mx_credential['default_mark']) ? sanitize_file_name($mx_credential['default_mark']) : '';
 				$mx_approved_rel   = $mx_approved_file !== '' ? 'assets/approved-credential-marks/' . $mx_approved_file : '';
-				$mx_official_rel   = $mx_official_file !== '' ? 'assets/credential-marks/' . $mx_official_file : '';
+				$mx_default_rel    = $mx_default_file !== '' ? 'assets/credential-marks/' . $mx_default_file : '';
 				$mx_img_url        = '';
 				$mx_is_official_ce = !empty($mx_credential['official_ce']);
 
 				if ($mx_approved_rel !== '' && is_file(get_template_directory() . '/' . $mx_approved_rel)) {
 					$mx_img_url = get_template_directory_uri() . '/' . $mx_approved_rel;
-				} elseif ($mx_official_rel !== '' && is_file(get_template_directory() . '/' . $mx_official_rel)) {
-					$mx_img_url = get_template_directory_uri() . '/' . $mx_official_rel;
+				} elseif ($mx_default_rel !== '' && is_file(get_template_directory() . '/' . $mx_default_rel)) {
+					$mx_img_url = get_template_directory_uri() . '/' . $mx_default_rel;
 				}
 				?>
 				<li class="mx-credentials__card">

@@ -9,7 +9,7 @@
 <channel>
 	<title>Medexos Surgical Enterprises</title>
 	<link>https://medexossurgical.com</link>
-	<description>Medexos Surgical Enterprises — Integrated WordPress Pages, Custom Medexos Elementor Widgets, Reusable Blocks &amp; Shared Layouts Release (2.0.1)</description>
+	<description>Medexos Surgical Enterprises — Integrated WordPress Pages, Custom Medexos Elementor Widgets, Reusable Blocks &amp; Shared Layouts Release (2.0.2)</description>
 	<pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
 	<language>en-US</language>
 	<wp:wxr_version>1.2</wp:wxr_version>
@@ -23,7 +23,7 @@
 		<wp:author_first_name><![CDATA[Ali]]></wp:author_first_name>
 		<wp:author_last_name><![CDATA[Zar]]></wp:author_last_name>
 	</wp:author>
-	<generator>Medexos Surgical Release Builder 2.0.1</generator>
+	<generator>Medexos Surgical Release Builder 2.0.2</generator>
 	<item>
 		<title><![CDATA[Home]]></title>
 		<link>https://medexossurgical.com/</link>
@@ -73,7 +73,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.1]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.2]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -137,7 +137,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.1]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.2]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -201,7 +201,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.1]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.2]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -265,7 +265,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.1]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.2]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -329,7 +329,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.1]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.2]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -385,7 +385,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_elementor_data]]></wp:meta_key>
-			<wp:meta_value><![CDATA[[{"id":"sec00002","elType":"container","isInner":false,"settings":{"content_width":"full","flex_direction":"column","padding":{"unit":"px","top":"0","right":"0","bottom":"0","left":"0","isLinked":true}},"elements":[{"id":"w00001","elType":"widget","widgetType":"medexos-image-content","settings":{"variant":"intro_split","kicker":"Quality & Product Documentation","heading":"Material transparency and item-level specification clarity.","body_primary":"Procurement and clinical quality teams rely on accurate item identification before approving any surgical instrument order. Medexos supports item-level documentation enquiries directly against your quoted catalogue references.","body_secondary":"Across our seven catalogues, instruments are clearly specified by material and grade—including titanium ophthalmic micro-instruments, AISI 304 stainless steel ISO 7376 compatible laryngoscopes, Tungsten Carbide and Supercut plastic surgery blades, and titanium veterinary orthopedic implants.","meta_strip":"Item-Level Specifications | Material Clarity | Written Compatibility Checks","image":{"id":"","url":"/wp-content/themes/medexos-surgical/assets/manufacturing-precision.jpg"},"image_alt":"Precision manufacturing inspection and surgical instrument quality focus","primary_btn_text":"Request Product Documentation","primary_btn_link":{"url":"/contact/?enquiry=documentation"},"primary_btn_style":"navy","secondary_btn_text":"Read Documentation Guide","secondary_btn_link":{"url":"/surgical-instrument-documentation-guide/"}},"elements":[]}]},{"id":"sec00007","elType":"container","isInner":false,"settings":{"content_width":"full","flex_direction":"column","padding":{"unit":"px","top":"0","right":"0","bottom":"0","left":"0","isLinked":true}},"elements":[{"id":"w00006","elType":"widget","widgetType":"medexos-feature-cards","settings":{"kicker":"Verified Range Specifications","heading":"What We Confirm Before Every Order","columns":"3","columns_tablet":"2","columns_mobile":"1","cards":[{"_id":"r00003","tag":"01 · MATERIALS","title":"Clearly Identified Alloys & Finishes","description":"Catalogue entries distinguish titanium, AISI 304 stainless steel, hardcoated Kerrison finishes, and Standard/Supercut/TC/Supercut Plus cutting edges."},{"_id":"r00004","tag":"02 · COMPATIBILITY","title":"Written Mechanical Fit Confirmation","description":"For ISO 7376 laryngoscope handles/blades, liposuction cannula hub systems, retractor blades, and veterinary screws, fittings are confirmed in writing."},{"_id":"r00005","tag":"03 · RECORDS","title":"Item-Specific Documentation Scope","description":"Share your destination market and exact quoted reference codes so we can clarify available specifications, labeling details, and supporting records."}]},"elements":[]}]},{"id":"sec00009","elType":"container","isInner":false,"settings":{"content_width":"full","flex_direction":"column","padding":{"unit":"px","top":"0","right":"0","bottom":"0","left":"0","isLinked":true}},"elements":[{"id":"w00008","elType":"widget","widgetType":"medexos-contact-details","settings":{"layout":"cta_band","kicker":"Feel free to send us a request","heading":"Have a question?\nWe're here to help.","intro":"Reach our team in Sialkot via WhatsApp, telephone, email, or our structured Contact & Quotation page.","sub_heading":"Let's talk about your requirements.","sub_body":"Our team assists with product specifications, approved catalogue PDF requests, and wholesale or distributor quotations.","show_whatsapp":"yes","show_address":"yes"},"elements":[]}]}]]]></wp:meta_value>
+			<wp:meta_value><![CDATA[[{"id":"sec00002","elType":"container","isInner":false,"settings":{"content_width":"full","flex_direction":"column","padding":{"unit":"px","top":"0","right":"0","bottom":"0","left":"0","isLinked":true}},"elements":[{"id":"w00001","elType":"widget","widgetType":"medexos-image-content","settings":{"variant":"intro_split","kicker":"Quality & Product Documentation","heading":"Material transparency and item-level specification clarity.","body_primary":"Procurement and clinical quality teams rely on accurate item identification before approving any surgical instrument order. Medexos supports item-level documentation enquiries directly against your quoted catalogue references.","body_secondary":"Across our seven catalogues, instruments are clearly specified by material and grade—including titanium ophthalmic micro-instruments, AISI 304 stainless steel ISO 7376 compatible laryngoscopes, Tungsten Carbide and Supercut plastic surgery blades, and titanium veterinary orthopedic implants.","meta_strip":"Item-Level Specifications | Material Clarity | Written Compatibility Checks","image":{"id":"","url":"/wp-content/themes/medexos-surgical/assets/manufacturing-precision.jpg"},"image_alt":"Precision manufacturing inspection and surgical instrument quality focus","primary_btn_text":"Request Product Documentation","primary_btn_link":{"url":"/contact/?enquiry=documentation"},"primary_btn_style":"navy","secondary_btn_text":"Read Documentation Guide","secondary_btn_link":{"url":"/surgical-instrument-documentation-guide/"}},"elements":[]}]},{"id":"sec00007","elType":"container","isInner":false,"settings":{"content_width":"full","flex_direction":"column","padding":{"unit":"px","top":"0","right":"0","bottom":"0","left":"0","isLinked":true}},"elements":[{"id":"w00006","elType":"widget","widgetType":"medexos-feature-cards","settings":{"kicker":"Verified Range Specifications","heading":"What We Confirm Before Every Order","columns":"3","columns_tablet":"2","columns_mobile":"1","cards":[{"_id":"r00003","tag":"01 · MATERIALS","title":"Clearly Identified Alloys & Finishes","description":"Catalogue entries distinguish titanium, AISI 304 stainless steel, hardcoated Kerrison finishes, and Standard/Supercut/TC/Supercut Plus cutting edges."},{"_id":"r00004","tag":"02 · COMPATIBILITY","title":"Written Mechanical Fit Confirmation","description":"For ISO 7376 laryngoscope handles/blades, liposuction cannula hub systems, retractor blades, and veterinary screws, fittings are confirmed in writing."},{"_id":"r00005","tag":"03 · RECORDS","title":"Item-Specific Documentation Scope","description":"Share your destination market and exact quoted reference codes so we can clarify available specifications, labeling details, and supporting records."}]},"elements":[]}]},{"id":"sec0001c","elType":"container","isInner":false,"settings":{"content_width":"boxed","flex_direction":"column","padding":{"unit":"px","top":"48","right":"20","bottom":"52","left":"20","isLinked":false},"flex_align_items":"center","flex_gap":{"column":"14","row":"14","isLinked":true,"unit":"px"},"background_background":"classic","background_color":"#f3f7fc"},"elements":[{"id":"w00018","elType":"widget","widgetType":"heading","settings":{"title":"DOCUMENTATION LIBRARY","header_size":"p","align":"center","title_color":"#a3192a","typography_typography":"custom","typography_font_size":{"unit":"px","size":12,"sizes":[]},"typography_font_weight":"700","typography_letter_spacing":{"unit":"px","size":1.6,"sizes":[]}},"elements":[]},{"id":"w00019","elType":"widget","widgetType":"heading","settings":{"title":"Certificates & Supporting Documents","header_size":"h2","align":"center","title_color":"#062c48","typography_typography":"custom","typography_font_size":{"unit":"px","size":28,"sizes":[]},"typography_font_weight":"700"},"elements":[]},{"id":"w0001a","elType":"widget","widgetType":"text-editor","settings":{"editor":"<p style=\"text-align:center;max-width:680px;margin:0 auto;\">Upload current Medexos certificates and supporting documents directly into each Image widget below using Elementor.</p>","text_color":"#4b5c6e","typography_typography":"custom","typography_font_size":{"unit":"px","size":15,"sizes":[]}},"elements":[]},{"id":"grid0001b","elType":"container","isInner":true,"settings":{"content_width":"full","flex_direction":"row","flex_wrap":"wrap","flex_justify_content":"space-between","flex_gap":{"column":"16","row":"16","isLinked":true,"unit":"px"}},"elements":[{"id":"cert00008","elType":"container","isInner":true,"settings":{"content_width":"full","flex_direction":"column","flex_justify_content":"flex-start","flex_align_items":"center","flex_gap":{"column":"10","row":"10","isLinked":true,"unit":"px"},"width":{"unit":"%","size":23.5,"sizes":[]},"width_tablet":{"unit":"%","size":48,"sizes":[]},"width_mobile":{"unit":"%","size":100,"sizes":[]},"background_background":"classic","background_color":"#ffffff","border_border":"solid","border_width":{"unit":"px","top":"3","right":"1","bottom":"1","left":"1","isLinked":false},"border_color":"#07466b","border_radius":{"unit":"px","top":"6","right":"6","bottom":"6","left":"6","isLinked":true},"padding":{"unit":"px","top":"16","right":"14","bottom":"16","left":"14","isLinked":false},"box_shadow_box_shadow_type":"yes","box_shadow_box_shadow":{"horizontal":0,"vertical":10,"blur":24,"spread":0,"color":"rgba(7, 48, 84, 0.06)"}},"elements":[{"id":"w00009","elType":"widget","widgetType":"image","settings":{"image":{"id":"","url":"/wp-content/themes/medexos-surgical/assets/certificates/certificate-placeholder.svg"},"image_size":"full","align":"center","width":{"unit":"%","size":100,"sizes":[]}},"elements":[]},{"id":"w0000a","elType":"widget","widgetType":"heading","settings":{"title":"ISO 9001 Certificate","header_size":"h3","align":"center","title_color":"#062c48","typography_typography":"custom","typography_font_size":{"unit":"px","size":16,"sizes":[]},"typography_font_weight":"700"},"elements":[]},{"id":"w0000b","elType":"widget","widgetType":"text-editor","settings":{"editor":"<p style=\"text-align:center;margin:0;\">Replace this placeholder image with your current ISO 9001 certificate scan.</p>","text_color":"#4b5c6e","typography_typography":"custom","typography_font_size":{"unit":"px","size":13,"sizes":[]}},"elements":[]}]},{"id":"cert0000c","elType":"container","isInner":true,"settings":{"content_width":"full","flex_direction":"column","flex_justify_content":"flex-start","flex_align_items":"center","flex_gap":{"column":"10","row":"10","isLinked":true,"unit":"px"},"width":{"unit":"%","size":23.5,"sizes":[]},"width_tablet":{"unit":"%","size":48,"sizes":[]},"width_mobile":{"unit":"%","size":100,"sizes":[]},"background_background":"classic","background_color":"#ffffff","border_border":"solid","border_width":{"unit":"px","top":"3","right":"1","bottom":"1","left":"1","isLinked":false},"border_color":"#07466b","border_radius":{"unit":"px","top":"6","right":"6","bottom":"6","left":"6","isLinked":true},"padding":{"unit":"px","top":"16","right":"14","bottom":"16","left":"14","isLinked":false},"box_shadow_box_shadow_type":"yes","box_shadow_box_shadow":{"horizontal":0,"vertical":10,"blur":24,"spread":0,"color":"rgba(7, 48, 84, 0.06)"}},"elements":[{"id":"w0000d","elType":"widget","widgetType":"image","settings":{"image":{"id":"","url":"/wp-content/themes/medexos-surgical/assets/certificates/certificate-placeholder.svg"},"image_size":"full","align":"center","width":{"unit":"%","size":100,"sizes":[]}},"elements":[]},{"id":"w0000e","elType":"widget","widgetType":"heading","settings":{"title":"ISO 13485 Certificate","header_size":"h3","align":"center","title_color":"#062c48","typography_typography":"custom","typography_font_size":{"unit":"px","size":16,"sizes":[]},"typography_font_weight":"700"},"elements":[]},{"id":"w0000f","elType":"widget","widgetType":"text-editor","settings":{"editor":"<p style=\"text-align:center;margin:0;\">Replace this placeholder image with your current ISO 13485 certificate scan.</p>","text_color":"#4b5c6e","typography_typography":"custom","typography_font_size":{"unit":"px","size":13,"sizes":[]}},"elements":[]}]},{"id":"cert00010","elType":"container","isInner":true,"settings":{"content_width":"full","flex_direction":"column","flex_justify_content":"flex-start","flex_align_items":"center","flex_gap":{"column":"10","row":"10","isLinked":true,"unit":"px"},"width":{"unit":"%","size":23.5,"sizes":[]},"width_tablet":{"unit":"%","size":48,"sizes":[]},"width_mobile":{"unit":"%","size":100,"sizes":[]},"background_background":"classic","background_color":"#ffffff","border_border":"solid","border_width":{"unit":"px","top":"3","right":"1","bottom":"1","left":"1","isLinked":false},"border_color":"#07466b","border_radius":{"unit":"px","top":"6","right":"6","bottom":"6","left":"6","isLinked":true},"padding":{"unit":"px","top":"16","right":"14","bottom":"16","left":"14","isLinked":false},"box_shadow_box_shadow_type":"yes","box_shadow_box_shadow":{"horizontal":0,"vertical":10,"blur":24,"spread":0,"color":"rgba(7, 48, 84, 0.06)"}},"elements":[{"id":"w00011","elType":"widget","widgetType":"image","settings":{"image":{"id":"","url":"/wp-content/themes/medexos-surgical/assets/certificates/certificate-placeholder.svg"},"image_size":"full","align":"center","width":{"unit":"%","size":100,"sizes":[]}},"elements":[]},{"id":"w00012","elType":"widget","widgetType":"heading","settings":{"title":"CE Declaration of Conformity","header_size":"h3","align":"center","title_color":"#062c48","typography_typography":"custom","typography_font_size":{"unit":"px","size":16,"sizes":[]},"typography_font_weight":"700"},"elements":[]},{"id":"w00013","elType":"widget","widgetType":"text-editor","settings":{"editor":"<p style=\"text-align:center;margin:0;\">Replace this placeholder image with your applicable CE compliance documentation.</p>","text_color":"#4b5c6e","typography_typography":"custom","typography_font_size":{"unit":"px","size":13,"sizes":[]}},"elements":[]}]},{"id":"cert00014","elType":"container","isInner":true,"settings":{"content_width":"full","flex_direction":"column","flex_justify_content":"flex-start","flex_align_items":"center","flex_gap":{"column":"10","row":"10","isLinked":true,"unit":"px"},"width":{"unit":"%","size":23.5,"sizes":[]},"width_tablet":{"unit":"%","size":48,"sizes":[]},"width_mobile":{"unit":"%","size":100,"sizes":[]},"background_background":"classic","background_color":"#ffffff","border_border":"solid","border_width":{"unit":"px","top":"3","right":"1","bottom":"1","left":"1","isLinked":false},"border_color":"#07466b","border_radius":{"unit":"px","top":"6","right":"6","bottom":"6","left":"6","isLinked":true},"padding":{"unit":"px","top":"16","right":"14","bottom":"16","left":"14","isLinked":false},"box_shadow_box_shadow_type":"yes","box_shadow_box_shadow":{"horizontal":0,"vertical":10,"blur":24,"spread":0,"color":"rgba(7, 48, 84, 0.06)"}},"elements":[{"id":"w00015","elType":"widget","widgetType":"image","settings":{"image":{"id":"","url":"/wp-content/themes/medexos-surgical/assets/certificates/certificate-placeholder.svg"},"image_size":"full","align":"center","width":{"unit":"%","size":100,"sizes":[]}},"elements":[]},{"id":"w00016","elType":"widget","widgetType":"heading","settings":{"title":"SIMAP & SCCI Memberships","header_size":"h3","align":"center","title_color":"#062c48","typography_typography":"custom","typography_font_size":{"unit":"px","size":16,"sizes":[]},"typography_font_weight":"700"},"elements":[]},{"id":"w00017","elType":"widget","widgetType":"text-editor","settings":{"editor":"<p style=\"text-align:center;margin:0;\">Replace this placeholder image with your association and chamber membership certificates.</p>","text_color":"#4b5c6e","typography_typography":"custom","typography_font_size":{"unit":"px","size":13,"sizes":[]}},"elements":[]}]}]}]},{"id":"sec0001e","elType":"container","isInner":false,"settings":{"content_width":"full","flex_direction":"column","padding":{"unit":"px","top":"0","right":"0","bottom":"0","left":"0","isLinked":true}},"elements":[{"id":"w0001d","elType":"widget","widgetType":"medexos-contact-details","settings":{"layout":"cta_band","kicker":"Feel free to send us a request","heading":"Have a question?\nWe're here to help.","intro":"Reach our team in Sialkot via WhatsApp, telephone, email, or our structured Contact & Quotation page.","sub_heading":"Let's talk about your requirements.","sub_body":"Our team assists with product specifications, approved catalogue PDF requests, and wholesale or distributor quotations.","show_whatsapp":"yes","show_address":"yes"},"elements":[]}]}]]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_slug]]></wp:meta_key>
@@ -393,7 +393,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.1]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.2]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -457,7 +457,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.1]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.2]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -521,7 +521,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.1]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.2]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -585,7 +585,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.1]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.2]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -645,7 +645,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.1]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.2]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -705,7 +705,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.1]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.2]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -765,7 +765,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.1]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.2]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -829,7 +829,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.1]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.2]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -893,7 +893,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.1]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.2]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -957,7 +957,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.1]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.2]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -1021,7 +1021,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.1]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.2]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -1085,7 +1085,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.1]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.2]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -1149,7 +1149,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.1]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.2]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -1213,7 +1213,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.1]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.2]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_seo_guide]]></wp:meta_key>
@@ -1281,7 +1281,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.1]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.2]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_seo_guide]]></wp:meta_key>
@@ -1349,7 +1349,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.1]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.2]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_seo_guide]]></wp:meta_key>
@@ -1417,7 +1417,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.1]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.2]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_seo_guide]]></wp:meta_key>

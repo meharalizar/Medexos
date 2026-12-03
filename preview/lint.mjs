@@ -30,9 +30,10 @@ const ALLOWED_WIDGETS = new Set([
 	'medexos-feature-cards',
 	'medexos-image-content',
 	'medexos-procurement-steps',
-	// Native Elementor Free editorial primitives (used only on draft legal pages)
+	// Native Elementor Free editorial primitives
 	'heading',
 	'text-editor',
+	'image',
 ]);
 
 async function collectPhpFiles(dir, out = []) {

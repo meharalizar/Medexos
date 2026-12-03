@@ -560,6 +560,170 @@ function buildB2bPartnershipsPage() {
 	];
 }
 
+function buildQualityCertificatesSection() {
+	const certPlaceholder = `${themeAssets}/certificates/certificate-placeholder.svg`;
+	const slots = [
+		{
+			title: 'ISO 9001 Certificate',
+			desc: 'Replace this placeholder image with your current ISO 9001 certificate scan.',
+		},
+		{
+			title: 'ISO 13485 Certificate',
+			desc: 'Replace this placeholder image with your current ISO 13485 certificate scan.',
+		},
+		{
+			title: 'CE Declaration of Conformity',
+			desc: 'Replace this placeholder image with your applicable CE compliance documentation.',
+		},
+		{
+			title: 'SIMAP & SCCI Memberships',
+			desc: 'Replace this placeholder image with your association and chamber membership certificates.',
+		},
+	];
+
+	const cards = slots.map((slot) => ({
+		id: nextId('cert'),
+		elType: 'container',
+		isInner: true,
+		settings: {
+			content_width: 'full',
+			flex_direction: 'column',
+			flex_justify_content: 'flex-start',
+			flex_align_items: 'center',
+			flex_gap: { column: '10', row: '10', isLinked: true, unit: 'px' },
+			width: { unit: '%', size: 23.5, sizes: [] },
+			width_tablet: { unit: '%', size: 48, sizes: [] },
+			width_mobile: { unit: '%', size: 100, sizes: [] },
+			background_background: 'classic',
+			background_color: '#ffffff',
+			border_border: 'solid',
+			border_width: { unit: 'px', top: '3', right: '1', bottom: '1', left: '1', isLinked: false },
+			border_color: '#07466b',
+			border_radius: { unit: 'px', top: '6', right: '6', bottom: '6', left: '6', isLinked: true },
+			padding: { unit: 'px', top: '16', right: '14', bottom: '16', left: '14', isLinked: false },
+			box_shadow_box_shadow_type: 'yes',
+			box_shadow_box_shadow: {
+				horizontal: 0,
+				vertical: 10,
+				blur: 24,
+				spread: 0,
+				color: 'rgba(7, 48, 84, 0.06)',
+			},
+		},
+		elements: [
+			{
+				id: nextId('w'),
+				elType: 'widget',
+				widgetType: 'image',
+				settings: {
+					image: { id: '', url: certPlaceholder },
+					image_size: 'full',
+					align: 'center',
+					width: { unit: '%', size: 100, sizes: [] },
+				},
+				elements: [],
+			},
+			{
+				id: nextId('w'),
+				elType: 'widget',
+				widgetType: 'heading',
+				settings: {
+					title: slot.title,
+					header_size: 'h3',
+					align: 'center',
+					title_color: '#062c48',
+					typography_typography: 'custom',
+					typography_font_size: { unit: 'px', size: 16, sizes: [] },
+					typography_font_weight: '700',
+				},
+				elements: [],
+			},
+			{
+				id: nextId('w'),
+				elType: 'widget',
+				widgetType: 'text-editor',
+				settings: {
+					editor: `<p style="text-align:center;margin:0;">${slot.desc}</p>`,
+					text_color: '#4b5c6e',
+					typography_typography: 'custom',
+					typography_font_size: { unit: 'px', size: 13, sizes: [] },
+				},
+				elements: [],
+			},
+		],
+	}));
+
+	return section(
+		[
+			{
+				id: nextId('w'),
+				elType: 'widget',
+				widgetType: 'heading',
+				settings: {
+					title: 'DOCUMENTATION LIBRARY',
+					header_size: 'p',
+					align: 'center',
+					title_color: '#a3192a',
+					typography_typography: 'custom',
+					typography_font_size: { unit: 'px', size: 12, sizes: [] },
+					typography_font_weight: '700',
+					typography_letter_spacing: { unit: 'px', size: 1.6, sizes: [] },
+				},
+				elements: [],
+			},
+			{
+				id: nextId('w'),
+				elType: 'widget',
+				widgetType: 'heading',
+				settings: {
+					title: 'Certificates & Supporting Documents',
+					header_size: 'h2',
+					align: 'center',
+					title_color: '#062c48',
+					typography_typography: 'custom',
+					typography_font_size: { unit: 'px', size: 28, sizes: [] },
+					typography_font_weight: '700',
+				},
+				elements: [],
+			},
+			{
+				id: nextId('w'),
+				elType: 'widget',
+				widgetType: 'text-editor',
+				settings: {
+					editor:
+						'<p style="text-align:center;max-width:680px;margin:0 auto;">Upload current Medexos certificates and supporting documents directly into each Image widget below using Elementor.</p>',
+					text_color: '#4b5c6e',
+					typography_typography: 'custom',
+					typography_font_size: { unit: 'px', size: 15, sizes: [] },
+				},
+				elements: [],
+			},
+			{
+				id: nextId('grid'),
+				elType: 'container',
+				isInner: true,
+				settings: {
+					content_width: 'full',
+					flex_direction: 'row',
+					flex_wrap: 'wrap',
+					flex_justify_content: 'space-between',
+					flex_gap: { column: '16', row: '16', isLinked: true, unit: 'px' },
+				},
+				elements: cards,
+			},
+		],
+		{
+			content_width: 'boxed',
+			flex_align_items: 'center',
+			flex_gap: { column: '14', row: '14', isLinked: true, unit: 'px' },
+			background_background: 'classic',
+			background_color: '#f3f7fc',
+			padding: { unit: 'px', top: '48', right: '20', bottom: '52', left: '20', isLinked: false },
+		}
+	);
+}
+
 function buildQualityPage() {
 	return [
 		section([
@@ -610,6 +774,7 @@ function buildQualityPage() {
 				],
 			}),
 		]),
+		buildQualityCertificatesSection(),
 		...buildBlockContactCta(),
 	];
 }

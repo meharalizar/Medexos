@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 390" width="300" height="390" role="img" aria-label="Certificate placeholder">
+  <rect x="3" y="3" width="294" height="384" rx="8" fill="#f7fafd" stroke="#b6c7d9" stroke-width="2" stroke-dasharray="8 6"/>
+  <rect x="18" y="18" width="264" height="354" rx="4" fill="#ffffff" stroke="#dde7f2" stroke-width="1.5"/>
+  <rect x="18" y="18" width="264" height="6" rx="2" fill="#07466b"/>
+  <rect x="118" y="96" width="64" height="80" rx="6" fill="#f3f7fc" stroke="#07466b" stroke-width="2"/>
+  <path d="M132 122h36M132 136h36M132 150h24" stroke="#6b7f94" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="174" cy="166" r="14" fill="#a3192a"/>
+  <path d="M168 166l4 4 8-8" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="150" y="226" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="16" font-weight="700" fill="#062c48">Certificate Placeholder</text>
+  <text x="150" y="250" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="12" fill="#4b5c6e">Click this Image widget in Elementor</text>
+  <text x="150" y="268" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="12" fill="#4b5c6e">to upload your document scan</text>
+</svg>
