@@ -1,6 +1,6 @@
 # Medexos Surgical — Integrated WordPress Release & Staging Setup Guide
 
-> **Release Version**: `2.0.1` · **Theme & Core Author**: Ali Zar · **Target**: WordPress Staging (do not deploy straight to live without completing the staging checklist and pending legal/asset items below).
+> **Release Version**: `2.0.2` · **Theme & Core Author**: Ali Zar · **Target**: WordPress Staging (do not deploy straight to live without completing the staging checklist and pending legal/asset items below).
 
 ---
 
@@ -8,7 +8,7 @@
 
 | Deliverable | Path | Purpose |
 |---|---|---|
-| Installable WordPress Theme ZIP | `dist/medexos-surgical.zip` | Medexos Surgical v2.0.1 theme with Appearance → Medexos Theme Options, Header/Footer Layout Manager, Footer Columns 1–4 + Catalogue Sidebar widgets, buying guides excluded from header/footer menus, bundled MU-plugin setup action, `medexos-homepage-hero-clean.png`, and Contact page staging visuals. |
+| Installable WordPress Theme ZIP | `dist/medexos-surgical.zip` | Medexos Surgical v2.0.2 theme with Appearance → Medexos Theme Options, Header/Footer Layout Manager, Footer Columns 1–4 + Catalogue Sidebar widgets, buying guides excluded from header/footer menus, bundled MU-plugin setup action, `medexos-homepage-hero-clean.png`, and Contact page staging visuals. |
 | Standalone Medexos Core MU-Plugin ZIP | `dist/medexos-mu-plugins.zip` | Must-use loader (`medexos-mu-loader.php`) + `medexos-core/`: 10 custom Elementor Free widgets (including DOPPKON-aligned Contact hero card, Muhammad Omer portrait/intro with separate Medexos logo, and visual placeholder map/address layouts), Shared Layouts CPT, server-side 7-catalogue PDF delivery, Rank Math Free integration, and repeatable Existing-Site Updater. |
 | WordPress Pages Import (WXR 1.2) | `dist/medexos-pages-import.xml` | Primary import containing all **22 published staging pages** (including published Legal Notice, Privacy Policy, and Terms & Conditions with explicit missing-detail notes), **9 Reusable Blocks**, and **2 Shared Layouts**, built with Medexos Elementor widgets + Rank Math metadata. |
 | Theme Options JSON (Standalone) | `dist/medexos-theme-options.json` | Validated Theme Options payload for Appearance → Medexos Theme Options → Export / Import JSON (kept separate from Pages XML). |

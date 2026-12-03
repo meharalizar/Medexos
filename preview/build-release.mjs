@@ -7,7 +7,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..');
 const themeAssets = '/wp-content/themes/medexos-surgical/assets';
 const muCovers = '/wp-content/mu-plugins/medexos-core/assets/covers';
-const RELEASE_VERSION = '2.0.1';
+const RELEASE_VERSION = '2.0.2';
 const RELEASE_DATE = '2026-11-30 12:00:00';
 
 let idCounter = 1;

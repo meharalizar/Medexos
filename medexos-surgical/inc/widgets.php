@@ -39,16 +39,16 @@ add_action('widgets_init', function () {
 		'after_title'   => '</h3>',
 	));
 
-	register_widget('Medexos_Widget_Contact_Details');
-	register_widget('Medexos_Widget_Social_Links');
-	register_widget('Medexos_Widget_Catalogue_Downloads');
-	register_widget('Medexos_Widget_Quick_Enquiry');
+	register_widget('Medexos_Theme_Widget_Contact_Details');
+	register_widget('Medexos_Theme_Widget_Social_Links');
+	register_widget('Medexos_Theme_Widget_Catalogue_Downloads');
+	register_widget('Medexos_Theme_Widget_Quick_Enquiry');
 });
 
 /**
  * Widget 1: Medexos Contact Details (inherits Theme Options by default).
  */
-class Medexos_Widget_Contact_Details extends WP_Widget {
+class Medexos_Theme_Widget_Contact_Details extends WP_Widget {
 	public function __construct() {
 		parent::__construct(
 			'medexos_contact_details_widget',
@@ -115,7 +115,7 @@ class Medexos_Widget_Contact_Details extends WP_Widget {
 /**
  * Widget 2: Medexos Social Links (Instagram & LinkedIn from Theme Options).
  */
-class Medexos_Widget_Social_Links extends WP_Widget {
+class Medexos_Theme_Widget_Social_Links extends WP_Widget {
 	public function __construct() {
 		parent::__construct(
 			'medexos_social_links_widget',
@@ -174,7 +174,7 @@ class Medexos_Widget_Social_Links extends WP_Widget {
 /**
  * Widget 3: Medexos Catalogue Downloads (Hub CTA + optional 7-catalogue list).
  */
-class Medexos_Widget_Catalogue_Downloads extends WP_Widget {
+class Medexos_Theme_Widget_Catalogue_Downloads extends WP_Widget {
 	public function __construct() {
 		parent::__construct(
 			'medexos_catalogue_downloads_widget',
@@ -238,7 +238,7 @@ class Medexos_Widget_Catalogue_Downloads extends WP_Widget {
 /**
  * Widget 4: Medexos Quick Enquiry (WhatsApp + Request Quote CTA).
  */
-class Medexos_Widget_Quick_Enquiry extends WP_Widget {
+class Medexos_Theme_Widget_Quick_Enquiry extends WP_Widget {
 	public function __construct() {
 		parent::__construct(
 			'medexos_quick_enquiry_widget',
