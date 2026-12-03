@@ -196,11 +196,21 @@ function medexos_is_active_slug($slugs) {
  * @return bool
  */
 function medexos_uses_page_builder() {
+	$post_id = get_queried_object_id();
+
+	// If the static homepage relies on Medexos Elementor widgets but Medexos Core MU is not loaded,
+	// fall back to front-page.php so the homepage never renders blank.
+	if ($post_id && is_front_page() && !defined('MEDEXOS_MU_CORE_LOADED')) {
+		$raw_el = (string) get_post_meta($post_id, '_elementor_data', true);
+		if ($raw_el !== '' && strpos($raw_el, '"widgetType":"medexos-') !== false) {
+			return false;
+		}
+	}
+
 	if (is_page_template('templates/elementor-full-width.php')) {
 		return true;
 	}
 
-	$post_id = get_queried_object_id();
 	if (!$post_id || !did_action('elementor/loaded')) {
 		return false;
 	}
@@ -208,6 +218,50 @@ function medexos_uses_page_builder() {
 	$document = \Elementor\Plugin::$instance->documents->get($post_id);
 
 	return $document && $document->is_built_with_elementor();
+}
+
+/**
+ * Checks whether a registered sidebar contains user-configured widgets rather than
+ * only WordPress's auto-migrated default starter blocks (Search, Recent Posts,
+ * Recent Comments, Archives, Categories).
+ *
+ * @param string $sidebar_id Registered sidebar ID.
+ * @return bool
+ */
+function medexos_sidebar_has_real_widgets($sidebar_id) {
+	if (!is_active_sidebar($sidebar_id)) {
+		return false;
+	}
+
+	$sidebars = wp_get_sidebars_widgets();
+	$widgets  = isset($sidebars[$sidebar_id]) && is_array($sidebars[$sidebar_id]) ? $sidebars[$sidebar_id] : array();
+	if (empty($widgets)) {
+		return false;
+	}
+
+	$block_widgets = (array) get_option('widget_block', array());
+	foreach ($widgets as $widget_id) {
+		if (strpos((string) $widget_id, 'block-') !== 0) {
+			return true;
+		}
+		$num = (int) substr((string) $widget_id, 6);
+		if (!isset($block_widgets[$num]['content'])) {
+			continue;
+		}
+		$content = trim((string) $block_widgets[$num]['content']);
+		$is_wp_starter = (
+			strpos($content, '<!-- wp:archives') !== false ||
+			strpos($content, '<!-- wp:categories') !== false ||
+			strpos($content, '<!-- wp:latest-posts') !== false ||
+			strpos($content, '<!-- wp:latest-comments') !== false ||
+			strpos($content, '<!-- wp:search') !== false
+		);
+		if (!$is_wp_starter) {
+			return true;
+		}
+	}
+
+	return false;
 }
 
 /**
@@ -526,12 +580,12 @@ function medexos_render_footer_component($overrides = array()) {
 	$privacy_url      = get_privacy_policy_url() ? get_privacy_policy_url() : medexos_published_page_url('privacy-policy');
 	$terms_url        = medexos_published_page_url('terms-and-conditions');
 
-	// Detect active footer widget areas (1–4) and hide empty ones automatically.
+	// Detect active footer widget areas (1–4) and hide empty ones (or unmodified WP starter widgets) automatically.
 	$active_sidebars = array();
 	if ($use_widget_areas) {
 		for ($i = 1; $i <= 4; $i++) {
 			$sid = 'medexos-footer-' . $i;
-			if (is_active_sidebar($sid)) {
+			if (medexos_sidebar_has_real_widgets($sid)) {
 				$active_sidebars[] = $sid;
 			}
 		}

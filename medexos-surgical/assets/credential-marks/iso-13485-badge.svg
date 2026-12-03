@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 64" width="120" height="64" role="img" aria-label="ISO 13485">
+  <rect x="2" y="2" width="116" height="60" rx="6" fill="#f3f7fc" stroke="#07466b" stroke-width="2"/>
+  <rect x="2" y="2" width="116" height="16" rx="5" fill="#07466b"/>
+  <rect x="2" y="12" width="116" height="6" fill="#07466b"/>
+  <text x="60" y="13.5" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="8.5" font-weight="700" letter-spacing="1.1" fill="#ffffff">MEDICAL DEVICES</text>
+  <text x="60" y="39" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="17" font-weight="800" fill="#062c48">ISO 13485</text>
+  <rect x="38" y="47" width="44" height="3" rx="1.5" fill="#a3192a"/>
+</svg>

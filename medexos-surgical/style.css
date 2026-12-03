@@ -975,44 +975,127 @@ img {
 	}
 }
 
-/* Quality and membership strip, above either footer layout. */
+/* Quality standards & memberships logo-card strip (Medexos navy / white / crimson). */
 .mx-credentials {
-	background: #f4f7fb;
-	color: #062c48;
-	border-top: 1px solid #dce6ef;
+	background: var(--mx-surface-tint, #f3f7fc);
+	color: var(--mx-navy-deep, #062c48);
+	border-top: 3px solid var(--mx-crimson, #a3192a);
+	border-bottom: 1px solid var(--mx-border-strong, rgba(7, 70, 107, 0.18));
 }
-.mx-credentials__inner { max-width: 1220px; padding: 1.5rem 1rem; margin: 0 auto; }
-.mx-credentials h2 { margin: 0 0 1rem; font-size: 1.25rem; text-align: center; }
+.mx-credentials__inner {
+	max-width: 1220px;
+	padding: 2.25rem 1.25rem;
+	margin: 0 auto;
+}
+.mx-credentials__head {
+	text-align: center;
+	margin-bottom: 1.5rem;
+}
+.mx-credentials__kicker {
+	display: inline-block;
+	font-family: var(--mx-font-display, sans-serif);
+	font-size: 0.72rem;
+	font-weight: 700;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+	color: var(--mx-crimson, #a3192a);
+	margin-bottom: 0.35rem;
+}
+.mx-credentials h2 {
+	margin: 0;
+	font-family: var(--mx-font-display, sans-serif);
+	font-size: 1.4rem;
+	font-weight: 700;
+	color: var(--mx-navy-deep, #062c48);
+	line-height: 1.25;
+}
+.mx-credentials__review {
+	margin: 0.65rem auto 0;
+	max-width: 720px;
+	padding: 0.45rem 0.75rem;
+	background: var(--mx-review-bg, #fdf8ee);
+	border: 1px solid var(--mx-review-border, #d9b66b);
+	border-radius: var(--mx-radius, 6px);
+	font-size: 0.78rem;
+	color: var(--mx-review-ink, #5a4212);
+}
 .mx-credentials ul.mx-credentials__grid {
 	display: grid;
 	grid-template-columns: repeat(6, minmax(0, 1fr));
-	gap: .625rem;
+	gap: 0.875rem;
 	list-style: none;
 	margin: 0;
 	padding: 0;
 }
-.mx-credentials__grid li {
+.mx-credentials__card {
 	display: flex;
 	flex-direction: column;
 	align-items: center;
-	justify-content: center;
-	gap: .25rem;
+	justify-content: flex-start;
+	gap: 0.35rem;
 	text-align: center;
-	background: #fff;
-	border: 1px solid #dce6ef;
-	border-radius: .375rem;
-	padding: .75rem .375rem;
+	background: var(--mx-white, #ffffff);
+	border: 1px solid var(--mx-border-strong, rgba(7, 70, 107, 0.18));
+	border-top: 3px solid var(--mx-navy, #07466b);
+	border-radius: var(--mx-radius, 6px);
+	padding: 1rem 0.65rem 0.85rem;
+	box-shadow: var(--mx-shadow, 0 10px 28px rgba(7, 48, 84, 0.06));
 	line-height: 1.3;
-	overflow-wrap: anywhere;
+	transition: transform 0.18s ease, box-shadow 0.18s ease, border-top-color 0.18s ease;
 }
-.mx-credentials__grid img { display: block; width: min(104px, 100%); height: 48px; object-fit: contain; }
-.mx-credentials__label { font-weight: 700; }
-.mx-credentials__grid small { color: #4b5c6e; font-size: .77rem; }
-@media (max-width: 850px) {
-	.mx-credentials ul.mx-credentials__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.mx-credentials__card:hover {
+	transform: translateY(-2px);
+	box-shadow: var(--mx-shadow-lift, 0 18px 38px rgba(7, 48, 84, 0.10));
+	border-top-color: var(--mx-crimson, #a3192a);
 }
-@media (max-width: 460px) {
-	.mx-credentials ul.mx-credentials__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.mx-credentials__logo-stage {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 100%;
+	height: 58px;
+	margin-bottom: 0.25rem;
 }
-.mx-credentials__review { margin: 0 0 .75rem; text-align: center; font-size: .8rem; color: #8a4b00; }
-.mx-credentials__grid small.mx-credentials__pending { color: #8a4b00; font-weight: 700; }
+.mx-credentials__img {
+	display: block;
+	max-width: 112px;
+	max-height: 54px;
+	width: auto;
+	height: auto;
+	object-fit: contain;
+}
+.mx-credentials__img--ce {
+	max-width: 82px;
+	max-height: 46px;
+	aspect-ratio: 1192 / 840;
+}
+.mx-credentials__label {
+	font-family: var(--mx-font-display, sans-serif);
+	font-weight: 700;
+	font-size: 0.92rem;
+	color: var(--mx-navy-deep, #062c48);
+}
+.mx-credentials__scope {
+	color: var(--mx-muted, #4b5c6e);
+	font-size: 0.74rem;
+}
+.mx-credentials__pending {
+	margin-top: auto;
+	padding: 0.15rem 0.45rem;
+	border-radius: 3px;
+	background: var(--mx-review-bg, #fdf8ee);
+	border: 1px solid var(--mx-review-border, #d9b66b);
+	color: var(--mx-review-ink, #5a4212);
+	font-size: 0.68rem;
+	font-weight: 700;
+}
+@media (max-width: 1023px) {
+	.mx-credentials ul.mx-credentials__grid {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+}
+@media (max-width: 540px) {
+	.mx-credentials ul.mx-credentials__grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}

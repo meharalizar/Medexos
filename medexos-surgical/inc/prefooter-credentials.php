@@ -1,13 +1,16 @@
 <?php
 /**
- * Site-wide quality and membership strip.
+ * Site-wide Quality Standards & Memberships logo-card pre-footer strip.
  *
- * Every item in assets/quality-credentials.json carries "verified": false until the
- * owner supplies supporting documentation (certificate, membership proof, permission
- * to use the mark). Unverified items are NEVER shown to the public; logged-in users
- * who can edit theme options see them with a "Pending verification" badge so the
- * layout can be reviewed. Marks (images) are opt-in files in
- * assets/approved-credential-marks/ and are only shown for verified items.
+ * Adapted to Medexos Surgical's Doppkon-inspired navy, white, and red palette.
+ * Every item in assets/quality-credentials.json carries "verified": false until
+ * supporting documentation (certificate, membership proof, mark usage permission)
+ * is confirmed. Unverified items are hidden from public visitors; logged-in
+ * administrators (edit_theme_options) see the full logo-card layout with a
+ * "Pending verification" indicator for staging review.
+ *
+ * Approved issuing-body artwork placed in assets/approved-credential-marks/
+ * takes precedence over the built-in review badges in assets/credential-marks/.
  *
  * @package Medexos_Surgical
  */
@@ -40,23 +43,46 @@ if (!$mx_visible) {
 ?>
 <aside class="mx-credentials" aria-labelledby="mx-credentials-heading">
 	<div class="mx-credentials__inner">
-		<h2 id="mx-credentials-heading"><?php esc_html_e('Quality standards and memberships', 'medexos'); ?></h2>
-		<?php if ($mx_can_review) : ?>
-			<p class="mx-credentials__review"><?php esc_html_e('Admin preview only: items marked "Pending verification" are hidden from visitors until "verified" is set to true in assets/quality-credentials.json.', 'medexos'); ?></p>
-		<?php endif; ?>
+		<div class="mx-credentials__head">
+			<span class="mx-credentials__kicker"><?php esc_html_e('Quality & Compliance', 'medexos'); ?></span>
+			<h2 id="mx-credentials-heading"><?php esc_html_e('Quality Standards & Memberships', 'medexos'); ?></h2>
+			<?php if ($mx_can_review) : ?>
+				<p class="mx-credentials__review">
+					<?php esc_html_e('Admin review preview: items marked "Pending verification" are hidden from public visitors until "verified" is set to true in assets/quality-credentials.json.', 'medexos'); ?>
+				</p>
+			<?php endif; ?>
+		</div>
 		<ul class="mx-credentials__grid">
 			<?php foreach ($mx_visible as $mx_credential) :
-				$mx_verified  = !empty($mx_credential['verified']);
-				$mx_mark      = isset($mx_credential['mark']) ? sanitize_file_name($mx_credential['mark']) : '';
-				$mx_mark_path = 'assets/approved-credential-marks/' . $mx_mark;
+				$mx_verified      = !empty($mx_credential['verified']);
+				$mx_approved_file = isset($mx_credential['mark']) ? sanitize_file_name($mx_credential['mark']) : '';
+				$mx_review_file   = isset($mx_credential['review_mark']) ? sanitize_file_name($mx_credential['review_mark']) : '';
+				$mx_approved_rel  = $mx_approved_file !== '' ? 'assets/approved-credential-marks/' . $mx_approved_file : '';
+				$mx_review_rel    = $mx_review_file !== '' ? 'assets/credential-marks/' . $mx_review_file : '';
+				$mx_img_url       = '';
+				$mx_is_official_ce = !empty($mx_credential['official_ce']);
+
+				if ($mx_approved_rel !== '' && is_file(get_template_directory() . '/' . $mx_approved_rel)) {
+					$mx_img_url = get_template_directory_uri() . '/' . $mx_approved_rel;
+				} elseif ($mx_review_rel !== '' && is_file(get_template_directory() . '/' . $mx_review_rel)) {
+					$mx_img_url = get_template_directory_uri() . '/' . $mx_review_rel;
+				}
 				?>
-				<li>
-					<?php if ($mx_verified && $mx_mark && is_file(get_template_directory() . '/' . $mx_mark_path)) : ?>
-						<img src="<?php echo esc_url(get_template_directory_uri() . '/' . $mx_mark_path); ?>" alt="" width="104" height="48" loading="lazy" decoding="async">
+				<li class="mx-credentials__card<?php echo $mx_verified ? '' : ' is-pending'; ?>">
+					<?php if ($mx_img_url !== '') : ?>
+						<div class="mx-credentials__logo-stage">
+							<img
+								src="<?php echo esc_url($mx_img_url); ?>"
+								alt="<?php echo esc_attr($mx_credential['label']); ?>"
+								class="<?php echo $mx_is_official_ce ? 'mx-credentials__img mx-credentials__img--ce' : 'mx-credentials__img'; ?>"
+								loading="lazy"
+								decoding="async"
+							>
+						</div>
 					<?php endif; ?>
 					<span class="mx-credentials__label"><?php echo esc_html($mx_credential['label']); ?></span>
 					<?php if (!empty($mx_credential['scope'])) : ?>
-						<small><?php echo esc_html($mx_credential['scope']); ?></small>
+						<small class="mx-credentials__scope"><?php echo esc_html($mx_credential['scope']); ?></small>
 					<?php endif; ?>
 					<?php if (!$mx_verified) : ?>
 						<small class="mx-credentials__pending"><?php esc_html_e('Pending verification', 'medexos'); ?></small>
