@@ -471,7 +471,7 @@
                           "elType": "widget",
                           "widgetType": "heading",
                           "settings": {
-                            "title": "Diagnostic & Airway edition",
+                            "title": "14-page edition",
                             "header_size": "span",
                             "_css_classes": "spec-series-code"
                           },
@@ -586,7 +586,7 @@
                           "elType": "widget",
                           "widgetType": "heading",
                           "settings": {
-                            "title": "38-page edition",
+                            "title": "43-page edition",
                             "header_size": "span",
                             "_css_classes": "spec-series-code"
                           },
