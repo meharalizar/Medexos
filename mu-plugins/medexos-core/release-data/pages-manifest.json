@@ -1,5 +1,5 @@
 {
-  "version": "2.0.4",
+  "version": "2.0.5",
   "generated_at": "2026-11-30T10:00:00Z",
   "pages": [
     {
@@ -13,7 +13,7 @@
         "description": "Explore seven Medexos surgical instrument catalogues for human healthcare and veterinary specialties. Request catalogues or B2B wholesale quotations directly.",
         "focus_keyword": "surgical instruments supplier"
       },
-      "content_html": "<p>Medexos Surgical Enterprises — Surgical instruments and veterinary orthopedic implants across seven dedicated catalogues.</p>[medexos_catalogues]<section class=\"subpage-section\"><h2>Start with the right catalogue</h2><div class=\"spec-group-grid\"><article class=\"spec-group-card\"><h3>Find the instrument range</h3><p>Start with the specialty that matches your list. The catalogue cover and product groupings help you locate the relevant pages before requesting the PDF.</p></article><article class=\"spec-group-card\"><h3>Send us the references</h3><p>For a written quote, send the catalogue title, page number and item code beside each quantity. Tell us which dimensions and configurations are essential and where the order will be delivered.</p></article></div></section>",
+      "content_html": "<p>Medexos Surgical Enterprises — Surgical instruments and veterinary orthopedic implants across seven dedicated catalogues.</p>[medexos_catalogues]<section class=\"subpage-section\"><h2>Start with the right catalogue</h2><div class=\"spec-group-grid\"><article class=\"spec-group-card\"><h3>Find the instrument range</h3><p>Choose the specialty first, then open its range page to compare product families. Each of the seven range pages has a form that emails the PDF for that range.</p><a class=\"card-link\" href=\"/portfolio/\">Browse the catalogues</a></article><article class=\"spec-group-card\"><h3>Send us the references</h3><p>For a written quote, send the catalogue title, page number and item code beside each quantity. Tell us which dimensions and configurations are essential and where the order will be delivered.</p></article></div></section>",
       "elementor_data": [
         {
           "id": "sec00002",
@@ -1282,7 +1282,7 @@
                               "elType": "widget",
                               "widgetType": "heading",
                               "settings": {
-                                "title": "Diagnostic & Airway edition",
+                                "title": "14-page edition",
                                 "header_size": "span",
                                 "_css_classes": "spec-series-code"
                               },
@@ -1397,7 +1397,7 @@
                               "elType": "widget",
                               "widgetType": "heading",
                               "settings": {
-                                "title": "38-page edition",
+                                "title": "43-page edition",
                                 "header_size": "span",
                                 "_css_classes": "spec-series-code"
                               },
@@ -2042,7 +2042,7 @@
           ]
         },
         {
-          "id": "sec000a0",
+          "id": "sec000a1",
           "elType": "container",
           "isInner": false,
           "settings": {
@@ -2079,7 +2079,7 @@
               "elements": []
             },
             {
-              "id": "sec0009f",
+              "id": "sec000a0",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -2104,7 +2104,7 @@
               },
               "elements": [
                 {
-                  "id": "sec0009b",
+                  "id": "sec0009c",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -2145,15 +2145,28 @@
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
-                        "editor": "<p>Start with the specialty that matches your list. The catalogue cover and product groupings help you locate the relevant pages before requesting the PDF.</p>",
+                        "editor": "<p>Choose the specialty first, then open its range page to compare product families. Each of the seven range pages has a form that emails the PDF for that range.</p>",
                         "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0009b",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Browse the catalogues",
+                        "link": {
+                          "url": "/portfolio/"
+                        },
+                        "_css_classes": "mx-native-button mx-button-link"
                       },
                       "elements": []
                     }
                   ]
                 },
                 {
-                  "id": "sec0009e",
+                  "id": "sec0009f",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -2179,7 +2192,7 @@
                   },
                   "elements": [
                     {
-                      "id": "w0009c",
+                      "id": "w0009d",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -2190,7 +2203,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w0009d",
+                      "id": "w0009e",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -2218,7 +2231,7 @@
         "description": "Learn about Medexos Surgical Enterprises in Sialkot, Pakistan—our surgical instrument portfolio, quality approach, and direct B2B and clinical support.",
         "focus_keyword": "Medexos Surgical Enterprises"
       },
-      "content_html": "<p>Medexos Surgical Enterprises operates from Head Marala Road, Kotli Loharan, Sialkot – 51220, Pakistan, supplying seven dedicated surgical instrument and veterinary orthopedic implant catalogues.</p><section class=\"subpage-section\"><h2>From the catalogue to a written specification</h2><div class=\"spec-group-grid\"><article class=\"spec-group-card\"><h3>Discuss your requirements with Medexos</h3><p>Our Sialkot office is the point of contact for product references, specification questions and wholesale enquiries. If you are comparing instruments, send the drawing or reference alongside a short description of the dimensions or features that matter.</p></article><article class=\"spec-group-card\"><h3>Clarify the scope before ordering</h3><p>Ask which catalogue item matches the requirement and whether any differences need written confirmation. Request the relevant product documentation, packaging information or inspection details for the exact item under review.</p></article></div></section>",
+      "content_html": "<p>Medexos Surgical Enterprises operates from Head Marala Road, Kotli Loharan, Sialkot – 51220, Pakistan, supplying seven dedicated surgical instrument and veterinary orthopedic implant catalogues.</p><section class=\"subpage-section\"><h2>From the catalogue to a written specification</h2><div class=\"spec-group-grid\"><article class=\"spec-group-card\"><h3>Discuss your requirements with Medexos</h3><p>Our Sialkot office is the point of contact for product references, specification questions and wholesale enquiries. If you are comparing instruments, send the drawing or reference alongside a short description of the dimensions or features that matter.</p></article><article class=\"spec-group-card\"><h3>Clarify the scope before ordering</h3><p>When enquiring about a change, identify the closest catalogue item and mark the feature you want reviewed. If finish, marking or packaging matters, describe it separately and ask what Medexos can confirm in writing.</p><a class=\"card-link\" href=\"/quality/\">See documentation guidance</a></article></div></section>",
       "elementor_data": [
         {
           "id": "sec00002",
@@ -3188,7 +3201,7 @@
           ]
         },
         {
-          "id": "sec00061",
+          "id": "sec00062",
           "elType": "container",
           "isInner": false,
           "settings": {
@@ -3225,7 +3238,7 @@
               "elements": []
             },
             {
-              "id": "sec00060",
+              "id": "sec00061",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -3299,7 +3312,7 @@
                   ]
                 },
                 {
-                  "id": "sec0005f",
+                  "id": "sec00060",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -3340,8 +3353,21 @@
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
-                        "editor": "<p>Ask which catalogue item matches the requirement and whether any differences need written confirmation. Request the relevant product documentation, packaging information or inspection details for the exact item under review.</p>",
+                        "editor": "<p>When enquiring about a change, identify the closest catalogue item and mark the feature you want reviewed. If finish, marking or packaging matters, describe it separately and ask what Medexos can confirm in writing.</p>",
                         "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0005f",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "See documentation guidance",
+                        "link": {
+                          "url": "/quality/"
+                        },
+                        "_css_classes": "mx-native-button mx-button-link"
                       },
                       "elements": []
                     }
@@ -3364,7 +3390,7 @@
         "description": "Browse Medexos surgical instrument catalogues by specialty for human and veterinary practice. Request item specifications, catalogues, or direct clinical support.",
         "focus_keyword": "surgical instruments for professionals"
       },
-      "content_html": "<p>Explore Medexos specialty surgical instrument catalogues for clinics, hospitals, and veterinary orthopedic professionals.</p><section class=\"subpage-section\"><h2>Prepare a list your purchasing team can use</h2><div class=\"spec-group-grid\"><article class=\"spec-group-card\"><h3>Record the important differences</h3><p>List the preferred pattern, length and working end next to the item reference. If there is a mating component or an existing system, include its specific model and ask for confirmation of fit.</p></article><article class=\"spec-group-card\"><h3>Separate requirements from preferences</h3><p>Tell us which features are essential and which can be discussed. Mark any item that needs a sample, a drawing or a written comparison before your team approves the purchase.</p></article></div></section>",
+      "content_html": "<p>Explore Medexos specialty surgical instrument catalogues for clinics, hospitals, and veterinary orthopedic professionals.</p><section class=\"subpage-section\"><h2>Prepare a list your purchasing team can use</h2><div class=\"spec-group-grid\"><article class=\"spec-group-card\"><h3>Record the important differences</h3><p>List the preferred pattern, length and working end next to the item reference. If there is a mating component or an existing system, include its specific model and ask for confirmation of fit.</p></article><article class=\"spec-group-card\"><h3>Separate requirements from preferences</h3><p>Mark each non-negotiable feature on your list. For a replacement, give the existing manufacturer and model as well as the dimensions or connection your team needs to match. Note whether a sample, drawing or written comparison is needed for approval.</p><a class=\"card-link\" href=\"/surgical-instrument-buying-guide/\">Open the buying guide</a></article></div></section>",
       "elementor_data": [
         {
           "id": "sec00005",
@@ -3855,7 +3881,7 @@
                           "elType": "widget",
                           "widgetType": "heading",
                           "settings": {
-                            "title": "03 · Diagnostic & Airway edition",
+                            "title": "03 · 14-page edition",
                             "header_size": "span",
                             "_css_classes": "spec-series-code"
                           },
@@ -3928,7 +3954,7 @@
                           "elType": "widget",
                           "widgetType": "heading",
                           "settings": {
-                            "title": "04 · 38-page edition",
+                            "title": "04 · 43-page edition",
                             "header_size": "span",
                             "_css_classes": "spec-series-code"
                           },
@@ -4704,7 +4730,7 @@
           ]
         },
         {
-          "id": "sec00081",
+          "id": "sec00082",
           "elType": "container",
           "isInner": false,
           "settings": {
@@ -4741,7 +4767,7 @@
               "elements": []
             },
             {
-              "id": "sec00080",
+              "id": "sec00081",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -4815,7 +4841,7 @@
                   ]
                 },
                 {
-                  "id": "sec0007f",
+                  "id": "sec00080",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -4856,8 +4882,21 @@
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
-                        "editor": "<p>Tell us which features are essential and which can be discussed. Mark any item that needs a sample, a drawing or a written comparison before your team approves the purchase.</p>",
+                        "editor": "<p>Mark each non-negotiable feature on your list. For a replacement, give the existing manufacturer and model as well as the dimensions or connection your team needs to match. Note whether a sample, drawing or written comparison is needed for approval.</p>",
                         "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0007f",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Open the buying guide",
+                        "link": {
+                          "url": "/surgical-instrument-buying-guide/"
+                        },
+                        "_css_classes": "mx-native-button mx-button-link"
                       },
                       "elements": []
                     }
@@ -4880,7 +4919,7 @@
         "description": "Partner with Medexos Surgical for bulk wholesale orders, distributor catalogue supply, and custom specification enquiries across seven surgical ranges.",
         "focus_keyword": "B2B surgical instruments wholesale"
       },
-      "content_html": "<p>Wholesale surgical instruments, bulk quotations, and distributor supply from Medexos Surgical Enterprises in Sialkot.</p><section class=\"subpage-section\"><h2>Prepare a wholesale quotation request</h2><div class=\"spec-group-grid\"><article class=\"spec-group-card\"><h3>Build a line-by-line enquiry</h3><p>Share quantities by item code and distinguish a trial order from an expected repeat order. Include the delivery destination and the date you need the quotation for your purchasing decision.</p></article><article class=\"spec-group-card\"><h3>Ask about commercial options</h3><p>If you need particular packaging, labelling or private-label arrangements, describe them in the enquiry. Ask Medexos to confirm feasibility, quantities, timing and terms in the written quotation.</p></article></div></section>",
+      "content_html": "<p>Wholesale surgical instruments, bulk quotations, and distributor supply from Medexos Surgical Enterprises in Sialkot.</p><section class=\"subpage-section\"><h2>Prepare a wholesale quotation request</h2><div class=\"spec-group-grid\"><article class=\"spec-group-card\"><h3>Build a line-by-line enquiry</h3><p>Share quantities by item code and distinguish a trial order from an expected repeat order. Include the delivery destination and the date you need the quotation for your purchasing decision.</p></article><article class=\"spec-group-card\"><h3>Ask about commercial options</h3><p>Separate branding and packaging requests from changes to the instrument itself. Include artwork or label requirements, the target market, and estimated volumes so the requested scope, feasibility and pricing can be reviewed separately.</p><a class=\"card-link\" href=\"/contact/?enquiry=quote\">Discuss a wholesale quotation</a></article></div></section>",
       "elementor_data": [
         {
           "id": "sec00005",
@@ -6001,7 +6040,7 @@
           ]
         },
         {
-          "id": "sec0006f",
+          "id": "sec00070",
           "elType": "container",
           "isInner": false,
           "settings": {
@@ -6038,7 +6077,7 @@
               "elements": []
             },
             {
-              "id": "sec0006e",
+              "id": "sec0006f",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -6112,7 +6151,7 @@
                   ]
                 },
                 {
-                  "id": "sec0006d",
+                  "id": "sec0006e",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -6153,8 +6192,21 @@
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
-                        "editor": "<p>If you need particular packaging, labelling or private-label arrangements, describe them in the enquiry. Ask Medexos to confirm feasibility, quantities, timing and terms in the written quotation.</p>",
+                        "editor": "<p>Separate branding and packaging requests from changes to the instrument itself. Include artwork or label requirements, the target market, and estimated volumes so the requested scope, feasibility and pricing can be reviewed separately.</p>",
                         "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0006d",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Discuss a wholesale quotation",
+                        "link": {
+                          "url": "/contact/?enquiry=quote"
+                        },
+                        "_css_classes": "mx-native-button mx-button-link"
                       },
                       "elements": []
                     }
@@ -6177,7 +6229,7 @@
         "description": "Start a commercial distribution partnership with Medexos Surgical Enterprises. Share your target markets, priority ranges, and volume forecasts for evaluation.",
         "focus_keyword": "surgical instrument distributor"
       },
-      "content_html": "<p>Explore regional distribution partnerships across seven dedicated Medexos surgical and veterinary orthopedic catalogues.</p><section class=\"subpage-section\"><h2>Plan the first distributor discussion</h2><div class=\"spec-group-grid\"><article class=\"spec-group-card\"><h3>Describe your market</h3><p>Tell us where you distribute, which customer groups you serve and which catalogue ranges you want to start with. Identify the documents your market requires before you commit to a range.</p></article><article class=\"spec-group-card\"><h3>Agree how to review the first order</h3><p>Share your proposed trial quantities and how your team will assess product fit, packaging and documentation. Discuss any ongoing forecast or sales support requirements once the initial list is clear.</p></article></div></section>",
+      "content_html": "<p>Explore regional distribution partnerships across seven dedicated Medexos surgical and veterinary orthopedic catalogues.</p><section class=\"subpage-section\"><h2>Plan the first distributor discussion</h2><div class=\"spec-group-grid\"><article class=\"spec-group-card\"><h3>Describe your market</h3><p>Tell us where you distribute, which customer groups you serve and which catalogue ranges you want to start with. Identify the documents your market requires before you commit to a range.</p></article><article class=\"spec-group-card\"><h3>Agree how to review the first order</h3><p>Share the proposed trial assortment and the criteria your team will use to review it. For a repeat order discussion, add the proposed assortment, forecast and any information your sales or support team needs to reorder by reference.</p><a class=\"card-link\" href=\"/surgical-instrument-distributor-guide/\">Read the distributor guide</a></article></div></section>",
       "elementor_data": [
         {
           "id": "sec00002",
@@ -7173,7 +7225,7 @@
                               "elType": "widget",
                               "widgetType": "heading",
                               "settings": {
-                                "title": "Diagnostic & Airway edition",
+                                "title": "14-page edition",
                                 "header_size": "span",
                                 "_css_classes": "spec-series-code"
                               },
@@ -7288,7 +7340,7 @@
                               "elType": "widget",
                               "widgetType": "heading",
                               "settings": {
-                                "title": "38-page edition",
+                                "title": "43-page edition",
                                 "header_size": "span",
                                 "_css_classes": "spec-series-code"
                               },
@@ -7933,7 +7985,7 @@
           ]
         },
         {
-          "id": "sec0008e",
+          "id": "sec0008f",
           "elType": "container",
           "isInner": false,
           "settings": {
@@ -7970,7 +8022,7 @@
               "elements": []
             },
             {
-              "id": "sec0008d",
+              "id": "sec0008e",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -8044,7 +8096,7 @@
                   ]
                 },
                 {
-                  "id": "sec0008c",
+                  "id": "sec0008d",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -8085,8 +8137,21 @@
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
-                        "editor": "<p>Share your proposed trial quantities and how your team will assess product fit, packaging and documentation. Discuss any ongoing forecast or sales support requirements once the initial list is clear.</p>",
+                        "editor": "<p>Share the proposed trial assortment and the criteria your team will use to review it. For a repeat order discussion, add the proposed assortment, forecast and any information your sales or support team needs to reorder by reference.</p>",
                         "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0008c",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Read the distributor guide",
+                        "link": {
+                          "url": "/surgical-instrument-distributor-guide/"
+                        },
+                        "_css_classes": "mx-native-button mx-button-link"
                       },
                       "elements": []
                     }
@@ -8109,7 +8174,7 @@
         "description": "Review Medexos quality practices, instrument material specifications, and how procurement teams request product documentation against quoted references.",
         "focus_keyword": "surgical instrument quality documentation"
       },
-      "content_html": "<p>Review Medexos material specifications, written mechanical compatibility confirmation, and item-level product documentation requests.</p><section class=\"subpage-section\"><h2>Request documentation for the items you are reviewing</h2><div class=\"spec-group-grid\"><article class=\"spec-group-card\"><h3>Identify the product and destination</h3><p>Send the item code, catalogue edition and intended market when requesting documentation. Tell us which declaration, inspection record or other document your purchasing team needs.</p></article><article class=\"spec-group-card\"><h3>Check the scope of the document</h3><p>Review the named entity, dates, product coverage and any stated limitations on the actual document. Raise questions about a specific item with Medexos before relying on a logo or a catalogue listing.</p></article></div></section>",
+      "content_html": "<p>Review Medexos material specifications, written mechanical compatibility confirmation, and item-level product documentation requests.</p><section class=\"subpage-section\"><h2>Request documentation for the items you are reviewing</h2><div class=\"spec-group-grid\"><article class=\"spec-group-card\"><h3>Identify the product and destination</h3><p>Say whether your team needs a product specification, inspection record, declaration or instructions for use. Include the exact catalogue reference and destination so Medexos can confirm what documentation is available for the requested item.</p><a class=\"card-link\" href=\"/surgical-instrument-documentation-guide/\">Open the documentation guide</a></article><article class=\"spec-group-card\"><h3>Check the scope of the document</h3><p>Review the named entity, dates, product coverage and any stated limitations on the actual document. Raise questions about a specific item with Medexos before relying on a logo or a catalogue listing.</p></article></div></section>",
       "elementor_data": [
         {
           "id": "sec00002",
@@ -9687,7 +9752,7 @@
           ]
         },
         {
-          "id": "sec0006b",
+          "id": "sec0006c",
           "elType": "container",
           "isInner": false,
           "settings": {
@@ -9724,7 +9789,7 @@
               "elements": []
             },
             {
-              "id": "sec0006a",
+              "id": "sec0006b",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -9749,7 +9814,7 @@
               },
               "elements": [
                 {
-                  "id": "sec00066",
+                  "id": "sec00067",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -9790,15 +9855,28 @@
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
-                        "editor": "<p>Send the item code, catalogue edition and intended market when requesting documentation. Tell us which declaration, inspection record or other document your purchasing team needs.</p>",
+                        "editor": "<p>Say whether your team needs a product specification, inspection record, declaration or instructions for use. Include the exact catalogue reference and destination so Medexos can confirm what documentation is available for the requested item.</p>",
                         "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00066",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Open the documentation guide",
+                        "link": {
+                          "url": "/surgical-instrument-documentation-guide/"
+                        },
+                        "_css_classes": "mx-native-button mx-button-link"
                       },
                       "elements": []
                     }
                   ]
                 },
                 {
-                  "id": "sec00069",
+                  "id": "sec0006a",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -9824,7 +9902,7 @@
                   },
                   "elements": [
                     {
-                      "id": "w00067",
+                      "id": "w00068",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -9835,7 +9913,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00068",
+                      "id": "w00069",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -9863,7 +9941,7 @@
         "description": "Browse and request all seven Medexos surgical instrument catalogues: orthopedic spinal, ophthalmic, laryngoscopes, liposuction, plastic surgery, retractors, and vet.",
         "focus_keyword": "surgical instrument catalogues"
       },
-      "content_html": "<p>Browse all seven Medexos surgical instrument and veterinary orthopedic catalogues.</p>[medexos_catalogues]<section class=\"subpage-section\"><h2>Compare ranges before you request a quote</h2><div class=\"spec-group-grid\"><article class=\"spec-group-card\"><h3>Use the catalogue title and item code together</h3><p>Keep each product reference with the catalogue it came from. Send mixed-range enquiries as one list with the originating catalogue named for each line.</p></article><article class=\"spec-group-card\"><h3>Keep copies tied to the edition</h3><p>When you share a PDF with your team, record the title and edition on your enquiry so everyone is checking the same product table. Ask us to confirm any reference that differs from the copy you have.</p></article></div></section>",
+      "content_html": "<p>Browse all seven Medexos surgical instrument and veterinary orthopedic catalogues.</p>[medexos_catalogues]<section class=\"subpage-section\"><h2>Compare ranges before you request a quote</h2><div class=\"spec-group-grid\"><article class=\"spec-group-card\"><h3>Use the catalogue title and item code together</h3><p>Keep each product reference with the catalogue it came from. Send mixed-range enquiries as one list with the originating catalogue named for each line.</p></article><article class=\"spec-group-card\"><h3>Keep copies tied to the edition</h3><p>Record the PDF title and the page or table you used. The number printed on a product page can differ from the PDF viewer’s page number, so include the item code as well as the page when asking about a variant.</p></article></div></section>",
       "elementor_data": [
         {
           "id": "sec00002",
@@ -10504,7 +10582,7 @@
                               "elType": "widget",
                               "widgetType": "heading",
                               "settings": {
-                                "title": "Diagnostic & Airway edition",
+                                "title": "14-page edition",
                                 "header_size": "span",
                                 "_css_classes": "spec-series-code"
                               },
@@ -10619,7 +10697,7 @@
                               "elType": "widget",
                               "widgetType": "heading",
                               "settings": {
-                                "title": "38-page edition",
+                                "title": "43-page edition",
                                 "header_size": "span",
                                 "_css_classes": "spec-series-code"
                               },
@@ -11804,7 +11882,7 @@
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
-                        "editor": "<p>When you share a PDF with your team, record the title and edition on your enquiry so everyone is checking the same product table. Ask us to confirm any reference that differs from the copy you have.</p>",
+                        "editor": "<p>Record the PDF title and the page or table you used. The number printed on a product page can differ from the PDF viewer’s page number, so include the item code as well as the page when asking about a variant.</p>",
                         "_css_classes": ""
                       },
                       "elements": []
@@ -11828,7 +11906,7 @@
         "description": "Contact Medexos Surgical Enterprises in Sialkot by phone, email, WhatsApp, or enquiry form for catalogue requests, bulk orders, and commercial quotations.",
         "focus_keyword": "contact Medexos Surgical"
       },
-      "content_html": "<p>Contact Medexos Surgical Enterprises at +92 329 6324928 or info@medexossurgical.com.</p>[medexos_contact_form]<section class=\"subpage-section\"><h2>Help us route your enquiry</h2><div class=\"spec-group-grid\"><article class=\"spec-group-card\"><h3>Product and catalogue questions</h3><p>Use the catalogue request on the relevant range page for its PDF link. In the contact form, select a range and include any item codes or specifications you want us to check.</p></article><article class=\"spec-group-card\"><h3>Wholesale quotes and distributor discussions</h3><p>For a quote, list quantities by item code and give the destination country. For a partnership enquiry, share your markets, priority ranges and expected order volumes.</p></article></div></section>",
+      "content_html": "<p>Contact Medexos Surgical Enterprises at +92 329 6324928 or info@medexossurgical.com.</p>[medexos_contact_form]<section class=\"subpage-section\"><h2>Help us route your enquiry</h2><div class=\"spec-group-grid\"><article class=\"spec-group-card\"><h3>Product and catalogue questions</h3><p>For a PDF, start on the relevant range page so the request goes to the right catalogue. For a replacement or specification question, use the enquiry form and tell us which model you have, which detail you need confirmed, and where the item will be used or supplied.</p><a class=\"card-link\" href=\"/portfolio/\">Find a catalogue</a></article><article class=\"spec-group-card\"><h3>Wholesale quotes and distributor discussions</h3><p>For a quote, list quantities by item code and give the destination country. For a partnership enquiry, share your markets, priority ranges and expected order volumes.</p></article></div></section>",
       "elementor_data": [
         {
           "id": "sec00002",
@@ -12843,7 +12921,7 @@
           ]
         },
         {
-          "id": "sec00091",
+          "id": "sec00092",
           "elType": "container",
           "isInner": false,
           "settings": {
@@ -12880,7 +12958,7 @@
               "elements": []
             },
             {
-              "id": "sec00090",
+              "id": "sec00091",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -12905,7 +12983,7 @@
               },
               "elements": [
                 {
-                  "id": "sec0008c",
+                  "id": "sec0008d",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -12946,15 +13024,28 @@
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
-                        "editor": "<p>Use the catalogue request on the relevant range page for its PDF link. In the contact form, select a range and include any item codes or specifications you want us to check.</p>",
+                        "editor": "<p>For a PDF, start on the relevant range page so the request goes to the right catalogue. For a replacement or specification question, use the enquiry form and tell us which model you have, which detail you need confirmed, and where the item will be used or supplied.</p>",
                         "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0008c",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Find a catalogue",
+                        "link": {
+                          "url": "/portfolio/"
+                        },
+                        "_css_classes": "mx-native-button mx-button-link"
                       },
                       "elements": []
                     }
                   ]
                 },
                 {
-                  "id": "sec0008f",
+                  "id": "sec00090",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -12980,7 +13071,7 @@
                   },
                   "elements": [
                     {
-                      "id": "w0008d",
+                      "id": "w0008e",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -12991,7 +13082,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w0008e",
+                      "id": "w0008f",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -13823,7 +13914,7 @@
         "description": "Request the Medexos orthopedic spinal instruments catalogue. Wholesale Kerrison rongeurs, laminectomy punches, and disc rongeurs for surgical distributors.",
         "focus_keyword": "orthopedic spinal instruments supplier"
       },
-      "content_html": "<p>Medexos Surgical Enterprises supplies orthopedic and neuro-spinal bone punches engineered for consistent bite geometry, clean bone resection, and repeat theatre use. Distributors, hospital purchasing teams, and spine specialists can inspect the complete 13-page catalogue covering standard and thin-footplate Kerrison rongeurs, Clean Wave ejector punches, and intervertebral disc rongeurs before submitting bulk or OEM quotation requests.</p><ul><li><strong>40° &amp; 90° Upward-Cutting Kerrison Bone Punches</strong> (MRP / MRQ Series): Available in 1.0 mm to 6.0 mm bite widths across 18 cm, 20 cm, and 23 cm working shafts, with standard or thin footplate profiles and hardcoated finishes.</li><li><strong>40° &amp; 90° Downward-Cutting Laminectomy Punches</strong> (MRQ / MRE Series): Configured for posterior spinal decompression with balanced spring tension, ergonomic grip alignment, and clear reference coding for reorder accuracy.</li><li><strong>Cervical Thin-Footplate &amp; Clean Wave Ejector Punches</strong> (MRE / MRG Series): Thin cervical footplates and 9 mm jaw-opening bone-ejector designs plus Clean Wave laminectomy punches built to keep the working shaft clear during procedures.</li><li><strong>130° Curved Foramenotomy Punches &amp; Spinal Disc Rongeurs</strong> (3003 / Ferris-Smith Series): 130° curved shaft foramenotomy punches with 40° jaws alongside Ferris-Smith Kerrison and intervertebral disc rongeurs for lumbar and cervical access.</li></ul>[medexos_catalogue id=\"orthopedic-spinal-instruments\"]<section class=\"subpage-section\"><h2>Specify the bone punch or rongeur reference</h2><div class=\"spec-group-grid\"><article class=\"spec-group-card\"><h3>Identify the cutting geometry</h3><p>Record the catalogue code, bite width, shaft length and jaw angle. For Kerrison and laminectomy patterns, distinguish upward- and downward-cutting variants in the quotation list.</p></article><article class=\"spec-group-card\"><h3>Distinguish footplate and ejector patterns</h3><p>If a thin footplate or an ejector design matters, specify the exact series. Send the relevant catalogue page alongside any reference from another supplier for a written comparison.</p></article></div></section>",
+      "content_html": "<p>Medexos Surgical Enterprises supplies orthopedic and neuro-spinal bone punches engineered for consistent bite geometry, clean bone resection, and repeat theatre use. Distributors, hospital purchasing teams, and spine specialists can inspect the complete 13-page catalogue covering standard and thin-footplate Kerrison rongeurs, Clean Wave ejector punches, and intervertebral disc rongeurs before submitting bulk or OEM quotation requests.</p><ul><li><strong>40° &amp; 90° Upward-Cutting Kerrison Bone Punches</strong> (MRP / MRQ Series): Available in 1.0 mm to 6.0 mm bite widths across 18 cm, 20 cm, and 23 cm working shafts, with standard or thin footplate profiles and hardcoated finishes.</li><li><strong>40° &amp; 90° Downward-Cutting Laminectomy Punches</strong> (MRQ / MRE Series): Configured for posterior spinal decompression with balanced spring tension, ergonomic grip alignment, and clear reference coding for reorder accuracy.</li><li><strong>Cervical Thin-Footplate &amp; Clean Wave Ejector Punches</strong> (MRE / MRG Series): Thin cervical footplates and 9 mm jaw-opening bone-ejector designs plus Clean Wave laminectomy punches built to keep the working shaft clear during procedures.</li><li><strong>130° Curved Foramenotomy Punches &amp; Spinal Disc Rongeurs</strong> (3003 / Ferris-Smith Series): 130° curved shaft foramenotomy punches with 40° jaws alongside Ferris-Smith Kerrison and intervertebral disc rongeurs for lumbar and cervical access.</li></ul>[medexos_catalogue id=\"orthopedic-spinal-instruments\"]<section class=\"subpage-section\"><h2>Specify the bone punch or rongeur reference</h2><div class=\"spec-group-grid\"><article class=\"spec-group-card\"><h3>Identify the cutting geometry</h3><p>Record the catalogue code, bite width, shaft length and jaw angle. For Kerrison and laminectomy patterns, distinguish upward- and downward-cutting variants in the quotation list.</p></article><article class=\"spec-group-card\"><h3>Distinguish footplate and ejector patterns</h3><p>Use the catalogue’s distinct entries for thin-footplate cervical punches, Clean Wave ejector patterns and disc rongeurs. Send the reference for the exact variant, alongside any drawing or existing instrument code you want compared.</p><a class=\"card-link\" href=\"/orthopedic-spinal-and-retractor-buying-guide/\">Read the spinal and retractor buying guide</a></article></div></section>",
       "elementor_data": [
         {
           "id": "sec00002",
@@ -14890,7 +14981,7 @@
           ]
         },
         {
-          "id": "sec00071",
+          "id": "sec00072",
           "elType": "container",
           "isInner": false,
           "settings": {
@@ -14927,7 +15018,7 @@
               "elements": []
             },
             {
-              "id": "sec00070",
+              "id": "sec00071",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -15001,7 +15092,7 @@
                   ]
                 },
                 {
-                  "id": "sec0006f",
+                  "id": "sec00070",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -15042,8 +15133,21 @@
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
-                        "editor": "<p>If a thin footplate or an ejector design matters, specify the exact series. Send the relevant catalogue page alongside any reference from another supplier for a written comparison.</p>",
+                        "editor": "<p>Use the catalogue’s distinct entries for thin-footplate cervical punches, Clean Wave ejector patterns and disc rongeurs. Send the reference for the exact variant, alongside any drawing or existing instrument code you want compared.</p>",
                         "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0006f",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Read the spinal and retractor buying guide",
+                        "link": {
+                          "url": "/orthopedic-spinal-and-retractor-buying-guide/"
+                        },
+                        "_css_classes": "mx-native-button mx-button-link"
                       },
                       "elements": []
                     }
@@ -15346,7 +15450,7 @@
         "description": "Request the 62-page Medexos titanium ophthalmic instruments catalogue. Wholesale micro forceps, capsulorhexis, IOL forceps, and needle holders.",
         "focus_keyword": "titanium ophthalmic instruments wholesale"
       },
-      "content_html": "<p>Our 62-page Ophthalmic Instruments catalogue focuses on lightweight titanium microsurgery instruments manufactured for delicate anterior and posterior segment handling. Eye clinics, surgical distributors, and wholesale buyers can review exact tip dimensions (0.10 mm to 0.40 mm), suture platform specs (10/0–11/0), and locking configurations across MTA through MTN product families.</p><ul><li><strong>Titanium Tying &amp; Toothed Micro Forceps</strong> (MTA / MTB Series): Girard, Harms-Colibri, and straight/curved tying forceps with 0.10 mm–0.40 mm teeth and precision tying platforms engineered for 10/0 and 11/0 micro-sutures.</li><li><strong>Corneal, Pierse Notched &amp; Capsulorhexis Forceps</strong> (MTC / MTD Series): Polack and Pierse corneal forceps plus straight and curved capsulorhexis forceps across 85 mm–115 mm shafts for controlled continuous curvilinear capsulorhexis.</li><li><strong>IOL Forceps, Prechoppers &amp; Oculoplastic Forceps</strong> (MTP Series): Titanium IOL folding/insertion forceps (with or without lock), Akahoshi and nucleus prechoppers, Fechtner conjunctiva, chalazion, and jewelers forceps.</li><li><strong>Titanium Micro Needle Holders &amp; Conjunctiva Scissors</strong> (MTN Series): Castroviejo, Barraquer, Troutman, and Azar titanium needle holders (straight or curved, with or without catch) paired with titanium conjunctiva scissors.</li></ul>[medexos_catalogue id=\"ophthalmic-instruments\"]<section class=\"subpage-section\"><h2>Compare references by working tip</h2><div class=\"spec-group-grid\"><article class=\"spec-group-card\"><h3>Describe the selected pattern</h3><p>Start with the catalogue code and record details such as straight or curved form, tip dimensions and instrument length wherever the catalogue distinguishes them.</p></article><article class=\"spec-group-card\"><h3>Keep variants on separate lines</h3><p>For fine forceps and scissors, list each pattern and quantity separately. If using an existing tray as a reference, name the exact instrument to be compared and the features that must match.</p></article></div></section>",
+      "content_html": "<p>Our 62-page Ophthalmic Instruments catalogue focuses on lightweight titanium microsurgery instruments manufactured for delicate anterior and posterior segment handling. Eye clinics, surgical distributors, and wholesale buyers can review exact tip dimensions (0.10 mm to 0.40 mm), suture platform specs (10/0–11/0), and locking configurations across MTA through MTN product families.</p><ul><li><strong>Titanium Tying &amp; Toothed Micro Forceps</strong> (MTA / MTB Series): Girard, Harms-Colibri, and straight/curved tying forceps with 0.10 mm–0.40 mm teeth and precision tying platforms engineered for 10/0 and 11/0 micro-sutures.</li><li><strong>Corneal, Pierse Notched &amp; Capsulorhexis Forceps</strong> (MTC / MTD Series): Polack and Pierse corneal forceps plus straight and curved capsulorhexis forceps across 85 mm–115 mm shafts for controlled continuous curvilinear capsulorhexis.</li><li><strong>IOL Forceps, Prechoppers &amp; Oculoplastic Forceps</strong> (MTP Series): Titanium IOL folding/insertion forceps (with or without lock), Akahoshi and nucleus prechoppers, Fechtner conjunctiva, chalazion, and jewelers forceps.</li><li><strong>Titanium Micro Needle Holders &amp; Conjunctiva Scissors</strong> (MTN Series): Castroviejo, Barraquer, Troutman, and Azar titanium needle holders (straight or curved, with or without catch) paired with titanium conjunctiva scissors.</li></ul>[medexos_catalogue id=\"ophthalmic-instruments\"]<section class=\"subpage-section\"><h2>Compare references by working tip</h2><div class=\"spec-group-grid\"><article class=\"spec-group-card\"><h3>Describe the selected pattern</h3><p>Start with the catalogue code and record details such as straight or curved form, tip dimensions and instrument length wherever the catalogue distinguishes them.</p></article><article class=\"spec-group-card\"><h3>Keep variants on separate lines</h3><p>The titanium ophthalmic catalogue groups instruments by pattern, including fine forceps, scissors and iris or lens manipulators. List the exact model and working-end details for each line, even where several instruments have a similar name.</p></article></div></section>",
       "elementor_data": [
         {
           "id": "sec00002",
@@ -16565,7 +16669,7 @@
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
-                        "editor": "<p>For fine forceps and scissors, list each pattern and quantity separately. If using an existing tray as a reference, name the exact instrument to be compared and the features that must match.</p>",
+                        "editor": "<p>The titanium ophthalmic catalogue groups instruments by pattern, including fine forceps, scissors and iris or lens manipulators. List the exact model and working-end details for each line, even where several instruments have a similar name.</p>",
                         "_css_classes": ""
                       },
                       "elements": []
@@ -16869,7 +16973,7 @@
         "description": "Request the Medexos laryngoscopes catalogue. ISO 7376 compatible AISI 304 Macintosh, Miller, and McCoy Flexi-Tip blades, handles, and sets for bulk buyers.",
         "focus_keyword": "fiber optic laryngoscopes supplier"
       },
-      "content_html": "<p>Medexos manufactures reusable AISI 304 stainless steel laryngoscopes built to ISO 7376 handle-to-blade compatibility for anesthesia departments, EMS tenders, and medical equipment distributors. The catalogue organizes conventional 2.5V Halogen/LED and 3.5 mm Fiber Optic Macintosh, Miller, and McCoy Flexi-Tip blades alongside Adult, Child, and Stubby 2x AA battery handles and cased sets.</p><ul><li><strong>Macintosh Blades (Standard, Fiber Optic &amp; Integrated FO)</strong> (MLY-100 / 200 / 500): Autoclavable AISI 304 curved Macintosh blades across sizes 00 to 4 in conventional lamp, removable 3.5 mm fiber optic, and integrated fiber optic configurations.</li><li><strong>Miller Straight Blades (Infant/Child &amp; Adult FO)</strong> (MLY-300 / MLY-400): Pediatric and adult straight Miller blades (sizes 00 to 3) available in standard illumination (MLY-300) and fiber optic (MLY-400) profiles.</li><li><strong>McCoy Flexi-Tip Difficult Intubation Blades</strong> (MLY-600 / MLY-700): Hinged lever-controlled Flexi-Tip blades in sizes 1 to 4 with removable or integrated fiber optic light transmission for challenging airway visualization.</li><li><strong>Autoclavable Handles &amp; 3- or 4-Blade Cased Sets</strong> (Handles &amp; Sets): ISO 7376 compatible Adult, Child, and Stubby 2x AA handles (2.5V Halogen or LED) supplied individually or packed in hard and soft carry-case sets.</li></ul>[medexos_catalogue id=\"laryngoscopes\"]<section class=\"subpage-section\"><h2>Confirm the blade and handle combination</h2><div class=\"spec-group-grid\"><article class=\"spec-group-card\"><h3>Identify the complete combination</h3><p>List the blade pattern and size alongside the handle reference and illumination configuration. If you need both components, identify whether they should be quoted separately or together.</p></article><article class=\"spec-group-card\"><h3>Check a replacement against your existing system</h3><p>Supply the model and connector details of the equipment already in use. Ask for written confirmation of the proposed combination before ordering replacement components.</p></article></div></section>",
+      "content_html": "<p>Medexos manufactures reusable AISI 304 stainless steel laryngoscopes built to ISO 7376 handle-to-blade compatibility for anesthesia departments, EMS tenders, and medical equipment distributors. The catalogue organizes conventional 2.5V Halogen/LED and 3.5 mm Fiber Optic Macintosh, Miller, and McCoy Flexi-Tip blades alongside Adult, Child, and Stubby 2x AA battery handles and cased sets.</p><ul><li><strong>Macintosh Blades (Standard, Fiber Optic &amp; Integrated FO)</strong> (MLY-100 / 200 / 500): Autoclavable AISI 304 curved Macintosh blades across sizes 00 to 4 in conventional lamp, removable 3.5 mm fiber optic, and integrated fiber optic configurations.</li><li><strong>Miller Straight Blades (Infant/Child &amp; Adult FO)</strong> (MLY-300 / MLY-400): Pediatric and adult straight Miller blades (sizes 00 to 3) available in standard illumination (MLY-300) and fiber optic (MLY-400) profiles.</li><li><strong>McCoy Flexi-Tip Difficult Intubation Blades</strong> (MLY-600 / MLY-700): Hinged lever-controlled Flexi-Tip blades in sizes 1 to 4 with removable or integrated fiber optic light transmission for challenging airway visualization.</li><li><strong>Autoclavable Handles &amp; 3- or 4-Blade Cased Sets</strong> (Handles &amp; Sets): ISO 7376 compatible Adult, Child, and Stubby 2x AA handles (2.5V Halogen or LED) supplied individually or packed in hard and soft carry-case sets.</li></ul>[medexos_catalogue id=\"laryngoscopes\"]<section class=\"subpage-section\"><h2>Confirm the blade and handle combination</h2><div class=\"spec-group-grid\"><article class=\"spec-group-card\"><h3>Identify the complete combination</h3><p>The PDF separates Macintosh, Miller, integrated Macintosh and McCoy Flexi-Tip entries. Specify the blade pattern and size, the handle reference and the lighting type. State whether you want an individual component or a set.</p></article><article class=\"spec-group-card\"><h3>Check a replacement against your existing system</h3><p>Supply the model and connector details of the equipment already in use. Ask for written confirmation of the proposed combination before ordering replacement components.</p></article></div></section>",
       "elementor_data": [
         {
           "id": "sec00002",
@@ -17001,7 +17105,7 @@
                           "elType": "widget",
                           "widgetType": "text-editor",
                           "settings": {
-                            "editor": "<p>Diagnostic &amp; Airway edition · Series: MLY-100 to MLY-700 · Wholesale, Bulk &amp; Distributor Supply</p>",
+                            "editor": "<p>14-page edition · Series: MLY-100 to MLY-700 · Wholesale, Bulk &amp; Distributor Supply</p>",
                             "_css_classes": "catalogue-spec-bar"
                           },
                           "elements": []
@@ -18039,7 +18143,7 @@
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
-                        "editor": "<p>List the blade pattern and size alongside the handle reference and illumination configuration. If you need both components, identify whether they should be quoted separately or together.</p>",
+                        "editor": "<p>The PDF separates Macintosh, Miller, integrated Macintosh and McCoy Flexi-Tip entries. Specify the blade pattern and size, the handle reference and the lighting type. State whether you want an individual component or a set.</p>",
                         "_css_classes": ""
                       },
                       "elements": []
@@ -18392,7 +18496,7 @@
         "description": "Request the Medexos liposuction cannulas and accessories catalogue. Tumescent infiltrators, suction cannulas, handles, and hub connectors for distributors.",
         "focus_keyword": "liposuction cannulas wholesale supplier"
       },
-      "content_html": "<p>Spanning 38 pages of MLC-series reference codes, the Medexos Liposuction Cannulas &amp; Accessories catalogue supports aesthetic surgery clinics, body-contouring suppliers, and medical distributors. Buyers can match exact cannula diameters (1.0 mm to 4.0 mm), working lengths (4 cm to 35 cm), port geometries, and hub systems—including Luer Lock, Super Luer Lock, Threaded Hub, and 60cc Smart Hub connectors.</p><ul><li><strong>Luer Lock, Super Luer Lock, Threaded &amp; 60cc Smart Hubs</strong> (Hub Systems): Four hub connector interfaces—including stainless steel Luer Lock and 60cc syringe-compatible Smart Hubs—for seamless clinic tubing and syringe integration.</li><li><strong>Fixed Power-Grip, Threaded &amp; Luer Lock Handles</strong> (MLC Handles): Ergonomic fixed power-grip handles alongside detachable threaded-hub and Luer Lock machine/hose handles engineered for balanced aspiration control.</li><li><strong>Straight, Angled &amp; Bayonet Tumescent Infiltrators</strong> (Infiltration Series): Multi-hole spiral infiltration cannulas from 1.0 mm to 4.0 mm diameters and 4 cm to 35 cm lengths for even tumescent fluid dispersion.</li><li><strong>Stevens, Cobra Bibevel &amp; Cobra Round Tip Cannulas</strong> (Suction &amp; Harvesting): Tapered multi-hole Stevens cannulas, aggressive Cobra Bibevel tips, and Cobra Round Tip harvesting cannulas for general suction and fat grafting workflows.</li></ul>[medexos_catalogue id=\"liposuction-cannulas-accessories\"]<section class=\"subpage-section\"><h2>Write a cannula and accessories enquiry</h2><div class=\"spec-group-grid\"><article class=\"spec-group-card\"><h3>Record shaft and tip details</h3><p>Use the catalogue code and describe the required shaft length, diameter and port pattern. Keep different configurations on separate quotation lines.</p></article><article class=\"spec-group-card\"><h3>Identify the connection</h3><p>Include the hub or connector specification and the accessory or equipment it must match. Ask Medexos to confirm compatibility for that exact pairing.</p></article></div></section>",
+      "content_html": "<p>The 43-page Medexos Liposuction Cannulas &amp; Accessories PDF includes MLC-series references for aesthetic surgery clinics, body-contouring suppliers, and medical distributors. Buyers can match exact cannula diameters (1.0 mm to 4.0 mm), working lengths (4 cm to 35 cm), port geometries, and hub systems—including Luer Lock, Super Luer Lock, Threaded Hub, and 60cc Smart Hub connectors.</p><ul><li><strong>Luer Lock, Super Luer Lock, Threaded &amp; 60cc Smart Hubs</strong> (Hub Systems): Four hub connector interfaces—including stainless steel Luer Lock and 60cc syringe-compatible Smart Hubs—for seamless clinic tubing and syringe integration.</li><li><strong>Fixed Power-Grip, Threaded &amp; Luer Lock Handles</strong> (MLC Handles): Ergonomic fixed power-grip handles alongside detachable threaded-hub and Luer Lock machine/hose handles engineered for balanced aspiration control.</li><li><strong>Straight, Angled &amp; Bayonet Tumescent Infiltrators</strong> (Infiltration Series): Multi-hole spiral infiltration cannulas from 1.0 mm to 4.0 mm diameters and 4 cm to 35 cm lengths for even tumescent fluid dispersion.</li><li><strong>Stevens, Cobra Bibevel &amp; Cobra Round Tip Cannulas</strong> (Suction &amp; Harvesting): Tapered multi-hole Stevens cannulas, aggressive Cobra Bibevel tips, and Cobra Round Tip harvesting cannulas for general suction and fat grafting workflows.</li></ul>[medexos_catalogue id=\"liposuction-cannulas-accessories\"]<section class=\"subpage-section\"><h2>Write a cannula and accessories enquiry</h2><div class=\"spec-group-grid\"><article class=\"spec-group-card\"><h3>Record shaft and tip details</h3><p>Use the catalogue code and describe the required shaft length, diameter and port pattern. Keep different configurations on separate quotation lines.</p></article><article class=\"spec-group-card\"><h3>Identify the connection</h3><p>The contents distinguish connectors, handles and cannulas. If you are asking for more than one component, list the MLC code for each and state the equipment each connection must match. Ask for confirmation of that exact pairing.</p></article></div></section>",
       "elementor_data": [
         {
           "id": "sec00002",
@@ -18514,7 +18618,7 @@
                           "elType": "widget",
                           "widgetType": "text-editor",
                           "settings": {
-                            "editor": "<p>Spanning 38 pages of MLC-series reference codes, the Medexos Liposuction Cannulas &amp; Accessories catalogue supports aesthetic surgery clinics, body-contouring suppliers, and medical distributors. Buyers can match exact cannula diameters (1.0 mm to 4.0 mm), working lengths (4 cm to 35 cm), port geometries, and hub systems—including Luer Lock, Super Luer Lock, Threaded Hub, and 60cc Smart Hub connectors.</p>",
+                            "editor": "<p>The 43-page Medexos Liposuction Cannulas &amp; Accessories PDF includes MLC-series references for aesthetic surgery clinics, body-contouring suppliers, and medical distributors. Buyers can match exact cannula diameters (1.0 mm to 4.0 mm), working lengths (4 cm to 35 cm), port geometries, and hub systems—including Luer Lock, Super Luer Lock, Threaded Hub, and 60cc Smart Hub connectors.</p>",
                             "_css_classes": "hero-lead"
                           },
                           "elements": []
@@ -18524,7 +18628,7 @@
                           "elType": "widget",
                           "widgetType": "text-editor",
                           "settings": {
-                            "editor": "<p>38-page edition · Series: MLC-01 to MLC-206+ · Wholesale, Bulk &amp; Distributor Supply</p>",
+                            "editor": "<p>43-page edition · Series: MLC-01 to MLC-206+ · Wholesale, Bulk &amp; Distributor Supply</p>",
                             "_css_classes": "catalogue-spec-bar"
                           },
                           "elements": []
@@ -19611,7 +19715,7 @@
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
-                        "editor": "<p>Include the hub or connector specification and the accessory or equipment it must match. Ask Medexos to confirm compatibility for that exact pairing.</p>",
+                        "editor": "<p>The contents distinguish connectors, handles and cannulas. If you are asking for more than one component, list the MLC code for each and state the equipment each connection must match. Ask for confirmation of that exact pairing.</p>",
                         "_css_classes": ""
                       },
                       "elements": []
@@ -19915,7 +20019,7 @@
         "description": "Request the 135-page Medexos plastic surgery instruments catalogue. Wholesale Supercut & TC scissors, rhinoplasty tools, needle holders, and forceps.",
         "focus_keyword": "plastic surgery instruments supplier"
       },
-      "content_html": "<p>Our flagship 135-page Plastic Surgery Instruments catalogue covers aesthetic, reconstructive, oculoplastic, and nasal procedures with full MPC, MPS, MPJ, MPAM, and MPAN code tables. Distributors and aesthetic surgery buyers can specify scissor edge grades (Standard, Supercut, Tungsten Carbide, and Supercut Plus), TC needle holder jaws, and complete rhinoplasty or blepharoplasty tray configurations.</p><ul><li><strong>Dissecting &amp; Undermining Scissors (Standard, Supercut, TC, Supercut Plus)</strong> (Pages 01–24 · MPC / MPS): Iris, Stevens, Lexer, Knapp, Mayo, Metzenbaum, Kaye facelift, Gorney, and blepharoplasty scissors across four cutting-edge performance tiers.</li><li><strong>Tungsten Carbide Needle Holders, Forceps &amp; Hemostats</strong> (Pages 25–39+ · MPJ Series): Crile-Wood, Mayo-Hegar, Neivert, Bozemann, and Obwegeser-Gillies TC needle holders alongside fine plastic tissue, dressing, and hemostatic forceps.</li><li><strong>Chisels, Elevators &amp; Marking / Measuring Instruments</strong> (Pages 77–92 · MPAM Series): Precision osteotomes, gouges, periosteal elevators, calipers, rulers, and surgical marking instruments for reconstructive symmetry.</li><li><strong>Rhinoplasty &amp; Brow Lift Specialist Instruments</strong> (Pages 93–110+ · MPAN Series): Heymann nasal scissors, Fomon, Walter, Cottle, Converse, and Fanous rhinoplasty rasps, retractors, specula, and brow-lift dissectors.</li></ul>[medexos_catalogue id=\"plastic-surgery-instruments\"]<section class=\"subpage-section\"><h2>Compare instruments within a pattern</h2><div class=\"spec-group-grid\"><article class=\"spec-group-card\"><h3>Start with the catalogue illustration</h3><p>Match the individual reference and note the working-end shape, length, curvature or finish that distinguishes the item on the catalogue page.</p></article><article class=\"spec-group-card\"><h3>Describe your set line by line</h3><p>When enquiring about a set, record the quantity and reference for every component. If a reference is uncertain, send a marked-up catalogue page or a comparison image for clarification.</p></article></div></section>",
+      "content_html": "<p>Our flagship 135-page Plastic Surgery Instruments catalogue covers aesthetic, reconstructive, oculoplastic, and nasal procedures with full MPC, MPS, MPJ, MPAM, and MPAN code tables. Distributors and aesthetic surgery buyers can specify scissor edge grades (Standard, Supercut, Tungsten Carbide, and Supercut Plus), TC needle holder jaws, and complete rhinoplasty or blepharoplasty tray configurations.</p><ul><li><strong>Dissecting &amp; Undermining Scissors (Standard, Supercut, TC, Supercut Plus)</strong> (Pages 01–24 · MPC / MPS): Iris, Stevens, Lexer, Knapp, Mayo, Metzenbaum, Kaye facelift, Gorney, and blepharoplasty scissors across four cutting-edge performance tiers.</li><li><strong>Tungsten Carbide Needle Holders, Forceps &amp; Hemostats</strong> (Pages 25–39+ · MPJ Series): Crile-Wood, Mayo-Hegar, Neivert, Bozemann, and Obwegeser-Gillies TC needle holders alongside fine plastic tissue, dressing, and hemostatic forceps.</li><li><strong>Chisels, Elevators &amp; Marking / Measuring Instruments</strong> (Pages 77–92 · MPAM Series): Precision osteotomes, gouges, periosteal elevators, calipers, rulers, and surgical marking instruments for reconstructive symmetry.</li><li><strong>Rhinoplasty &amp; Brow Lift Specialist Instruments</strong> (Pages 93–110+ · MPAN Series): Heymann nasal scissors, Fomon, Walter, Cottle, Converse, and Fanous rhinoplasty rasps, retractors, specula, and brow-lift dissectors.</li></ul>[medexos_catalogue id=\"plastic-surgery-instruments\"]<section class=\"subpage-section\"><h2>Compare instruments within a pattern</h2><div class=\"spec-group-grid\"><article class=\"spec-group-card\"><h3>Start with the catalogue illustration</h3><p>Match the individual reference and note the working-end shape, length, curvature or finish that distinguishes the item on the catalogue page.</p></article><article class=\"spec-group-card\"><h3>Describe your set line by line</h3><p>Use each individual catalogue reference when preparing a set list. For example, record a nasal retractor separately from a flap retractor. Mark any proposed alternative and ask for confirmation of its shape and dimensions.</p></article></div></section>",
       "elementor_data": [
         {
           "id": "sec00002",
@@ -21134,7 +21238,7 @@
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
-                        "editor": "<p>When enquiring about a set, record the quantity and reference for every component. If a reference is uncertain, send a marked-up catalogue page or a comparison image for clarification.</p>",
+                        "editor": "<p>Use each individual catalogue reference when preparing a set list. For example, record a nasal retractor separately from a flap retractor. Mark any proposed alternative and ask for confirmation of its shape and dimensions.</p>",
                         "_css_classes": ""
                       },
                       "elements": []
@@ -21438,7 +21542,7 @@
         "description": "Request the Medexos surgical retractor systems catalogue. Self-retaining frames, blades, clamps, and modular components for hospitals and distributors.",
         "focus_keyword": "surgical retractor systems supplier"
       },
-      "content_html": "<p>The 18-page Medexos Retractor Systems catalogue presents visual assemblies of our self-retaining frames, ratcheted spreaders, articulated blade carriers, and modular blades for hospital operating rooms and B2B surgical suppliers. Whether you are equipping a new surgical suite or sourcing replacement blades and locking mechanisms, our team verifies mechanical compatibility in writing before order confirmation.</p><ul><li><strong>Self-Retaining Retractor Frames &amp; Ratcheted Spreaders</strong> (Exposure Frames): Rigid self-retaining retractor bodies and precision ratcheted spreader arms providing stable hands-free exposure across operative fields.</li><li><strong>Articulated Wing-Nut &amp; Cam-Lock Blade Holders</strong> (Locking Hardware): Adjustable blade holders and locking clamps enabling controlled angle, tilt, and depth positioning without slipping under tissue tension.</li><li><strong>Interchangeable Retractor Blades &amp; Hooks</strong> (Modular Blades): Procedure-adapted blades in varied depths, widths, and tip profiles to accommodate deep, narrow, or angled surgical corridors.</li><li><strong>Complete Theatre Sets &amp; Replacement Components</strong> (Sets &amp; Spares): Order complete configured retractor sets or request individual replacement blades, clamps, and racks after compatibility confirmation.</li></ul>[medexos_catalogue id=\"retractor-systems\"]<section class=\"subpage-section\"><h2>Confirm system and blade references</h2><div class=\"spec-group-grid\"><article class=\"spec-group-card\"><h3>Identify the assembly</h3><p>List the frame or handle and the blades or accessories needed. Record the blade dimensions and relevant system reference from the catalogue.</p></article><article class=\"spec-group-card\"><h3>Check parts against the system you have</h3><p>For a replacement or expansion, supply the system model and existing part code. Request written confirmation that the proposed parts match your configuration.</p></article></div></section>",
+      "content_html": "<p>The 18-page Medexos Retractor Systems catalogue presents visual assemblies of our self-retaining frames, ratcheted spreaders, articulated blade carriers, and modular blades for hospital operating rooms and B2B surgical suppliers. Whether you are equipping a new surgical suite or sourcing replacement blades and locking mechanisms, our team verifies mechanical compatibility in writing before order confirmation.</p><ul><li><strong>Self-Retaining Retractor Frames &amp; Ratcheted Spreaders</strong> (Exposure Frames): Rigid self-retaining retractor bodies and precision ratcheted spreader arms providing stable hands-free exposure across operative fields.</li><li><strong>Articulated Wing-Nut &amp; Cam-Lock Blade Holders</strong> (Locking Hardware): Adjustable blade holders and locking clamps enabling controlled angle, tilt, and depth positioning without slipping under tissue tension.</li><li><strong>Interchangeable Retractor Blades &amp; Hooks</strong> (Modular Blades): Procedure-adapted blades in varied depths, widths, and tip profiles to accommodate deep, narrow, or angled surgical corridors.</li><li><strong>Complete Theatre Sets &amp; Replacement Components</strong> (Sets &amp; Spares): Order complete configured retractor sets or request individual replacement blades, clamps, and racks after compatibility confirmation.</li></ul>[medexos_catalogue id=\"retractor-systems\"]<section class=\"subpage-section\"><h2>Confirm system and blade references</h2><div class=\"spec-group-grid\"><article class=\"spec-group-card\"><h3>Identify the assembly</h3><p>For a rib spreader, record the pattern and the complete MSR code. Where a table offers aluminium and steel versions or different sizes, specify the listed variant. For a modular enquiry, list the frame and each required blade or accessory separately.</p></article><article class=\"spec-group-card\"><h3>Check parts against the system you have</h3><p>For a replacement or expansion, supply the system model and existing part code. Request written confirmation that the proposed parts match your configuration.</p></article></div></section>",
       "elementor_data": [
         {
           "id": "sec00002",
@@ -22608,7 +22712,7 @@
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
-                        "editor": "<p>List the frame or handle and the blades or accessories needed. Record the blade dimensions and relevant system reference from the catalogue.</p>",
+                        "editor": "<p>For a rib spreader, record the pattern and the complete MSR code. Where a table offers aluminium and steel versions or different sizes, specify the listed variant. For a modular enquiry, list the frame and each required blade or accessory separately.</p>",
                         "_css_classes": ""
                       },
                       "elements": []
@@ -22961,7 +23065,7 @@
         "description": "Request the Medexos veterinary orthopedic implants catalogue. Titanium TTA cages, TTA plates, bone plates, and cortical/cannulated screws for vet distributors.",
         "focus_keyword": "veterinary orthopedic implants wholesale"
       },
-      "content_html": "<p>Built for veterinary orthopedic distributors, referral hospitals, and bulk implant buyers, our 18-page Veterinary Orthopedic Implants catalogue documents MI-coded titanium TTA reconstruction systems, fracture fixation plates, angled blade implants, and matching bone screws. Review every hole count, left/right contour, and screw thread specification before requesting wholesale or clinic stock pricing.</p><ul><li><strong>Titanium TTA Cages, Plates, Forks &amp; Bone Anchors</strong> (MI-TTAC / MI-TTAP): Standard and Cut-to-Length Titanium TTA Cages (for 2.4 mm screws), TTA &amp; Long TTA Plates (2–6+ holes), TTA Forks, and 2.7 mm Break-Off Bone Anchors.</li><li><strong>Tubular, Adaptation &amp; Specialty Fixation Plates</strong> (MI-STP / MI-QTP): Semi-tubular (4.5/6.5 mm), quarter-tubular &amp; 2.7 mm adaptation mini-fragment plates, plus spoon, cobra head, buttress, and distal/proximal tibia plates.</li><li><strong>95°/130° Angled Blade Plates, DHS/DCS &amp; Cervical Plates</strong> (MI-CD / Blade / Spine): 95° condylar and 130° angled blade plates, DHS/DCS lag screws (50 mm–145 mm), and Caspar cervical spine fixation plates.</li><li><strong>3.0 mm Cannulated &amp; 3.5 mm Cortical Bone Screws</strong> (MI-CL / Cortical Screws): 3.0 mm cannulated screws (8 mm–40 mm lengths) and 3.5 mm cortical bone screws (8 mm–60 mm, 1.75 mm thread pitch) matched to plate systems.</li></ul>[medexos_catalogue id=\"veterinary-orthopedic-implants\"]<section class=\"subpage-section\"><h2>Prepare a veterinary implant enquiry</h2><div class=\"spec-group-grid\"><article class=\"spec-group-card\"><h3>Send the plate and screw references together</h3><p>List the plate family and size, the screw dimensions and the required quantities. Use the catalogue reference for each component you want quoted.</p></article><article class=\"spec-group-card\"><h3>Ask for documentation on the specific combination</h3><p>Identify any matching instruments or accessories in the enquiry and ask which documents are available for the exact references and destination you are reviewing.</p></article></div></section>",
+      "content_html": "<p>Built for veterinary orthopedic distributors, referral hospitals, and bulk implant buyers, our 18-page Veterinary Orthopedic Implants catalogue documents MI-coded titanium TTA reconstruction systems, fracture fixation plates, angled blade implants, and matching bone screws. Review every hole count, left/right contour, and screw thread specification before requesting wholesale or clinic stock pricing.</p><ul><li><strong>Titanium TTA Cages, Plates, Forks &amp; Bone Anchors</strong> (MI-TTAC / MI-TTAP): Standard and Cut-to-Length Titanium TTA Cages (for 2.4 mm screws), TTA &amp; Long TTA Plates (2–6+ holes), TTA Forks, and 2.7 mm Break-Off Bone Anchors.</li><li><strong>Tubular, Adaptation &amp; Specialty Fixation Plates</strong> (MI-STP / MI-QTP): Semi-tubular (4.5/6.5 mm), quarter-tubular &amp; 2.7 mm adaptation mini-fragment plates, plus spoon, cobra head, buttress, and distal/proximal tibia plates.</li><li><strong>95°/130° Angled Blade Plates, DHS/DCS &amp; Cervical Plates</strong> (MI-CD / Blade / Spine): 95° condylar and 130° angled blade plates, DHS/DCS lag screws (50 mm–145 mm), and Caspar cervical spine fixation plates.</li><li><strong>3.0 mm Cannulated &amp; 3.5 mm Cortical Bone Screws</strong> (MI-CL / Cortical Screws): 3.0 mm cannulated screws (8 mm–40 mm lengths) and 3.5 mm cortical bone screws (8 mm–60 mm, 1.75 mm thread pitch) matched to plate systems.</li></ul>[medexos_catalogue id=\"veterinary-orthopedic-implants\"]<section class=\"subpage-section\"><h2>Prepare a veterinary implant enquiry</h2><div class=\"spec-group-grid\"><article class=\"spec-group-card\"><h3>Send the plate and screw references together</h3><p>Identify the plate family, such as the narrow or broad bone plate entry, and give the complete code and size. List the screw or matching accessory separately and ask for written confirmation of the exact combination.</p></article><article class=\"spec-group-card\"><h3>Ask for documentation on the specific combination</h3><p>Identify any matching instruments or accessories in the enquiry and ask which documents are available for the exact references and destination you are reviewing.</p></article></div></section>",
       "elementor_data": [
         {
           "id": "sec00002",
@@ -24131,7 +24235,7 @@
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
-                        "editor": "<p>List the plate family and size, the screw dimensions and the required quantities. Use the catalogue reference for each component you want quoted.</p>",
+                        "editor": "<p>Identify the plate family, such as the narrow or broad bone plate entry, and give the complete code and size. List the screw or matching accessory separately and ask for written confirmation of the exact combination.</p>",
                         "_css_classes": ""
                       },
                       "elements": []
@@ -24484,7 +24588,7 @@
         "description": "Build a clearer surgical instrument enquiry by matching catalogue references, specifying variants, and requesting the documentation your team needs.",
         "focus_keyword": "surgical instrument buying guide"
       },
-      "content_html": "<p>A useful purchasing enquiry starts with a precise instrument reference. Use this guide to turn a general list into a request Medexos can review item by item.</p><figure class=\"medexos-seo-flow\"><figcaption>At a glance</figcaption><ol><li>Select the range</li><li>Record the exact reference</li><li>Confirm variants and quantities</li><li>Request a written quotation</li></ol></figure><h2>Start with the relevant catalogue</h2><p>Separate your list by specialty. Ophthalmic instruments, laryngoscopes, and retractor systems each have their own catalogue. Record the catalogue page and item code when available. If you have a reference from another supplier, share it as a reference and ask for a written comparison.</p><h2>Describe the variant</h2><p>Capture dimensions, configuration, and any packaging requirements that matter to your order. If your team supplied a photograph, include it alongside the written specification. Ask us to identify which details need confirmation before ordering.</p><h2>Make the quote easy to compare</h2><p>Use one row per item and include quantities, destination, and required delivery date. Ask the supplier to identify substitutions, exclusions, and pending details on the quotation so your team can compare offers on the same basis.</p><h2>What if I only have an instrument name?</h2><p>Send the name and any available item code, image, or dimensions. Ask for the closest catalogue reference and confirm the differences before approving an order.</p><h2>Related Medexos pages</h2><ul><li><a href=\"/portfolio/\">Browse all seven instrument catalogues</a></li><li><a href=\"/plastic-surgery-instruments/\">Plastic Surgery Instruments catalogue</a></li><li><a href=\"/ophthalmic-instruments/\">Ophthalmic Instruments catalogue</a></li><li><a href=\"/for-professionals/\">Information for professionals</a></li><li><a href=\"/contact/\">Send a product enquiry</a></li></ul><section class=\"subpage-section\"><h2>Keep a record your team can review</h2><div class=\"spec-group-grid\"><article class=\"spec-group-card\"><h3>Use one line per variant</h3><p>Keep a separate line for each length, working end and quantity, even when items share a similar name. Attach the page or figure if a table does not identify the variant clearly.</p></article><article class=\"spec-group-card\"><h3>Record open questions</h3><p>Mark unclear matches and request written confirmation. Use the returned quotation to reconcile codes, descriptions, quantities and outstanding documentation before approval.</p></article></div></section>",
+      "content_html": "<p>A useful purchasing enquiry starts with a precise instrument reference. Use this guide to turn a general list into a request Medexos can review item by item.</p><figure class=\"medexos-seo-flow\"><figcaption>At a glance</figcaption><ol><li>Select the range</li><li>Record the exact reference</li><li>Confirm variants and quantities</li><li>Request a written quotation</li></ol></figure><h2>Start with the relevant catalogue</h2><p>Separate your list by specialty. Ophthalmic instruments, laryngoscopes, and retractor systems each have their own catalogue. Record the catalogue page and item code when available. If you have a reference from another supplier, share it as a reference and ask for a written comparison.</p><h2>Describe the variant</h2><p>Capture dimensions, configuration, and any packaging requirements that matter to your order. If your team supplied a photograph, include it alongside the written specification. Ask us to identify which details need confirmation before ordering.</p><h2>Make the quote easy to compare</h2><p>Use one row per item and include quantities, destination, and required delivery date. Ask the supplier to identify substitutions, exclusions, and pending details on the quotation so your team can compare offers on the same basis.</p><h2>What if I only have an instrument name?</h2><p>Send the name and any available item code, image, or dimensions. Ask for the closest catalogue reference and confirm the differences before approving an order.</p><h2>Related Medexos pages</h2><ul><li><a href=\"/portfolio/\">Browse all seven instrument catalogues</a></li><li><a href=\"/plastic-surgery-instruments/\">Plastic Surgery Instruments catalogue</a></li><li><a href=\"/ophthalmic-instruments/\">Ophthalmic Instruments catalogue</a></li><li><a href=\"/for-professionals/\">Information for professionals</a></li><li><a href=\"/contact/\">Send a product enquiry</a></li></ul><section class=\"subpage-section\"><h2>Keep a record your team can review</h2><div class=\"spec-group-grid\"><article class=\"spec-group-card\"><h3>Use one line per variant</h3><p>Keep a separate line for each length, working end and quantity, even when items share a similar name. Attach the page or figure if a table does not identify the variant clearly.</p></article><article class=\"spec-group-card\"><h3>Record open questions</h3><p>Mark any differences between your reference and the suggested catalogue item. Before approving the quote, check that the supplier has resolved those differences and that the stated finish, material and required documents match your list.</p></article></div></section>",
       "elementor_data": [
         {
           "id": "sec00006",
@@ -26027,7 +26131,7 @@
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
-                        "editor": "<p>Mark unclear matches and request written confirmation. Use the returned quotation to reconcile codes, descriptions, quantities and outstanding documentation before approval.</p>",
+                        "editor": "<p>Mark any differences between your reference and the suggested catalogue item. Before approving the quote, check that the supplier has resolved those differences and that the stated finish, material and required documents match your list.</p>",
                         "_css_classes": ""
                       },
                       "elements": []
@@ -26051,7 +26155,7 @@
         "description": "Prepare an orthopedic spinal or retractor enquiry with item references, component lists, and written confirmation of compatibility.",
         "focus_keyword": "spinal instruments procurement"
       },
-      "content_html": "<p>When ordering specialist instruments, write down exactly which components you need and ask your supplier to confirm the proposed configuration.</p><figure class=\"medexos-seo-flow\"><figcaption>At a glance</figcaption><ol><li>Choose a category</li><li>List components separately</li><li>Confirm compatibility</li><li>Approve the written specification</li></ol></figure><h2>Choose the right starting point</h2><p>Use the Orthopedic Spinal Instruments catalogue for Kerrison rongeurs, laminectomy punches, and spinal disc rongeurs. Use the Retractor Systems catalogue when you need a self-retaining retractor system or want to ask about individual blades and holders.</p><h2>Separate complete sets from replacement parts</h2><p>State whether you are requesting a complete set, an individual item, or a replacement component. For an existing system, include the model and component reference as well as any drawings or dimensions available.</p><h2>Request compatibility confirmation</h2><p>A similar-looking fitting does not establish compatibility. Ask the supplier to confirm the exact range, variant, and connection details in writing and have the proposed configuration reviewed by the responsible clinical or procurement team.</p><h2>Can I request a component without ordering a whole set?</h2><p>Send the item reference and quantity and ask which components can be quoted individually. Availability depends on the specific item.</p><h2>Related Medexos pages</h2><ul><li><a href=\"/orthopedic-spinal-instruments/\">Orthopedic Spinal Instruments catalogue</a></li><li><a href=\"/retractor-systems/\">Retractor Systems catalogue</a></li><li><a href=\"/portfolio/\">View all seven catalogues</a></li><li><a href=\"/contact/\">Discuss your specification</a></li></ul><section class=\"subpage-section\"><h2>Keep instrument references and system components distinct</h2><div class=\"spec-group-grid\"><article class=\"spec-group-card\"><h3>Record the rongeur as a complete reference</h3><p>Include the bite, shaft, cutting direction and footplate pattern where applicable so the item can be compared against the catalogue.</p></article><article class=\"spec-group-card\"><h3>List retractor components by system</h3><p>Keep the frame and each blade or accessory on separate lines, with the system name on every related line. Identify the components already owned when asking about replacements.</p></article></div></section>",
+      "content_html": "<p>When ordering specialist instruments, write down exactly which components you need and ask your supplier to confirm the proposed configuration.</p><figure class=\"medexos-seo-flow\"><figcaption>At a glance</figcaption><ol><li>Choose a category</li><li>List components separately</li><li>Confirm compatibility</li><li>Approve the written specification</li></ol></figure><h2>Choose the right starting point</h2><p>Use the Orthopedic Spinal Instruments catalogue for Kerrison rongeurs, laminectomy punches, and spinal disc rongeurs. Use the Retractor Systems catalogue when you need a self-retaining retractor system or want to ask about individual blades and holders.</p><h2>Separate complete sets from replacement parts</h2><p>State whether you are requesting a complete set, an individual item, or a replacement component. For an existing system, include the model and component reference as well as any drawings or dimensions available.</p><h2>Request compatibility confirmation</h2><p>A similar-looking fitting does not establish compatibility. Ask the supplier to confirm the exact range, variant, and connection details in writing and have the proposed configuration reviewed by the responsible clinical or procurement team.</p><h2>Can I request a component without ordering a whole set?</h2><p>Send the item reference and quantity and ask which components can be quoted individually. Availability depends on the specific item.</p><h2>Related Medexos pages</h2><ul><li><a href=\"/orthopedic-spinal-instruments/\">Orthopedic Spinal Instruments catalogue</a></li><li><a href=\"/retractor-systems/\">Retractor Systems catalogue</a></li><li><a href=\"/portfolio/\">View all seven catalogues</a></li><li><a href=\"/contact/\">Discuss your specification</a></li></ul><section class=\"subpage-section\"><h2>Keep instrument references and system components distinct</h2><div class=\"spec-group-grid\"><article class=\"spec-group-card\"><h3>Record the rongeur as a complete reference</h3><p>Include the bite, shaft, cutting direction and footplate pattern where applicable so the item can be compared against the catalogue.</p></article><article class=\"spec-group-card\"><h3>List retractor components by system</h3><p>Separate complete retractors from replacement parts. Use the full MSR reference and listed variant when available, and supply the existing frame or component details when a replacement must match.</p><a class=\"card-link\" href=\"/retractor-systems/\">Browse retractor systems</a></article></div></section>",
       "elementor_data": [
         {
           "id": "sec00006",
@@ -27369,7 +27473,7 @@
           ]
         },
         {
-          "id": "sec0007f",
+          "id": "sec00080",
           "elType": "container",
           "isInner": false,
           "settings": {
@@ -27406,7 +27510,7 @@
               "elements": []
             },
             {
-              "id": "sec0007e",
+              "id": "sec0007f",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -27480,7 +27584,7 @@
                   ]
                 },
                 {
-                  "id": "sec0007d",
+                  "id": "sec0007e",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -27521,8 +27625,21 @@
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
-                        "editor": "<p>Keep the frame and each blade or accessory on separate lines, with the system name on every related line. Identify the components already owned when asking about replacements.</p>",
+                        "editor": "<p>Separate complete retractors from replacement parts. Use the full MSR reference and listed variant when available, and supply the existing frame or component details when a replacement must match.</p>",
                         "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0007d",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Browse retractor systems",
+                        "link": {
+                          "url": "/retractor-systems/"
+                        },
+                        "_css_classes": "mx-native-button mx-button-link"
                       },
                       "elements": []
                     }
@@ -27545,7 +27662,7 @@
         "description": "Create a product documentation checklist for a surgical instrument enquiry, including item identification, labelling and supporting records.",
         "focus_keyword": "surgical instrument documentation"
       },
-      "content_html": "<p>Help your quality and procurement teams review the same product information by requesting documentation against the exact item references in your quotation.</p><figure class=\"medexos-seo-flow\"><figcaption>At a glance</figcaption><ol><li>Identify the item</li><li>List required documents</li><li>Match records to the quotation</li><li>Record open questions</li></ol></figure><h2>Identify the scope of your request</h2><p>Share the catalogue reference, the quoted variant, and the intended destination market. If the quotation includes multiple product families, identify which documents you need for each family rather than requesting a generic company pack.</p><h2>Ask for product-specific information</h2><p>Where relevant, ask for the product specification, labelling or packaging details, and any applicable instructions or supporting records. Ask which documents are available for the quoted item and which require a separate enquiry.</p><h2>Review document scope before approval</h2><p>Check the product identification, issue date, and stated scope against your procurement requirements. Have your responsible team review market-specific and institutional requirements before approving a purchase.</p><h2>How do I request updated documents?</h2><p>Send the item reference and the document version or date you already have, then ask whether a newer version is available.</p><h2>Related Medexos pages</h2><ul><li><a href=\"/quality/\">Quality and documentation enquiries</a></li><li><a href=\"/portfolio/\">Find your catalogue reference</a></li><li><a href=\"/veterinary-orthopedic-implants/\">Veterinary Orthopedic Implants catalogue</a></li><li><a href=\"/contact/\">Request product information</a></li></ul><section class=\"subpage-section\"><h2>Match documentation to the purchase line</h2><div class=\"spec-group-grid\"><article class=\"spec-group-card\"><h3>Name the document you need</h3><p>Tell the supplier whether the request concerns a declaration, a specification, a traceability record or packaging information. Include the item and destination for the requested document.</p></article><article class=\"spec-group-card\"><h3>Record what has been confirmed</h3><p>Keep the document title, revision or date and relevant product scope with the quotation. Ask in writing about gaps rather than relying on a different model or product family.</p></article></div></section>",
+      "content_html": "<p>Help your quality and procurement teams review the same product information by requesting documentation against the exact item references in your quotation.</p><figure class=\"medexos-seo-flow\"><figcaption>At a glance</figcaption><ol><li>Identify the item</li><li>List required documents</li><li>Match records to the quotation</li><li>Record open questions</li></ol></figure><h2>Identify the scope of your request</h2><p>Share the catalogue reference, the quoted variant, and the intended destination market. If the quotation includes multiple product families, identify which documents you need for each family rather than requesting a generic company pack.</p><h2>Ask for product-specific information</h2><p>Where relevant, ask for the product specification, labelling or packaging details, and any applicable instructions or supporting records. Ask which documents are available for the quoted item and which require a separate enquiry.</p><h2>Review document scope before approval</h2><p>Check the product identification, issue date, and stated scope against your procurement requirements. Have your responsible team review market-specific and institutional requirements before approving a purchase.</p><h2>How do I request updated documents?</h2><p>Send the item reference and the document version or date you already have, then ask whether a newer version is available.</p><h2>Related Medexos pages</h2><ul><li><a href=\"/quality/\">Quality and documentation enquiries</a></li><li><a href=\"/portfolio/\">Find your catalogue reference</a></li><li><a href=\"/veterinary-orthopedic-implants/\">Veterinary Orthopedic Implants catalogue</a></li><li><a href=\"/contact/\">Request product information</a></li></ul><section class=\"subpage-section\"><h2>Match documentation to the purchase line</h2><div class=\"spec-group-grid\"><article class=\"spec-group-card\"><h3>Name the document you need</h3><p>Tell the supplier whether the request concerns a declaration, a specification, a traceability record or packaging information. Include the item and destination for the requested document.</p></article><article class=\"spec-group-card\"><h3>Record what has been confirmed</h3><p>Record the document title, revision date and covered models. Before approval, compare the scope with the quotation line and destination. Ask which instructions apply to the quoted model if the file covers a broader product family.</p></article></div></section>",
       "elementor_data": [
         {
           "id": "sec00006",
@@ -29015,7 +29132,7 @@
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
-                        "editor": "<p>Keep the document title, revision or date and relevant product scope with the quotation. Ask in writing about gaps rather than relying on a different model or product family.</p>",
+                        "editor": "<p>Record the document title, revision date and covered models. Before approval, compare the scope with the quotation line and destination. Ask which instructions apply to the quoted model if the file covers a broader product family.</p>",
                         "_css_classes": ""
                       },
                       "elements": []
@@ -29039,7 +29156,7 @@
         "description": "Prepare a distribution enquiry with target instrument ranges, destination markets, volumes, and documentation requirements for Medexos.",
         "focus_keyword": "surgical instrument distributor guide"
       },
-      "content_html": "<p>A distribution enquiry is easier to review when it explains your market and priorities and identifies the instrument ranges you want to assess first.</p><figure class=\"medexos-seo-flow\"><figcaption>At a glance</figcaption><ol><li>Define the market</li><li>Shortlist the ranges</li><li>Share forecast quantities</li><li>Agree an evaluation plan</li></ol></figure><h2>Describe your market and channels</h2><p>Tell Medexos which markets you serve, the types of customers you supply, and the instrument categories you want to assess. For a market-specific request, include the destination and your documentation requirements at the outset.</p><h2>Start with an item-level shortlist</h2><p>Choose a manageable range for the first discussion. Include item references and separate the quantities you want priced now from any estimates for future orders.</p><h2>Clarify priorities before comparing offers</h2><p>State whether your focus is product availability, packaging, technical information, or the proposed ordering schedule. Ask for written confirmation of which requirements the supplier can meet for the shortlisted products.</p><h2>Where should I start if I need several ranges?</h2><p>Browse the catalogue overview, pick your priority categories, and send one enquiry identifying which items need an immediate response and which are for later evaluation.</p><h2>Related Medexos pages</h2><ul><li><a href=\"/for-b2b-sales/\">B2B and sales enquiries</a></li><li><a href=\"/b2b-partnerships/\">Distribution partnerships</a></li><li><a href=\"/laryngoscopes/\">Laryngoscopes catalogue</a></li><li><a href=\"/liposuction-cannulas-accessories/\">Liposuction Cannulas &amp; Accessories catalogue</a></li><li><a href=\"/portfolio/\">Browse all seven catalogues</a></li><li><a href=\"/contact/\">Contact Medexos</a></li></ul><section class=\"subpage-section\"><h2>Separate initial demand from a repeat-order forecast</h2><div class=\"spec-group-grid\"><article class=\"spec-group-card\"><h3>Make the trial order clear</h3><p>List which items and quantities are for samples or an initial order, and specify the market and customers you intend to serve.</p></article><article class=\"spec-group-card\"><h3>Discuss later requirements separately</h3><p>Give the best available repeat-order estimate and identify any packaging, labelling or documentation requirements that may affect subsequent quotations.</p></article></div></section>",
+      "content_html": "<p>A distribution enquiry is easier to review when it explains your market and priorities and identifies the instrument ranges you want to assess first.</p><figure class=\"medexos-seo-flow\"><figcaption>At a glance</figcaption><ol><li>Define the market</li><li>Shortlist the ranges</li><li>Share forecast quantities</li><li>Agree an evaluation plan</li></ol></figure><h2>Describe your market and channels</h2><p>Tell Medexos which markets you serve, the types of customers you supply, and the instrument categories you want to assess. For a market-specific request, include the destination and your documentation requirements at the outset.</p><h2>Start with an item-level shortlist</h2><p>Choose a manageable range for the first discussion. Include item references and separate the quantities you want priced now from any estimates for future orders.</p><h2>Clarify priorities before comparing offers</h2><p>State whether your focus is product availability, packaging, technical information, or the proposed ordering schedule. Ask for written confirmation of which requirements the supplier can meet for the shortlisted products.</p><h2>Where should I start if I need several ranges?</h2><p>Browse the catalogue overview, pick your priority categories, and send one enquiry identifying which items need an immediate response and which are for later evaluation.</p><h2>Related Medexos pages</h2><ul><li><a href=\"/for-b2b-sales/\">B2B and sales enquiries</a></li><li><a href=\"/b2b-partnerships/\">Distribution partnerships</a></li><li><a href=\"/laryngoscopes/\">Laryngoscopes catalogue</a></li><li><a href=\"/liposuction-cannulas-accessories/\">Liposuction Cannulas &amp; Accessories catalogue</a></li><li><a href=\"/portfolio/\">Browse all seven catalogues</a></li><li><a href=\"/contact/\">Contact Medexos</a></li></ul><section class=\"subpage-section\"><h2>Separate initial demand from a repeat-order forecast</h2><div class=\"spec-group-grid\"><article class=\"spec-group-card\"><h3>Make the trial order clear</h3><p>List which items and quantities are for samples or an initial order, and specify the market and customers you intend to serve.</p></article><article class=\"spec-group-card\"><h3>Discuss later requirements separately</h3><p>Separate the forecast from the initial order, then specify the packaging, language, labelling and documentation requirements for the intended market. Ask which details can be confirmed for the catalogue item and which would need a separate feasibility review.</p><a class=\"card-link\" href=\"/b2b-partnerships/\">Discuss distribution</a></article></div></section>",
       "elementor_data": [
         {
           "id": "sec00006",
@@ -30503,7 +30620,7 @@
           ]
         },
         {
-          "id": "sec0008b",
+          "id": "sec0008c",
           "elType": "container",
           "isInner": false,
           "settings": {
@@ -30540,7 +30657,7 @@
               "elements": []
             },
             {
-              "id": "sec0008a",
+              "id": "sec0008b",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -30614,7 +30731,7 @@
                   ]
                 },
                 {
-                  "id": "sec00089",
+                  "id": "sec0008a",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -30655,8 +30772,21 @@
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
-                        "editor": "<p>Give the best available repeat-order estimate and identify any packaging, labelling or documentation requirements that may affect subsequent quotations.</p>",
+                        "editor": "<p>Separate the forecast from the initial order, then specify the packaging, language, labelling and documentation requirements for the intended market. Ask which details can be confirmed for the catalogue item and which would need a separate feasibility review.</p>",
                         "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00089",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Discuss distribution",
+                        "link": {
+                          "url": "/b2b-partnerships/"
+                        },
+                        "_css_classes": "mx-native-button mx-button-link"
                       },
                       "elements": []
                     }
@@ -31970,7 +32100,7 @@
                               "elType": "widget",
                               "widgetType": "heading",
                               "settings": {
-                                "title": "Diagnostic & Airway edition",
+                                "title": "14-page edition",
                                 "header_size": "span",
                                 "_css_classes": "spec-series-code"
                               },
@@ -32085,7 +32215,7 @@
                               "elType": "widget",
                               "widgetType": "heading",
                               "settings": {
-                                "title": "38-page edition",
+                                "title": "43-page edition",
                                 "header_size": "span",
                                 "_css_classes": "spec-series-code"
                               },

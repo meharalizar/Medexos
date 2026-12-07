@@ -1220,7 +1220,7 @@
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
-                    "editor": "<p>For fine forceps and scissors, list each pattern and quantity separately. If using an existing tray as a reference, name the exact instrument to be compared and the features that must match.</p>",
+                    "editor": "<p>The titanium ophthalmic catalogue groups instruments by pattern, including fine forceps, scissors and iris or lens manipulators. List the exact model and working-end details for each line, even where several instruments have a similar name.</p>",
                     "_css_classes": ""
                   },
                   "elements": []

@@ -1016,7 +1016,7 @@
       ]
     },
     {
-      "id": "sec00091",
+      "id": "sec00092",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -1053,7 +1053,7 @@
           "elements": []
         },
         {
-          "id": "sec00090",
+          "id": "sec00091",
           "elType": "container",
           "isInner": false,
           "settings": {
@@ -1078,7 +1078,7 @@
           },
           "elements": [
             {
-              "id": "sec0008c",
+              "id": "sec0008d",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -1119,15 +1119,28 @@
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
-                    "editor": "<p>Use the catalogue request on the relevant range page for its PDF link. In the contact form, select a range and include any item codes or specifications you want us to check.</p>",
+                    "editor": "<p>For a PDF, start on the relevant range page so the request goes to the right catalogue. For a replacement or specification question, use the enquiry form and tell us which model you have, which detail you need confirmed, and where the item will be used or supplied.</p>",
                     "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0008c",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Find a catalogue",
+                    "link": {
+                      "url": "/portfolio/"
+                    },
+                    "_css_classes": "mx-native-button mx-button-link"
                   },
                   "elements": []
                 }
               ]
             },
             {
-              "id": "sec0008f",
+              "id": "sec00090",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -1153,7 +1166,7 @@
               },
               "elements": [
                 {
-                  "id": "w0008d",
+                  "id": "w0008e",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -1164,7 +1177,7 @@
                   "elements": []
                 },
                 {
-                  "id": "w0008e",
+                  "id": "w0008f",
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {

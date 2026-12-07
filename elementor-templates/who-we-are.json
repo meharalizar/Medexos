@@ -971,7 +971,7 @@
       ]
     },
     {
-      "id": "sec00061",
+      "id": "sec00062",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -1008,7 +1008,7 @@
           "elements": []
         },
         {
-          "id": "sec00060",
+          "id": "sec00061",
           "elType": "container",
           "isInner": false,
           "settings": {
@@ -1082,7 +1082,7 @@
               ]
             },
             {
-              "id": "sec0005f",
+              "id": "sec00060",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -1123,8 +1123,21 @@
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
-                    "editor": "<p>Ask which catalogue item matches the requirement and whether any differences need written confirmation. Request the relevant product documentation, packaging information or inspection details for the exact item under review.</p>",
+                    "editor": "<p>When enquiring about a change, identify the closest catalogue item and mark the feature you want reviewed. If finish, marking or packaging matters, describe it separately and ask what Medexos can confirm in writing.</p>",
                     "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0005f",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "See documentation guidance",
+                    "link": {
+                      "url": "/quality/"
+                    },
+                    "_css_classes": "mx-native-button mx-button-link"
                   },
                   "elements": []
                 }

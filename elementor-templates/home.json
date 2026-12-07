@@ -1270,7 +1270,7 @@
                           "elType": "widget",
                           "widgetType": "heading",
                           "settings": {
-                            "title": "Diagnostic & Airway edition",
+                            "title": "14-page edition",
                             "header_size": "span",
                             "_css_classes": "spec-series-code"
                           },
@@ -1385,7 +1385,7 @@
                           "elType": "widget",
                           "widgetType": "heading",
                           "settings": {
-                            "title": "38-page edition",
+                            "title": "43-page edition",
                             "header_size": "span",
                             "_css_classes": "spec-series-code"
                           },
@@ -2030,7 +2030,7 @@
       ]
     },
     {
-      "id": "sec000a0",
+      "id": "sec000a1",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -2067,7 +2067,7 @@
           "elements": []
         },
         {
-          "id": "sec0009f",
+          "id": "sec000a0",
           "elType": "container",
           "isInner": false,
           "settings": {
@@ -2092,7 +2092,7 @@
           },
           "elements": [
             {
-              "id": "sec0009b",
+              "id": "sec0009c",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -2133,15 +2133,28 @@
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
-                    "editor": "<p>Start with the specialty that matches your list. The catalogue cover and product groupings help you locate the relevant pages before requesting the PDF.</p>",
+                    "editor": "<p>Choose the specialty first, then open its range page to compare product families. Each of the seven range pages has a form that emails the PDF for that range.</p>",
                     "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0009b",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Browse the catalogues",
+                    "link": {
+                      "url": "/portfolio/"
+                    },
+                    "_css_classes": "mx-native-button mx-button-link"
                   },
                   "elements": []
                 }
               ]
             },
             {
-              "id": "sec0009e",
+              "id": "sec0009f",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -2167,7 +2180,7 @@
               },
               "elements": [
                 {
-                  "id": "w0009c",
+                  "id": "w0009d",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -2178,7 +2191,7 @@
                   "elements": []
                 },
                 {
-                  "id": "w0009d",
+                  "id": "w0009e",
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {

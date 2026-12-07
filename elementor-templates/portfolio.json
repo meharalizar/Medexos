@@ -642,7 +642,7 @@
                           "elType": "widget",
                           "widgetType": "heading",
                           "settings": {
-                            "title": "Diagnostic & Airway edition",
+                            "title": "14-page edition",
                             "header_size": "span",
                             "_css_classes": "spec-series-code"
                           },
@@ -757,7 +757,7 @@
                           "elType": "widget",
                           "widgetType": "heading",
                           "settings": {
-                            "title": "38-page edition",
+                            "title": "43-page edition",
                             "header_size": "span",
                             "_css_classes": "spec-series-code"
                           },
@@ -1942,7 +1942,7 @@
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
-                    "editor": "<p>When you share a PDF with your team, record the title and edition on your enquiry so everyone is checking the same product table. Ask us to confirm any reference that differs from the copy you have.</p>",
+                    "editor": "<p>Record the PDF title and the page or table you used. The number printed on a product page can differ from the PDF viewer’s page number, so include the item code as well as the page when asking about a variant.</p>",
                     "_css_classes": ""
                   },
                   "elements": []

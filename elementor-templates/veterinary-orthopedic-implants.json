@@ -1171,7 +1171,7 @@
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
-                    "editor": "<p>List the plate family and size, the screw dimensions and the required quantities. Use the catalogue reference for each component you want quoted.</p>",
+                    "editor": "<p>Identify the plate family, such as the narrow or broad bone plate entry, and give the complete code and size. List the screw or matching accessory separately and ask for written confirmation of the exact combination.</p>",
                     "_css_classes": ""
                   },
                   "elements": []

@@ -1579,7 +1579,7 @@
       ]
     },
     {
-      "id": "sec0006b",
+      "id": "sec0006c",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -1616,7 +1616,7 @@
           "elements": []
         },
         {
-          "id": "sec0006a",
+          "id": "sec0006b",
           "elType": "container",
           "isInner": false,
           "settings": {
@@ -1641,7 +1641,7 @@
           },
           "elements": [
             {
-              "id": "sec00066",
+              "id": "sec00067",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -1682,15 +1682,28 @@
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
-                    "editor": "<p>Send the item code, catalogue edition and intended market when requesting documentation. Tell us which declaration, inspection record or other document your purchasing team needs.</p>",
+                    "editor": "<p>Say whether your team needs a product specification, inspection record, declaration or instructions for use. Include the exact catalogue reference and destination so Medexos can confirm what documentation is available for the requested item.</p>",
                     "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00066",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Open the documentation guide",
+                    "link": {
+                      "url": "/surgical-instrument-documentation-guide/"
+                    },
+                    "_css_classes": "mx-native-button mx-button-link"
                   },
                   "elements": []
                 }
               ]
             },
             {
-              "id": "sec00069",
+              "id": "sec0006a",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -1716,7 +1729,7 @@
               },
               "elements": [
                 {
-                  "id": "w00067",
+                  "id": "w00068",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -1727,7 +1740,7 @@
                   "elements": []
                 },
                 {
-                  "id": "w00068",
+                  "id": "w00069",
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {

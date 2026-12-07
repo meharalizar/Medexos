@@ -133,7 +133,7 @@
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
-                        "editor": "<p>Diagnostic &amp; Airway edition · Series: MLY-100 to MLY-700 · Wholesale, Bulk &amp; Distributor Supply</p>",
+                        "editor": "<p>14-page edition · Series: MLY-100 to MLY-700 · Wholesale, Bulk &amp; Distributor Supply</p>",
                         "_css_classes": "catalogue-spec-bar"
                       },
                       "elements": []
@@ -1171,7 +1171,7 @@
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
-                    "editor": "<p>List the blade pattern and size alongside the handle reference and illumination configuration. If you need both components, identify whether they should be quoted separately or together.</p>",
+                    "editor": "<p>The PDF separates Macintosh, Miller, integrated Macintosh and McCoy Flexi-Tip entries. Specify the blade pattern and size, the handle reference and the lighting type. State whether you want an individual component or a set.</p>",
                     "_css_classes": ""
                   },
                   "elements": []

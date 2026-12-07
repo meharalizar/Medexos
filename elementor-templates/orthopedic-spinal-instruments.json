@@ -1068,7 +1068,7 @@
       ]
     },
     {
-      "id": "sec00071",
+      "id": "sec00072",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -1105,7 +1105,7 @@
           "elements": []
         },
         {
-          "id": "sec00070",
+          "id": "sec00071",
           "elType": "container",
           "isInner": false,
           "settings": {
@@ -1179,7 +1179,7 @@
               ]
             },
             {
-              "id": "sec0006f",
+              "id": "sec00070",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -1220,8 +1220,21 @@
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
-                    "editor": "<p>If a thin footplate or an ejector design matters, specify the exact series. Send the relevant catalogue page alongside any reference from another supplier for a written comparison.</p>",
+                    "editor": "<p>Use the catalogue’s distinct entries for thin-footplate cervical punches, Clean Wave ejector patterns and disc rongeurs. Send the reference for the exact variant, alongside any drawing or existing instrument code you want compared.</p>",
                     "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0006f",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Read the spinal and retractor buying guide",
+                    "link": {
+                      "url": "/orthopedic-spinal-and-retractor-buying-guide/"
+                    },
+                    "_css_classes": "mx-native-button mx-button-link"
                   },
                   "elements": []
                 }

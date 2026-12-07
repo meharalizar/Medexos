@@ -997,7 +997,7 @@
                           "elType": "widget",
                           "widgetType": "heading",
                           "settings": {
-                            "title": "Diagnostic & Airway edition",
+                            "title": "14-page edition",
                             "header_size": "span",
                             "_css_classes": "spec-series-code"
                           },
@@ -1112,7 +1112,7 @@
                           "elType": "widget",
                           "widgetType": "heading",
                           "settings": {
-                            "title": "38-page edition",
+                            "title": "43-page edition",
                             "header_size": "span",
                             "_css_classes": "spec-series-code"
                           },
@@ -1757,7 +1757,7 @@
       ]
     },
     {
-      "id": "sec0008e",
+      "id": "sec0008f",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -1794,7 +1794,7 @@
           "elements": []
         },
         {
-          "id": "sec0008d",
+          "id": "sec0008e",
           "elType": "container",
           "isInner": false,
           "settings": {
@@ -1868,7 +1868,7 @@
               ]
             },
             {
-              "id": "sec0008c",
+              "id": "sec0008d",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -1909,8 +1909,21 @@
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
-                    "editor": "<p>Share your proposed trial quantities and how your team will assess product fit, packaging and documentation. Discuss any ongoing forecast or sales support requirements once the initial list is clear.</p>",
+                    "editor": "<p>Share the proposed trial assortment and the criteria your team will use to review it. For a repeat order discussion, add the proposed assortment, forecast and any information your sales or support team needs to reorder by reference.</p>",
                     "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0008c",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Read the distributor guide",
+                    "link": {
+                      "url": "/surgical-instrument-distributor-guide/"
+                    },
+                    "_css_classes": "mx-native-button mx-button-link"
                   },
                   "elements": []
                 }

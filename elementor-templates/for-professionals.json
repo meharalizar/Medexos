@@ -492,7 +492,7 @@
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
-                        "title": "03 · Diagnostic & Airway edition",
+                        "title": "03 · 14-page edition",
                         "header_size": "span",
                         "_css_classes": "spec-series-code"
                       },
@@ -565,7 +565,7 @@
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
-                        "title": "04 · 38-page edition",
+                        "title": "04 · 43-page edition",
                         "header_size": "span",
                         "_css_classes": "spec-series-code"
                       },
@@ -1341,7 +1341,7 @@
       ]
     },
     {
-      "id": "sec00081",
+      "id": "sec00082",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -1378,7 +1378,7 @@
           "elements": []
         },
         {
-          "id": "sec00080",
+          "id": "sec00081",
           "elType": "container",
           "isInner": false,
           "settings": {
@@ -1452,7 +1452,7 @@
               ]
             },
             {
-              "id": "sec0007f",
+              "id": "sec00080",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -1493,8 +1493,21 @@
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
-                    "editor": "<p>Tell us which features are essential and which can be discussed. Mark any item that needs a sample, a drawing or a written comparison before your team approves the purchase.</p>",
+                    "editor": "<p>Mark each non-negotiable feature on your list. For a replacement, give the existing manufacturer and model as well as the dimensions or connection your team needs to match. Note whether a sample, drawing or written comparison is needed for approval.</p>",
                     "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0007f",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Open the buying guide",
+                    "link": {
+                      "url": "/surgical-instrument-buying-guide/"
+                    },
+                    "_css_classes": "mx-native-button mx-button-link"
                   },
                   "elements": []
                 }

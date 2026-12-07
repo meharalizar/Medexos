@@ -9,7 +9,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..');
 const themeAssets = '/wp-content/themes/medexos-surgical/assets';
 const muCovers = '/wp-content/mu-plugins/medexos-core/assets/covers';
-const RELEASE_VERSION = '2.0.4';
+const RELEASE_VERSION = '2.0.5';
 const RELEASE_DATE = '2026-11-30 12:00:00';
 
 let idCounter = 1;
@@ -1504,7 +1504,9 @@ function buildReleaseInventory(qualityCards) {
 			const section = featureCards({
 				heading,
 				columns: 2,
-				cards: cards.map(([title, description]) => ({ title, description })),
+				cards: cards.map(([title, description, link_label, url]) => ({
+					title, description, link_label, link_url: url ? { url } : undefined,
+				})),
 			});
 			// Keep the enquiry form and catalogue request near the bottom of their page.
 			const terminalContent = spec.is_catalogue ? 2 : spec.slug === 'contact' ? 1 : 0;

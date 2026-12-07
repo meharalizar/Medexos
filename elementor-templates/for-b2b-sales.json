@@ -1122,7 +1122,7 @@
       ]
     },
     {
-      "id": "sec0006f",
+      "id": "sec00070",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -1159,7 +1159,7 @@
           "elements": []
         },
         {
-          "id": "sec0006e",
+          "id": "sec0006f",
           "elType": "container",
           "isInner": false,
           "settings": {
@@ -1233,7 +1233,7 @@
               ]
             },
             {
-              "id": "sec0006d",
+              "id": "sec0006e",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -1274,8 +1274,21 @@
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
-                    "editor": "<p>If you need particular packaging, labelling or private-label arrangements, describe them in the enquiry. Ask Medexos to confirm feasibility, quantities, timing and terms in the written quotation.</p>",
+                    "editor": "<p>Separate branding and packaging requests from changes to the instrument itself. Include artwork or label requirements, the target market, and estimated volumes so the requested scope, feasibility and pricing can be reviewed separately.</p>",
                     "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0006d",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Discuss a wholesale quotation",
+                    "link": {
+                      "url": "/contact/?enquiry=quote"
+                    },
+                    "_css_classes": "mx-native-button mx-button-link"
                   },
                   "elements": []
                 }

@@ -123,7 +123,7 @@
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
-                        "editor": "<p>Spanning 38 pages of MLC-series reference codes, the Medexos Liposuction Cannulas &amp; Accessories catalogue supports aesthetic surgery clinics, body-contouring suppliers, and medical distributors. Buyers can match exact cannula diameters (1.0 mm to 4.0 mm), working lengths (4 cm to 35 cm), port geometries, and hub systems—including Luer Lock, Super Luer Lock, Threaded Hub, and 60cc Smart Hub connectors.</p>",
+                        "editor": "<p>The 43-page Medexos Liposuction Cannulas &amp; Accessories PDF includes MLC-series references for aesthetic surgery clinics, body-contouring suppliers, and medical distributors. Buyers can match exact cannula diameters (1.0 mm to 4.0 mm), working lengths (4 cm to 35 cm), port geometries, and hub systems—including Luer Lock, Super Luer Lock, Threaded Hub, and 60cc Smart Hub connectors.</p>",
                         "_css_classes": "hero-lead"
                       },
                       "elements": []
@@ -133,7 +133,7 @@
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
-                        "editor": "<p>38-page edition · Series: MLC-01 to MLC-206+ · Wholesale, Bulk &amp; Distributor Supply</p>",
+                        "editor": "<p>43-page edition · Series: MLC-01 to MLC-206+ · Wholesale, Bulk &amp; Distributor Supply</p>",
                         "_css_classes": "catalogue-spec-bar"
                       },
                       "elements": []
@@ -1220,7 +1220,7 @@
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
-                    "editor": "<p>Include the hub or connector specification and the accessory or equipment it must match. Ask Medexos to confirm compatibility for that exact pairing.</p>",
+                    "editor": "<p>The contents distinguish connectors, handles and cannulas. If you are asking for more than one component, list the MLC code for each and state the equipment each connection must match. Ask for confirmation of that exact pairing.</p>",
                     "_css_classes": ""
                   },
                   "elements": []

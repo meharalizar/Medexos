@@ -1220,7 +1220,7 @@
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
-                    "editor": "<p>When enquiring about a set, record the quantity and reference for every component. If a reference is uncertain, send a marked-up catalogue page or a comparison image for clarification.</p>",
+                    "editor": "<p>Use each individual catalogue reference when preparing a set list. For example, record a nasal retractor separately from a flap retractor. Mark any proposed alternative and ask for confirmation of its shape and dimensions.</p>",
                     "_css_classes": ""
                   },
                   "elements": []

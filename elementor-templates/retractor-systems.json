@@ -1171,7 +1171,7 @@
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
-                    "editor": "<p>List the frame or handle and the blades or accessories needed. Record the blade dimensions and relevant system reference from the catalogue.</p>",
+                    "editor": "<p>For a rib spreader, record the pattern and the complete MSR code. Where a table offers aluminium and steel versions or different sizes, specify the listed variant. For a modular enquiry, list the frame and each required blade or accessory separately.</p>",
                     "_css_classes": ""
                   },
                   "elements": []
