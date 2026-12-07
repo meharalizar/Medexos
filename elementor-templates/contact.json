@@ -21,24 +21,228 @@
       },
       "elements": [
         {
-          "id": "w00001",
-          "elType": "widget",
-          "widgetType": "medexos-contact-details",
+          "id": "sec00017",
+          "elType": "container",
+          "isInner": false,
           "settings": {
-            "layout": "contact_hero_card",
-            "kicker": "Direct Communication",
-            "heading": "Contact.",
-            "intro": "Reach Medexos Surgical Enterprises directly for approved specialty catalogue PDFs, item-level specifications, wholesale bulk quotations, and international distribution discussions.",
-            "facility_image": {
-              "id": "",
-              "url": "/wp-content/themes/medexos-surgical/assets/medexos-factory-concept.png"
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
             },
-            "facility_alt": "Conceptual architectural illustration of a modern precision surgical instrument manufacturing facility (concept visual only)",
-            "facility_caption": "Conceptual architectural visual for Medexos — not an actual photograph of the premises.",
-            "show_whatsapp": "yes",
-            "show_address": "yes"
+            "css_classes": "mx-contact-split-hero mx-native",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            },
+            "html_tag": "section"
           },
-          "elements": []
+          "elements": [
+            {
+              "id": "sec00013",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "mx-contact-white-card",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "w0000f",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Direct Communication",
+                    "header_size": "span",
+                    "_css_classes": "ref-kicker"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00010",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Contact.",
+                    "header_size": "h1",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00011",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Reach Medexos Surgical Enterprises directly for approved specialty catalogue PDFs, item-level specifications, wholesale bulk quotations, and international distribution discussions.</p>",
+                    "_css_classes": "page-hero-lead"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0000b",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p><strong>Telephone &amp; WhatsApp</strong><br><a href=\"tel:+923296324928\">+92 329 6324928</a></p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0000c",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p><strong>Email</strong><br><a href=\"mailto:info@medexossurgical.com\">info@medexossurgical.com</a></p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0000d",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Head Marala Road, Kotli Loharan, Sialkot – 51220, Pakistan</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "sec00012",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "css_classes": "actions mx-native-actions",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w0000a",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "WhatsApp Enquiry",
+                        "link": {
+                          "url": "https://wa.me/923296324928",
+                          "is_external": "on"
+                        },
+                        "_css_classes": "mx-native-button mx-button-navy"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00009",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Catalogue Downloads",
+                        "link": {
+                          "url": "/portfolio/"
+                        },
+                        "_css_classes": "mx-native-button mx-button-crimson"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "sec00016",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "mx-contact-media-card",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "html_tag": "figure"
+              },
+              "elements": [
+                {
+                  "id": "w00014",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "id": "",
+                      "url": "/wp-content/themes/medexos-surgical/assets/medexos-factory-concept.png",
+                      "alt": "Conceptual architectural illustration of a modern precision surgical instrument manufacturing facility (concept visual only)"
+                    },
+                    "image_size": "full",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00015",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Conceptual architectural visual for Medexos — not an actual photograph of the premises.</p>",
+                    "_css_classes": "mx-contact-media-caption"
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -60,31 +264,250 @@
       },
       "elements": [
         {
-          "id": "w00003",
-          "elType": "widget",
-          "widgetType": "medexos-contact-details",
+          "id": "sec0002a",
+          "elType": "container",
+          "isInner": false,
           "settings": {
-            "layout": "owner_intro",
-            "kicker": "Direct Leadership & Accountability",
-            "owner_name": "Muhammad Omer",
-            "owner_role": "Owner · Medexos Surgical Enterprises",
-            "intro": "Medexos Surgical Enterprises is built around direct, accountable communication from Sialkot across all seven human surgical and veterinary orthopedic catalogues.",
-            "sub_body": "Whether you are a hospital procurement specialist, clinician, or regional distributor evaluating repeat supply, our office reviews item codes, material specifications, and written quotations directly without intermediary delays.",
-            "owner_portrait": {
-              "id": "",
-              "url": "/wp-content/themes/medexos-surgical/assets/muhammad-omer-portrait.png"
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
             },
-            "owner_portrait_alt": "Portrait of Muhammad Omer, Owner of Medexos Surgical Enterprises",
-            "owner_portrait_caption": "",
-            "show_brand_logo": "yes",
-            "brand_logo": {
-              "id": "",
-              "url": "/wp-content/themes/medexos-surgical/assets/logo.png"
+            "css_classes": "subpage-section compact mx-native",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
             },
-            "show_whatsapp": "yes",
-            "show_address": "yes"
+            "html_tag": "section"
           },
-          "elements": []
+          "elements": [
+            {
+              "id": "sec00029",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "mx-contact-owner-panel",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "sec0001f",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "css_classes": "mx-owner-portrait-frame",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    },
+                    "html_tag": "figure"
+                  },
+                  "elements": [
+                    {
+                      "id": "w0001e",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": {
+                          "id": "",
+                          "url": "/wp-content/themes/medexos-surgical/assets/muhammad-omer-portrait.png",
+                          "alt": "Portrait of Muhammad Omer, Owner of Medexos Surgical Enterprises"
+                        },
+                        "image_size": "full",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "sec00028",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "css_classes": "mx-owner-intro-copy",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w00020",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": {
+                          "id": "",
+                          "url": "/wp-content/themes/medexos-surgical/assets/logo.png",
+                          "alt": "Medexos Surgical Enterprises"
+                        },
+                        "image_size": "full",
+                        "_css_classes": "mx-owner-brand-logo"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00021",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Direct Leadership & Accountability",
+                        "header_size": "span",
+                        "_css_classes": "ref-kicker"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00022",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Muhammad Omer",
+                        "header_size": "h2",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00023",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Owner · Medexos Surgical Enterprises</p>",
+                        "_css_classes": "mx-owner-role"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00024",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Medexos Surgical Enterprises is built around direct, accountable communication from Sialkot across all seven human surgical and veterinary orthopedic catalogues.</p>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00025",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Whether you are a hospital procurement specialist, clinician, or regional distributor evaluating repeat supply, our office reviews item codes, material specifications, and written quotations directly without intermediary delays.</p>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "sec00027",
+                      "elType": "container",
+                      "isInner": false,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": true
+                        },
+                        "css_classes": "actions mx-native-actions",
+                        "flex_gap": {
+                          "unit": "px",
+                          "size": 0,
+                          "column": "0",
+                          "row": "0",
+                          "isLinked": true
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "w00026",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "settings": {
+                            "text": "Send a Direct Enquiry",
+                            "link": {
+                              "url": "#enquiry-form"
+                            },
+                            "_css_classes": "mx-native-button mx-button-navy"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w00019",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "settings": {
+                            "text": "WhatsApp Enquiry",
+                            "link": {
+                              "url": "https://wa.me/923296324928",
+                              "is_external": "on"
+                            },
+                            "_css_classes": "mx-native-button mx-button-navy"
+                          },
+                          "elements": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -106,26 +529,255 @@
       },
       "elements": [
         {
-          "id": "w00005",
-          "elType": "widget",
-          "widgetType": "medexos-contact-details",
+          "id": "sec0003c",
+          "elType": "container",
+          "isInner": false,
           "settings": {
-            "layout": "map_address",
-            "kicker": "Manufacturing & Trade Office",
-            "heading": "Kotli Loharan, Sialkot",
-            "map_image": {
-              "id": "",
-              "url": "/wp-content/themes/medexos-surgical/assets/medexos-map-placeholder.png"
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
             },
-            "map_alt": "Visual placeholder map showing Kotli Loharan, Sialkot with an unverified Medexos pin (not for directions)",
-            "map_disclaimer": "Visual placeholder only: the Medexos pin shown near Kotli Loharan is unverified and must not be used for directions. A directions link will only be enabled once exact premises coordinates are confirmed.",
-            "verified_maps_url": {
-              "url": ""
+            "css_classes": "subpage-section compact mx-native",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
             },
-            "show_whatsapp": "yes",
-            "show_address": "yes"
+            "html_tag": "section"
           },
-          "elements": []
+          "elements": [
+            {
+              "id": "sec0003b",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "mx-contact-map-grid",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "sec00033",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "css_classes": "mx-contact-map-frame",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    },
+                    "html_tag": "figure"
+                  },
+                  "elements": [
+                    {
+                      "id": "w00031",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": {
+                          "id": "",
+                          "url": "/wp-content/themes/medexos-surgical/assets/medexos-map-placeholder.png",
+                          "alt": "Visual placeholder map showing Kotli Loharan, Sialkot with an unverified Medexos pin (not for directions)"
+                        },
+                        "image_size": "full",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00032",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Visual placeholder only: the Medexos pin shown near Kotli Loharan is unverified and must not be used for directions. A directions link will only be enabled once exact premises coordinates are confirmed.</p>",
+                        "_css_classes": "mx-contact-media-caption"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "sec0003a",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "css_classes": "mx-contact-address-card",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w00034",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Manufacturing & Trade Office",
+                        "header_size": "span",
+                        "_css_classes": "ref-kicker"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00035",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Kotli Loharan, Sialkot",
+                        "header_size": "h2",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00036",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Medexos Surgical Enterprises",
+                        "header_size": "h3",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0002d",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p><strong>Telephone &amp; WhatsApp</strong><br><a href=\"tel:+923296324928\">+92 329 6324928</a></p>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0002e",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p><strong>Email</strong><br><a href=\"mailto:info@medexossurgical.com\">info@medexossurgical.com</a></p>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0002f",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Head Marala Road, Kotli Loharan, Sialkot – 51220, Pakistan</p>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "sec00039",
+                      "elType": "container",
+                      "isInner": false,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": true
+                        },
+                        "css_classes": "actions mx-native-actions",
+                        "flex_gap": {
+                          "unit": "px",
+                          "size": 0,
+                          "column": "0",
+                          "row": "0",
+                          "isLinked": true
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "w00037",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "settings": {
+                            "text": "Instagram",
+                            "link": {
+                              "url": "https://www.instagram.com/medexossurgical/"
+                            },
+                            "_css_classes": "mx-native-button mx-button-white"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w00038",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "settings": {
+                            "text": "LinkedIn",
+                            "link": {
+                              "url": "https://www.linkedin.com/company/medexos-surgical-enterprises/"
+                            },
+                            "_css_classes": "mx-native-button mx-button-white"
+                          },
+                          "elements": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -147,18 +799,261 @@
       },
       "elements": [
         {
-          "id": "w00007",
-          "elType": "widget",
-          "widgetType": "medexos-contact-details",
+          "id": "sec0004c",
+          "elType": "container",
+          "isInner": false,
           "settings": {
-            "layout": "contact_form",
-            "kicker": "Quotation & Enquiry Form",
-            "heading": "Request a wholesale quote, catalogue assistance, or partnership discussion.",
-            "intro": "Select your enquiry type and instrument range below. Include exact catalogue reference codes, target quantities, and destination country for the fastest written response.",
-            "show_whatsapp": "yes",
-            "show_address": "yes"
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "css_classes": "subpage-section compact mx-native",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            },
+            "html_tag": "section",
+            "_element_id": "enquiry-form"
           },
-          "elements": []
+          "elements": [
+            {
+              "id": "sec0004b",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "contact-main-grid",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "sec00046",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "css_classes": "panel content",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w00043",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Quotation & Enquiry Form",
+                        "header_size": "span",
+                        "_css_classes": "ref-kicker"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00044",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Request a wholesale quote, catalogue assistance, or partnership discussion.",
+                        "header_size": "h2",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00045",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Select your enquiry type and instrument range below. Include exact catalogue reference codes, target quantities, and destination country for the fastest written response.</p>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00042",
+                      "elType": "widget",
+                      "widgetType": "shortcode",
+                      "settings": {
+                        "shortcode": "[medexos_contact_form]"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "sec0004a",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "css_classes": "quote-action-card",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w00047",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Direct Medexos Desk",
+                        "header_size": "span",
+                        "_css_classes": "ref-kicker"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00048",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Medexos Surgical Enterprises",
+                        "header_size": "h3",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0003f",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p><strong>Telephone &amp; WhatsApp</strong><br><a href=\"tel:+923296324928\">+92 329 6324928</a></p>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00040",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p><strong>Email</strong><br><a href=\"mailto:info@medexossurgical.com\">info@medexossurgical.com</a></p>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00041",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Head Marala Road, Kotli Loharan, Sialkot – 51220, Pakistan</p>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "sec00049",
+                      "elType": "container",
+                      "isInner": false,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": true
+                        },
+                        "css_classes": "actions mx-native-actions",
+                        "flex_gap": {
+                          "unit": "px",
+                          "size": 0,
+                          "column": "0",
+                          "row": "0",
+                          "isLinked": true
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "w0003e",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "settings": {
+                            "text": "WhatsApp Enquiry",
+                            "link": {
+                              "url": "https://wa.me/923296324928",
+                              "is_external": "on"
+                            },
+                            "_css_classes": "mx-native-button mx-button-navy"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w0003d",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "settings": {
+                            "text": "Catalogue Downloads",
+                            "link": {
+                              "url": "/portfolio/"
+                            },
+                            "_css_classes": "mx-native-button mx-button-crimson"
+                          },
+                          "elements": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     }

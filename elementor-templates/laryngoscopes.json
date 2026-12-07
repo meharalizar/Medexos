@@ -21,19 +21,1049 @@
       },
       "elements": [
         {
-          "id": "w00001",
-          "elType": "widget",
-          "widgetType": "medexos-catalogue-detail",
+          "id": "sec00047",
+          "elType": "container",
+          "isInner": false,
           "settings": {
-            "catalogue_slug": "laryngoscopes",
-            "eyebrow": "Commercial Surgical Catalogue",
-            "custom_intro": "Medexos manufactures reusable AISI 304 stainless steel laryngoscopes built to ISO 7376 handle-to-blade compatibility for anesthesia departments, EMS tenders, and medical equipment distributors. The catalogue organizes conventional 2.5V Halogen/LED and 3.5 mm Fiber Optic Macintosh, Miller, and McCoy Flexi-Tip blades alongside Adult, Child, and Stubby 2x AA battery handles and cased sets.",
-            "show_groups": "yes",
-            "show_checklist": "yes",
-            "show_related_guides": "yes",
-            "quote_btn_label": "Request Quote for This Range"
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "css_classes": "mx-native mx-native-catalogue",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            }
           },
-          "elements": []
+          "elements": [
+            {
+              "id": "sec00010",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "catalogue-pillar-hero",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "html_tag": "section"
+              },
+              "elements": [
+                {
+                  "id": "sec0000e",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "css_classes": "mx-catalogue-intro",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w00007",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Commercial Surgical Catalogue",
+                        "header_size": "span",
+                        "_css_classes": "ref-kicker"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00008",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Laryngoscopes",
+                        "header_size": "h1",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00009",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Medexos manufactures reusable AISI 304 stainless steel laryngoscopes built to ISO 7376 handle-to-blade compatibility for anesthesia departments, EMS tenders, and medical equipment distributors. The catalogue organizes conventional 2.5V Halogen/LED and 3.5 mm Fiber Optic Macintosh, Miller, and McCoy Flexi-Tip blades alongside Adult, Child, and Stubby 2x AA battery handles and cased sets.</p>",
+                        "_css_classes": "hero-lead"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0000a",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Diagnostic &amp; Airway edition · Series: MLY-100 to MLY-700 · Wholesale, Bulk &amp; Distributor Supply</p>",
+                        "_css_classes": "catalogue-spec-bar"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "sec0000d",
+                      "elType": "container",
+                      "isInner": false,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": true
+                        },
+                        "css_classes": "actions mx-native-actions",
+                        "flex_gap": {
+                          "unit": "px",
+                          "size": 0,
+                          "column": "0",
+                          "row": "0",
+                          "isLinked": true
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "w0000b",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "settings": {
+                            "text": "Request Catalogue PDF",
+                            "link": {
+                              "url": "#request-catalogue"
+                            },
+                            "_css_classes": "mx-native-button mx-button-navy"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w0000c",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "settings": {
+                            "text": "Request Quote for This Range",
+                            "link": {
+                              "url": "/contact/?enquiry=quote&catalogue=laryngoscopes"
+                            },
+                            "_css_classes": "mx-native-button mx-button-crimson"
+                          },
+                          "elements": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "w0000f",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "id": "",
+                      "url": "/wp-content/mu-plugins/medexos-core/assets/covers/laryngoscopes.jpg",
+                      "alt": "Laryngoscopes catalogue cover"
+                    },
+                    "image_size": "full",
+                    "_css_classes": "catalogue-cover-frame"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "sec00024",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "subpage-section mx-native",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "html_tag": "section"
+              },
+              "elements": [
+                {
+                  "id": "w00011",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Verified PDF Product Scope",
+                    "header_size": "span",
+                    "_css_classes": "ref-kicker"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00012",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Product Groupings in Laryngoscopes",
+                    "header_size": "h2",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "sec00023",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "css_classes": "spec-group-grid mx-cols-2",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "sec00016",
+                      "elType": "container",
+                      "isInner": false,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": true
+                        },
+                        "css_classes": "spec-group-card",
+                        "flex_gap": {
+                          "unit": "px",
+                          "size": 0,
+                          "column": "0",
+                          "row": "0",
+                          "isLinked": true
+                        },
+                        "html_tag": "article"
+                      },
+                      "elements": [
+                        {
+                          "id": "w00013",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "MLY-100 / 200 / 500",
+                            "header_size": "span",
+                            "_css_classes": "spec-series-code"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w00014",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Macintosh Blades (Standard, Fiber Optic & Integrated FO)",
+                            "header_size": "h3",
+                            "_css_classes": ""
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w00015",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "settings": {
+                            "editor": "<p>Autoclavable AISI 304 curved Macintosh blades across sizes 00 to 4 in conventional lamp, removable 3.5 mm fiber optic, and integrated fiber optic configurations.</p>",
+                            "_css_classes": ""
+                          },
+                          "elements": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "sec0001a",
+                      "elType": "container",
+                      "isInner": false,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": true
+                        },
+                        "css_classes": "spec-group-card",
+                        "flex_gap": {
+                          "unit": "px",
+                          "size": 0,
+                          "column": "0",
+                          "row": "0",
+                          "isLinked": true
+                        },
+                        "html_tag": "article"
+                      },
+                      "elements": [
+                        {
+                          "id": "w00017",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "MLY-300 / MLY-400",
+                            "header_size": "span",
+                            "_css_classes": "spec-series-code"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w00018",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Miller Straight Blades (Infant/Child & Adult FO)",
+                            "header_size": "h3",
+                            "_css_classes": ""
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w00019",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "settings": {
+                            "editor": "<p>Pediatric and adult straight Miller blades (sizes 00 to 3) available in standard illumination (MLY-300) and fiber optic (MLY-400) profiles.</p>",
+                            "_css_classes": ""
+                          },
+                          "elements": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "sec0001e",
+                      "elType": "container",
+                      "isInner": false,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": true
+                        },
+                        "css_classes": "spec-group-card",
+                        "flex_gap": {
+                          "unit": "px",
+                          "size": 0,
+                          "column": "0",
+                          "row": "0",
+                          "isLinked": true
+                        },
+                        "html_tag": "article"
+                      },
+                      "elements": [
+                        {
+                          "id": "w0001b",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "MLY-600 / MLY-700",
+                            "header_size": "span",
+                            "_css_classes": "spec-series-code"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w0001c",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "McCoy Flexi-Tip Difficult Intubation Blades",
+                            "header_size": "h3",
+                            "_css_classes": ""
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w0001d",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "settings": {
+                            "editor": "<p>Hinged lever-controlled Flexi-Tip blades in sizes 1 to 4 with removable or integrated fiber optic light transmission for challenging airway visualization.</p>",
+                            "_css_classes": ""
+                          },
+                          "elements": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "sec00022",
+                      "elType": "container",
+                      "isInner": false,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": true
+                        },
+                        "css_classes": "spec-group-card",
+                        "flex_gap": {
+                          "unit": "px",
+                          "size": 0,
+                          "column": "0",
+                          "row": "0",
+                          "isLinked": true
+                        },
+                        "html_tag": "article"
+                      },
+                      "elements": [
+                        {
+                          "id": "w0001f",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Handles & Sets",
+                            "header_size": "span",
+                            "_css_classes": "spec-series-code"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w00020",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Autoclavable Handles & 3- or 4-Blade Cased Sets",
+                            "header_size": "h3",
+                            "_css_classes": ""
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w00021",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "settings": {
+                            "editor": "<p>ISO 7376 compatible Adult, Child, and Stubby 2x AA handles (2.5V Halogen or LED) supplied individually or packed in hard and soft carry-case sets.</p>",
+                            "_css_classes": ""
+                          },
+                          "elements": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "sec00038",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "subpage-section mx-native",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "html_tag": "section"
+              },
+              "elements": [
+                {
+                  "id": "w00025",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Buyer & Distributor Checklist",
+                    "header_size": "span",
+                    "_css_classes": "ref-kicker"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00026",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "How to Prepare a Quotation Enquiry for This Range",
+                    "header_size": "h2",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "sec00037",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "css_classes": "procurement-flow",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "sec0002a",
+                      "elType": "container",
+                      "isInner": false,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": true
+                        },
+                        "css_classes": "procurement-step",
+                        "flex_gap": {
+                          "unit": "px",
+                          "size": 0,
+                          "column": "0",
+                          "row": "0",
+                          "isLinked": true
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "w00027",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "STEP 01",
+                            "header_size": "span",
+                            "_css_classes": "procurement-step-num"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w00028",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Select blade geometry",
+                            "header_size": "h3",
+                            "_css_classes": ""
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w00029",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "settings": {
+                            "editor": "<p>Choose Macintosh, Miller, or McCoy Flexi-Tip profiles and required sizes (00 through 4).</p>",
+                            "_css_classes": ""
+                          },
+                          "elements": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "sec0002e",
+                      "elType": "container",
+                      "isInner": false,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": true
+                        },
+                        "css_classes": "procurement-step",
+                        "flex_gap": {
+                          "unit": "px",
+                          "size": 0,
+                          "column": "0",
+                          "row": "0",
+                          "isLinked": true
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "w0002b",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "STEP 02",
+                            "header_size": "span",
+                            "_css_classes": "procurement-step-num"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w0002c",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Confirm illumination",
+                            "header_size": "h3",
+                            "_css_classes": ""
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w0002d",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "settings": {
+                            "editor": "<p>Specify conventional 2.5V Halogen/LED vs. 3.5 mm removable or integrated Fiber Optic.</p>",
+                            "_css_classes": ""
+                          },
+                          "elements": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "sec00032",
+                      "elType": "container",
+                      "isInner": false,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": true
+                        },
+                        "css_classes": "procurement-step",
+                        "flex_gap": {
+                          "unit": "px",
+                          "size": 0,
+                          "column": "0",
+                          "row": "0",
+                          "isLinked": true
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "w0002f",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "STEP 03",
+                            "header_size": "span",
+                            "_css_classes": "procurement-step-num"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w00030",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Match handle format",
+                            "header_size": "h3",
+                            "_css_classes": ""
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w00031",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "settings": {
+                            "editor": "<p>Select Adult, Child, or Stubby 2x AA handles with ISO 7376 green-spec or standard fitting.</p>",
+                            "_css_classes": ""
+                          },
+                          "elements": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "sec00036",
+                      "elType": "container",
+                      "isInner": false,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": true
+                        },
+                        "css_classes": "procurement-step",
+                        "flex_gap": {
+                          "unit": "px",
+                          "size": 0,
+                          "column": "0",
+                          "row": "0",
+                          "isLinked": true
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "w00033",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "STEP 04",
+                            "header_size": "span",
+                            "_css_classes": "procurement-step-num"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w00034",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Specify sets or spares",
+                            "header_size": "h3",
+                            "_css_classes": ""
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w00035",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "settings": {
+                            "editor": "<p>Clarify 3- or 4-blade hard/soft case sets vs. bulk spare blades for tender quotation.</p>",
+                            "_css_classes": ""
+                          },
+                          "elements": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "sec00046",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "subpage-section mx-native",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "html_tag": "section"
+              },
+              "elements": [
+                {
+                  "id": "w00039",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Supporting Procurement Guides",
+                    "header_size": "span",
+                    "_css_classes": "ref-kicker"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0003a",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Helpful Pre-Order Reading",
+                    "header_size": "h2",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "sec00045",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "css_classes": "spec-group-grid mx-cols-2",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "sec0003f",
+                      "elType": "container",
+                      "isInner": false,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": true
+                        },
+                        "css_classes": "spec-group-card",
+                        "flex_gap": {
+                          "unit": "px",
+                          "size": 0,
+                          "column": "0",
+                          "row": "0",
+                          "isLinked": true
+                        },
+                        "html_tag": "article"
+                      },
+                      "elements": [
+                        {
+                          "id": "w0003b",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Buying Guide",
+                            "header_size": "span",
+                            "_css_classes": "spec-series-code"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w0003c",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Surgical Instrument Buying Guide",
+                            "header_size": "h3",
+                            "_css_classes": ""
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w0003d",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "settings": {
+                            "editor": "<p>A useful purchasing enquiry starts with a precise instrument reference. Use this guide to turn a general list into a request Medexos can review item by item.</p>",
+                            "_css_classes": ""
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w0003e",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "settings": {
+                            "text": "Read procurement guide",
+                            "link": {
+                              "url": "/surgical-instrument-buying-guide/"
+                            },
+                            "_css_classes": "mx-native-button mx-button-link"
+                          },
+                          "elements": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "sec00044",
+                      "elType": "container",
+                      "isInner": false,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": true
+                        },
+                        "css_classes": "spec-group-card",
+                        "flex_gap": {
+                          "unit": "px",
+                          "size": 0,
+                          "column": "0",
+                          "row": "0",
+                          "isLinked": true
+                        },
+                        "html_tag": "article"
+                      },
+                      "elements": [
+                        {
+                          "id": "w00040",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Buying Guide",
+                            "header_size": "span",
+                            "_css_classes": "spec-series-code"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w00041",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Surgical Instrument Distributor Guide",
+                            "header_size": "h3",
+                            "_css_classes": ""
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w00042",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "settings": {
+                            "editor": "<p>A distribution enquiry is easier to review when it explains your market and priorities and identifies the instrument ranges you want to assess first.</p>",
+                            "_css_classes": ""
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w00043",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "settings": {
+                            "text": "Read procurement guide",
+                            "link": {
+                              "url": "/surgical-instrument-distributor-guide/"
+                            },
+                            "_css_classes": "mx-native-button mx-button-link"
+                          },
+                          "elements": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -86,20 +1116,234 @@
       },
       "elements": [
         {
-          "id": "w00005",
-          "elType": "widget",
-          "widgetType": "medexos-contact-details",
+          "id": "sec00059",
+          "elType": "container",
+          "isInner": false,
           "settings": {
-            "layout": "cta_band",
-            "kicker": "Feel free to send us a request",
-            "heading": "Have a question?\nWe're here to help.",
-            "intro": "Reach our team in Sialkot via WhatsApp, telephone, email, or our structured Contact & Quotation page.",
-            "sub_heading": "Let's talk about your requirements.",
-            "sub_body": "Our team assists with product specifications, approved catalogue PDF requests, and wholesale or distributor quotations.",
-            "show_whatsapp": "yes",
-            "show_address": "yes"
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "css_classes": "ref-contact mx-native",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            },
+            "html_tag": "section",
+            "_element_id": "contact"
           },
-          "elements": []
+          "elements": [
+            {
+              "id": "sec00058",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "ref-contact-panel",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "sec00051",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "css_classes": "mx-contact-cta-intro",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w0004e",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Feel free to send us a request",
+                        "header_size": "span",
+                        "_css_classes": "ref-kicker"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0004f",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Have a question?\nWe're here to help.",
+                        "header_size": "h2",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00050",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Reach our team in Sialkot via WhatsApp, telephone, email, or our structured Contact &amp; Quotation page.</p>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "sec00057",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "css_classes": "mx-contact-cta-actions",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w00052",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Let's talk about your requirements.",
+                        "header_size": "h3",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00053",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Our team assists with product specifications, approved catalogue PDF requests, and wholesale or distributor quotations.</p>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "sec00056",
+                      "elType": "container",
+                      "isInner": false,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": true
+                        },
+                        "css_classes": "actions mx-native-actions",
+                        "flex_gap": {
+                          "unit": "px",
+                          "size": 0,
+                          "column": "0",
+                          "row": "0",
+                          "isLinked": true
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "w00049",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "settings": {
+                            "text": "WhatsApp Enquiry",
+                            "link": {
+                              "url": "https://wa.me/923296324928",
+                              "is_external": "on"
+                            },
+                            "_css_classes": "mx-native-button mx-button-navy"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w00054",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "settings": {
+                            "text": "Contact & Quote",
+                            "link": {
+                              "url": "/contact/"
+                            },
+                            "_css_classes": "mx-native-button mx-button-white"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w00055",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "settings": {
+                            "text": "+92 329 6324928",
+                            "link": {
+                              "url": "tel:+923296324928"
+                            },
+                            "_css_classes": "mx-native-button mx-button-white"
+                          },
+                          "elements": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     }

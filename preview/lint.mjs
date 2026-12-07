@@ -34,6 +34,8 @@ const ALLOWED_WIDGETS = new Set([
 	'heading',
 	'text-editor',
 	'image',
+	'button',
+	'shortcode',
 ]);
 
 async function collectPhpFiles(dir, out = []) {
@@ -185,7 +187,7 @@ async function lintElementorTree(fileName, contentArray, isDraft = false) {
 					customMedexosWidgets += 1;
 				}
 				// Validate internal links on widget settings
-				for (const linkKey of ['primary_btn_link', 'secondary_btn_link', 'link_url']) {
+				for (const linkKey of ['primary_btn_link', 'secondary_btn_link', 'link_url', 'link']) {
 					const rawUrl = el.settings?.[linkKey]?.url;
 					if (typeof rawUrl === 'string' && rawUrl.startsWith('/')) {
 						const targetPath = rawUrl.split('?')[0].split('#')[0];
@@ -239,9 +241,6 @@ async function lintElementorTree(fileName, contentArray, isDraft = false) {
 		await fs.access(imgPath);
 	}
 
-	if (!isDraft && customMedexosWidgets < 1) {
-		throw new Error(`${fileName}: expected genuine Medexos Elementor widgets`);
-	}
 
 	if (!isDraft && JSON.stringify(contentArray).includes('REVIEW REQUIRED')) {
 		throw new Error(`${fileName}: public-facing template must not contain unresolved REVIEW REQUIRED markers`);

@@ -21,45 +21,207 @@
       },
       "elements": [
         {
-          "id": "w00004",
-          "elType": "widget",
-          "widgetType": "medexos-image-content",
+          "id": "sec00011",
+          "elType": "container",
+          "isInner": false,
           "settings": {
-            "variant": "audience_left",
-            "section_heading": "For B2B / Sales",
-            "number_badge": "02",
-            "heading": "Your partner for surgical instrument enquiries.",
-            "body_primary": "Looking for a dependable surgical instrument manufacturer and wholesale supplier? Explore our commercial partnership model or request quotations for bulk and distributor supply.",
-            "checklist": [
-              {
-                "_id": "r00001",
-                "text": "Wholesale and distributor quotations"
-              },
-              {
-                "_id": "r00002",
-                "text": "Complete specialty catalogue PDFs"
-              },
-              {
-                "_id": "r00003",
-                "text": "Structured B2B & OEM enquiries"
-              }
-            ],
-            "image": {
-              "id": "",
-              "url": "/wp-content/themes/medexos-surgical/assets/b2b-consultant.jpg"
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
             },
-            "image_alt": "Medical equipment B2B consultant in a surgical instruments showroom",
-            "primary_btn_text": "For B2B / Sales",
-            "primary_btn_link": {
-              "url": "/for-b2b-sales/"
+            "css_classes": "audience mx-native reverse",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
             },
-            "primary_btn_style": "navy",
-            "secondary_btn_text": "B2B Partnerships",
-            "secondary_btn_link": {
-              "url": "/b2b-partnerships/"
-            }
+            "html_tag": "section"
           },
-          "elements": []
+          "elements": [
+            {
+              "id": "w0000e",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "For B2B / Sales",
+                "header_size": "h2",
+                "_css_classes": ""
+              },
+              "elements": []
+            },
+            {
+              "id": "sec00010",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "audience-panel",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "sec0000f",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "css_classes": "audience-copy",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w00006",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "02",
+                        "header_size": "span",
+                        "_css_classes": "audience-num"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00007",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Your partner for surgical instrument enquiries.",
+                        "header_size": "h3",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00008",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Looking for a dependable surgical instrument manufacturer and wholesale supplier? Explore our commercial partnership model or request quotations for bulk and distributor supply.</p>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00009",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<ul class=\"checks\"><li>Wholesale and distributor quotations</li><li>Complete specialty catalogue PDFs</li><li>Structured B2B &amp; OEM enquiries</li></ul>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "sec0000c",
+                      "elType": "container",
+                      "isInner": false,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": true
+                        },
+                        "css_classes": "actions mx-native-actions",
+                        "flex_gap": {
+                          "unit": "px",
+                          "size": 0,
+                          "column": "0",
+                          "row": "0",
+                          "isLinked": true
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "w0000a",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "settings": {
+                            "text": "For B2B / Sales",
+                            "link": {
+                              "url": "/for-b2b-sales/"
+                            },
+                            "_css_classes": "mx-native-button mx-button-navy"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w0000b",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "settings": {
+                            "text": "B2B Partnerships",
+                            "link": {
+                              "url": "/b2b-partnerships/"
+                            },
+                            "_css_classes": "mx-native-button mx-button-white"
+                          },
+                          "elements": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "w0000d",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "id": "",
+                      "url": "/wp-content/themes/medexos-surgical/assets/b2b-consultant.jpg",
+                      "alt": "Medical equipment B2B consultant in a surgical instruments showroom"
+                    },
+                    "image_size": "full",
+                    "_css_classes": "mx-audience-image"
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
         }
       ]
     }

@@ -197,6 +197,7 @@ function medexos_updater_run($args = array()) {
 	}
 
 	$dry_run            = !empty($args['dry_run']);
+	$replace_existing   = !empty($args['replace_existing']);
 	$overwrite_rankmath = !empty($args['overwrite_rankmath']);
 	$publish_legal      = !empty($args['publish_legal_pages']);
 	$legal_slugs        = array('legal-notice', 'privacy-policy', 'terms-and-conditions');
@@ -218,6 +219,7 @@ function medexos_updater_run($args = array()) {
 		'created_at' => gmdate('c'),
 		'version'    => $release_ver,
 		'posts'      => array(),
+		'created'    => array(),
 	);
 
 	$capture_backup = function ($post) use (&$backup_snapshot, &$report) {
@@ -234,11 +236,20 @@ function medexos_updater_run($args = array()) {
 			'_elementor_template_type'=> (string) get_post_meta($pid, '_elementor_template_type', true),
 			'_elementor_version'      => (string) get_post_meta($pid, '_elementor_version', true),
 			'_elementor_data'         => (string) get_post_meta($pid, '_elementor_data', true),
+			'_medexos_seo_guide'      => (string) get_post_meta($pid, '_medexos_seo_guide', true),
+			'_medexos_release_slug'   => (string) get_post_meta($pid, '_medexos_release_slug', true),
+			'_medexos_release_version' => (string) get_post_meta($pid, '_medexos_release_version', true),
 			'rank_math_title'         => (string) get_post_meta($pid, 'rank_math_title', true),
 			'rank_math_description'   => (string) get_post_meta($pid, 'rank_math_description', true),
 			'rank_math_focus_keyword' => (string) get_post_meta($pid, 'rank_math_focus_keyword', true),
 		);
 		$report['backup_ids'][] = $pid;
+		update_option(MEDEXOS_BACKUP_OPTION_KEY, $backup_snapshot, false);
+	};
+
+	$record_created = function ($id) use (&$backup_snapshot) {
+		$backup_snapshot['created'][] = (int) $id;
+		update_option(MEDEXOS_BACKUP_OPTION_KEY, $backup_snapshot, false);
 	};
 
 	// 1. Sync all 22 WordPress pages in place by slug
@@ -254,6 +265,17 @@ function medexos_updater_run($args = array()) {
 			: array();
 		$has_el      = !empty($el_nodes);
 		$html_body   = (string) ($page_spec['content_html'] ?? '');
+
+		if ($existing && !$replace_existing && (
+			trim((string) $existing->post_content) !== '' ||
+			trim((string) get_post_meta($existing->ID, '_elementor_data', true)) !== ''
+		)) {
+			$report['counts']['skipped']++;
+			$report['pages'][] = array(
+				'slug' => $slug, 'action' => 'preserve_existing', 'id' => $existing->ID, 'status' => $existing->post_status,
+			);
+			continue;
+		}
 
 		if ($existing) {
 			$will_publish_legal = $publish_legal && in_array($slug, $legal_slugs, true) && $existing->post_status !== 'publish';
@@ -272,7 +294,7 @@ function medexos_updater_run($args = array()) {
 				// Preserve existing ID, post_name (URL), post_parent, and post_status (unless publish_legal_pages is explicitly checked).
 				$update_payload = array(
 					'ID'           => $existing->ID,
-					'post_content' => $html_body,
+					'post_content' => wp_slash($html_body),
 				);
 				if ($will_publish_legal) {
 					$update_payload['post_status'] = 'publish';
@@ -300,7 +322,7 @@ function medexos_updater_run($args = array()) {
 				'post_name'    => $slug,
 				'post_title'   => $title,
 				'post_status'  => $init_status,
-				'post_content' => $html_body,
+				'post_content' => wp_slash($html_body),
 			), true);
 
 			if (is_wp_error($post_id) || !$post_id) {
@@ -308,6 +330,7 @@ function medexos_updater_run($args = array()) {
 				continue;
 			}
 
+			$record_created($post_id);
 			$report['pages'][] = array(
 				'slug'   => $slug,
 				'action' => 'created',
@@ -357,6 +380,12 @@ function medexos_updater_run($args = array()) {
 			$el_nodes = medexos_updater_resolve_elementor_refs($block['elementor_data'] ?? array());
 			$el_json  = wp_json_encode($el_nodes, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
 
+			if ($existing && !$replace_existing) {
+				$report['counts']['skipped']++;
+				$report['blocks'][] = array('slug' => $slug, 'action' => 'preserve_existing', 'id' => $existing->ID);
+				continue;
+			}
+
 			if ($existing) {
 				$report['counts']['updated']++;
 				$report['blocks'][] = array('slug' => $slug, 'action' => 'update_in_place', 'id' => $existing->ID);
@@ -380,6 +409,7 @@ function medexos_updater_run($args = array()) {
 					'post_status' => 'publish',
 				), true);
 				if (!is_wp_error($bid) && $bid) {
+					$record_created($bid);
 					update_post_meta($bid, '_elementor_edit_mode', 'builder');
 					update_post_meta($bid, '_elementor_template_type', 'section');
 					update_post_meta($bid, '_elementor_version', '3.25.0');
@@ -401,6 +431,12 @@ function medexos_updater_run($args = array()) {
 			$existing = medexos_updater_find_by_slug($slug, 'medexos_layout');
 			$el_nodes = medexos_updater_resolve_elementor_refs($layout['elementor_data'] ?? array());
 			$el_json  = wp_json_encode($el_nodes, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
+
+			if ($existing && !$replace_existing) {
+				$report['counts']['skipped']++;
+				$report['layouts'][] = array('slug' => $slug, 'action' => 'preserve_existing', 'id' => $existing->ID);
+				continue;
+			}
 
 			if ($existing) {
 				$report['counts']['updated']++;
@@ -425,10 +461,12 @@ function medexos_updater_run($args = array()) {
 					'post_status' => 'publish',
 				), true);
 				if (!is_wp_error($lid) && $lid) {
+					$record_created($lid);
 					update_post_meta($lid, '_elementor_edit_mode', 'builder');
 					update_post_meta($lid, '_elementor_template_type', 'section');
 					update_post_meta($lid, '_elementor_version', '3.25.0');
 					update_post_meta($lid, '_elementor_data', wp_slash($el_json));
+					update_post_meta($lid, '_medexos_layout_region', sanitize_key($layout['region'] ?? ''));
 					$report['layouts'][] = array('slug' => $slug, 'action' => 'created', 'id' => (int) $lid);
 				}
 			}
@@ -436,9 +474,6 @@ function medexos_updater_run($args = array()) {
 	}
 
 	if (!$dry_run) {
-		if (!empty($backup_snapshot['posts'])) {
-			update_option(MEDEXOS_BACKUP_OPTION_KEY, $backup_snapshot, false);
-		}
 		if (did_action('elementor/loaded') && class_exists('\Elementor\Plugin') && isset(\Elementor\Plugin::$instance->files_manager)) {
 			\Elementor\Plugin::$instance->files_manager->clear_cache();
 		}
@@ -454,19 +489,19 @@ function medexos_updater_run($args = array()) {
  */
 function medexos_updater_rollback() {
 	$snapshot = get_option(MEDEXOS_BACKUP_OPTION_KEY, null);
-	if (!is_array($snapshot) || empty($snapshot['posts'])) {
+	if (!is_array($snapshot) || (empty($snapshot['posts']) && empty($snapshot['created']))) {
 		return new WP_Error('medexos_no_backup', __('No pre-update backup snapshot is stored on this site.', 'medexos'));
 	}
 
 	$restored = 0;
-	foreach ($snapshot['posts'] as $pid => $entry) {
+	foreach (($snapshot['posts'] ?? array()) as $pid => $entry) {
 		$post = get_post((int) $pid);
 		if (!$post) {
 			continue;
 		}
 		wp_update_post(array(
 			'ID'           => (int) $pid,
-			'post_content' => (string) ($entry['post_content'] ?? ''),
+			'post_content' => wp_slash((string) ($entry['post_content'] ?? '')),
 			'post_status'  => (string) ($entry['post_status'] ?? $post->post_status),
 		));
 
@@ -475,6 +510,9 @@ function medexos_updater_rollback() {
 			'_elementor_edit_mode',
 			'_elementor_template_type',
 			'_elementor_version',
+			'_medexos_seo_guide',
+			'_medexos_release_slug',
+			'_medexos_release_version',
 			'rank_math_title',
 			'rank_math_description',
 			'rank_math_focus_keyword',
@@ -493,6 +531,12 @@ function medexos_updater_rollback() {
 		}
 
 		$restored++;
+	}
+
+	foreach (array_reverse($snapshot['created'] ?? array()) as $created_id) {
+		if (get_post_status($created_id) && get_post_status($created_id) !== 'trash' && wp_trash_post($created_id)) {
+			$restored++;
+		}
 	}
 
 	if (did_action('elementor/loaded') && class_exists('\Elementor\Plugin') && isset(\Elementor\Plugin::$instance->files_manager)) {
@@ -533,6 +577,7 @@ function medexos_updater_render_admin_page() {
 		$res = medexos_updater_run(array(
 			'dry_run'             => true,
 			'overwrite_rankmath'  => !empty($_POST['overwrite_rankmath']),
+			'replace_existing'   => !empty($_POST['replace_existing']),
 			'publish_legal_pages' => !empty($_POST['publish_legal_pages']),
 		));
 		if (is_wp_error($res)) {
@@ -545,6 +590,7 @@ function medexos_updater_render_admin_page() {
 		$res = medexos_updater_run(array(
 			'dry_run'             => false,
 			'overwrite_rankmath'  => !empty($_POST['overwrite_rankmath']),
+			'replace_existing'   => !empty($_POST['replace_existing']),
 			'publish_legal_pages' => !empty($_POST['publish_legal_pages']),
 		));
 		if (is_wp_error($res)) {
@@ -570,7 +616,7 @@ function medexos_updater_render_admin_page() {
 	?>
 	<div class="wrap">
 		<h1><?php esc_html_e('Medexos Existing-Site Release Updater', 'medexos'); ?></h1>
-		<p><?php esc_html_e('Updates existing Medexos sites cleanly in place by matching all 22 pages, 9 Reusable Blocks, and 2 Shared Layouts by slug. Preserves page IDs, URLs, publication statuses, saved Theme Options, and Rank Math overrides. Safe to run multiple times with zero duplicates.', 'medexos'); ?></p>
+		<p><?php esc_html_e('Updates existing Medexos sites cleanly in place by matching all 22 pages, 9 Reusable Blocks, and 3 Shared Layouts by slug. Preserves page IDs, URLs, publication statuses, saved Theme Options, and Rank Math overrides. Safe to run multiple times with zero duplicates.', 'medexos'); ?></p>
 
 		<?php if ($notice !== '') : ?>
 			<div class="notice notice-success"><p><?php echo esc_html($notice); ?></p></div>
@@ -583,7 +629,7 @@ function medexos_updater_render_admin_page() {
 			<?php wp_nonce_field('medexos_release_updater_action'); ?>
 			<p>
 				<label>
-					<input type="checkbox" name="publish_legal_pages" value="1" checked="checked">
+					<input type="checkbox" name="publish_legal_pages" value="1">
 					<?php esc_html_e('Publish Legal Notice, Privacy Policy, and Terms and Conditions on staging if currently Draft (all other existing page statuses remain preserved)', 'medexos'); ?>
 				</label>
 			</p>
@@ -591,6 +637,12 @@ function medexos_updater_render_admin_page() {
 				<label>
 					<input type="checkbox" name="overwrite_rankmath" value="1">
 					<?php esc_html_e('Overwrite existing Rank Math SEO titles, descriptions, and focus keywords (unchecked by default to preserve administrator edits)', 'medexos'); ?>
+				</label>
+			</p>
+			<p>
+				<label>
+					<input type="checkbox" name="replace_existing" value="1" <?php checked(!empty($_POST['replace_existing'])); ?>>
+					<?php esc_html_e('Replace the content and Elementor layouts of matched pages, blocks, and shared layouts with this release. Leave unchecked to preserve existing edits.', 'medexos'); ?>
 				</label>
 			</p>
 			<p>
@@ -603,12 +655,12 @@ function medexos_updater_render_admin_page() {
 			</p>
 		</form>
 
-		<?php if (is_array($snapshot) && !empty($snapshot['posts'])) : ?>
+		<?php if (is_array($snapshot) && (!empty($snapshot['posts']) || !empty($snapshot['created']))) : ?>
 			<form method="post" style="margin:20px 0;background:#fff8e5;border:1px solid #dba617;padding:16px 20px;max-width:860px;">
 				<?php wp_nonce_field('medexos_release_rollback_action'); ?>
 				<p>
 					<strong><?php esc_html_e('Pre-Update Backup Snapshot Ready:', 'medexos'); ?></strong>
-					<?php echo esc_html(sprintf(__('%d updated posts backed up on %s (UTC).', 'medexos'), count($snapshot['posts']), $snapshot['created_at'] ?? '')); ?>
+					<?php echo esc_html(sprintf(__('%d updated posts backed up on %s (UTC).', 'medexos'), count($snapshot['posts'] ?? array()), $snapshot['created_at'] ?? '')); ?>
 				</p>
 				<p>
 					<button type="submit" name="medexos_updater_rollback" value="1" class="button">
@@ -676,6 +728,7 @@ if (defined('WP_CLI') && WP_CLI) {
 		$res           = medexos_updater_run(array(
 			'dry_run'             => $dry_run,
 			'overwrite_rankmath'  => $overwrite,
+			'replace_existing'   => !empty($assoc_args['replace-existing']),
 			'publish_legal_pages' => $publish_legal,
 		));
 

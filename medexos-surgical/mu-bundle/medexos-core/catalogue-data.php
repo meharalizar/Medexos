@@ -277,15 +277,16 @@ function medexos_core_get_approved_pdf_url($slug) {
 		return '';
 	}
 
-	// Optional admin override stored in WordPress options (validated as HTTPS/HTTP URL).
+	// These URLs are sent in email, so validating them must not depend on server DNS.
 	$override = trim((string) get_option('medexos_pdf_' . $slug, ''));
-	if ($override !== '' && wp_http_validate_url($override)) {
+	$parts = wp_parse_url($override);
+	if (filter_var($override, FILTER_VALIDATE_URL) && in_array($parts['scheme'] ?? '', array('https', 'http'), true) && !isset($parts['user'])) {
 		return $override;
 	}
 
 	// Default verified server-side URL from catalogue-links.json.
 	$default_url = isset($all[$slug]['pdf_url']) ? trim((string) $all[$slug]['pdf_url']) : '';
-	if ($default_url !== '' && wp_http_validate_url($default_url)) {
+	if ($default_url !== '') {
 		return $default_url;
 	}
 

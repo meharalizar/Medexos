@@ -1745,3 +1745,225 @@
 		width: min(1370px, calc(100% - 24px));
 	}
 }
+
+/* Keep the original grid and panel styles when Elementor owns the content. */
+body .elementor .mx-native.e-con {
+	width: min(1370px, calc(100% - 32px));
+	margin-inline: auto;
+}
+
+body .mx-native .mx-native.e-con {
+	width: 100%;
+}
+
+body .mx-native.hero.e-con {
+	gap: 24px;
+}
+
+body .mx-native .hero-copy.e-con {
+	border-radius: var(--mx-radius);
+}
+
+body .mx-native .hero-copy.e-con,
+body .mx-native .catalogue-pillar-hero.e-con {
+	padding: clamp(32px, 4.5vw, 64px);
+}
+
+body .mx-native.ref-intro.e-con {
+	gap: clamp(36px, 6vw, 88px);
+	padding-block: clamp(72px, 8vw, 120px);
+}
+
+body .mx-native.audience.e-con {
+	padding-block: 24px 116px;
+}
+
+body .mx-native .audience-panel.e-con {
+	gap: clamp(32px, 6vw, 76px);
+	padding: clamp(36px, 4.5vw, 64px) clamp(28px, 5.5vw, 72px);
+}
+
+body .mx-native.portfolio.e-con {
+	padding-block: 24px 112px;
+}
+
+body .mx-native .portfolio-head.e-con {
+	display: flex;
+	flex-flow: row wrap;
+	gap: 24px;
+}
+
+body .mx-native .catalogue-pillar-hero.e-con {
+	gap: clamp(28px, 4.5vw, 56px);
+}
+
+body .mx-native :is(.spec-group-grid, .procurement-flow, .cards).e-con {
+	gap: 22px;
+}
+
+body .mx-native .card-body.e-con {
+	padding: 24px;
+}
+
+body .mx-native .spec-group-card.e-con {
+	padding: 28px 26px;
+}
+
+body .mx-native .procurement-step.e-con {
+	padding: 24px 22px;
+}
+
+body .mx-native .mx-contact-white-card.e-con,
+body .mx-native .mx-contact-address-card.e-con,
+body .mx-native .mx-owner-intro-copy.e-con,
+body .mx-native .ref-contact-panel.e-con,
+body .mx-native .quote-action-card.e-con,
+body .mx-native .contact-main-grid .content.e-con {
+	padding: clamp(24px, 4vw, 52px);
+	gap: 16px;
+}
+
+body .mx-native :is(.mx-contact-owner-panel, .mx-contact-map-grid, .mx-contact-split-hero, .contact-main-grid).e-con {
+	gap: 24px;
+}
+
+body .elementor .mx-native .elementor-heading-title {
+	color: var(--mx-navy);
+	font-family: var(--mx-font-display);
+}
+
+body .elementor .mx-native .elementor-widget-text-editor {
+	color: var(--mx-muted);
+	font-family: inherit;
+}
+
+body .elementor .mx-native.ref-contact .elementor-heading-title,
+body .elementor .mx-native.ref-contact .elementor-widget-text-editor {
+	color: inherit;
+}
+
+body .elementor .mx-native .hero-kicker .elementor-heading-title {
+	font-weight: 600;
+	font-size: 0.9375rem;
+	line-height: 1.6;
+}
+
+body .elementor .mx-native.hero .elementor-button {
+	min-height: 46px;
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+}
+
+body .elementor .mx-native.hero .elementor-button::after {
+	content: "→" / "";
+}
+
+body .elementor .mx-native.hero h1 span {
+	color: var(--mx-ink);
+}
+
+body .mx-native:is(.hero, .ref-intro, .mx-contact-split-hero),
+body .mx-native :is(.audience-panel, .spec-group-grid, .procurement-flow, .catalogue-pillar-hero, .cards, .mx-contact-owner-panel, .mx-contact-map-grid, .contact-main-grid, .ref-contact-panel).e-con {
+	display: grid;
+}
+
+body .mx-native .e-con > .elementor-element,
+body .mx-native.e-con > .elementor-element {
+	min-width: 0;
+	width: auto;
+}
+
+body .mx-native :is(.spec-group-card, .procurement-step).e-con {
+	gap: 10px;
+}
+
+body .mx-native :is(.hero-art, .hero-art .elementor-widget-container) {
+	height: 100%;
+}
+
+body .mx-native .mx-native-actions.e-con {
+	flex-direction: row;
+	flex-wrap: wrap;
+	gap: 12px;
+}
+
+body .elementor .mx-native-button .elementor-button {
+	background: var(--mx-navy);
+	color: var(--mx-white);
+	font-family: var(--mx-font-display);
+	font-weight: 600;
+	border-radius: 9999px;
+	padding: 13px 26px;
+}
+
+body .elementor .mx-button-crimson .elementor-button {
+	background: var(--mx-crimson);
+}
+
+body .elementor .mx-button-tint .elementor-button {
+	background: var(--mx-surface-tint);
+	color: var(--mx-navy);
+	border: 1px solid var(--mx-border-strong);
+}
+
+body .elementor .mx-button-white .elementor-button {
+	background: var(--mx-white);
+	color: var(--mx-navy);
+	border: 1px solid var(--mx-border);
+}
+
+body .elementor .mx-button-link .elementor-button {
+	background: transparent;
+	color: var(--mx-navy);
+	padding: 0;
+	text-align: left;
+}
+
+body .elementor .mx-native-button .elementor-button:hover,
+body .elementor .mx-native-button .elementor-button:focus-visible {
+	background: var(--mx-navy-deep, #062c48);
+	color: var(--mx-white);
+}
+
+.mx-native .mx-owner-brand-logo img {
+	max-width: 180px;
+}
+
+.mx-native .mx-native-catalogue-cover img {
+	display: block;
+	width: 100%;
+	height: 240px;
+	object-fit: contain;
+}
+
+@media (max-width: 1024px) {
+	body .mx-native.e-con .cards.e-con {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 960px) {
+	body .mx-native.ref-intro.e-con {
+		padding-block: 64px 56px;
+		gap: 32px;
+	}
+
+	body .mx-native.audience.e-con {
+		padding-block: 20px 64px;
+	}
+
+	body .mx-native .audience-panel.e-con {
+		padding: 32px 26px;
+	}
+
+	body .mx-native.portfolio.e-con {
+		padding-block: 20px 68px;
+	}
+}
+
+@media (max-width: 640px) {
+	body .mx-native.e-con .cards.e-con {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}

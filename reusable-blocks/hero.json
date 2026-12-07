@@ -21,27 +21,159 @@
       },
       "elements": [
         {
-          "id": "w00001",
-          "elType": "widget",
-          "widgetType": "medexos-hero",
+          "id": "sec0000b",
+          "elType": "container",
+          "isInner": false,
           "settings": {
-            "kicker": "Your partner for surgical instruments and manufacturing enquiries.",
-            "headline_primary": "MEDEXOS.",
-            "headline_secondary": "surgical\ninstruments.",
-            "lead_text": "Explore seven dedicated surgical instrument and veterinary orthopedic catalogues, backed by responsive specification and wholesale B2B support from Sialkot.",
-            "primary_btn_text": "Who we are",
-            "primary_btn_link": {
-              "url": "/who-we-are/"
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
             },
-            "secondary_btn_text": "Catalogue downloads",
-            "secondary_btn_link": {
-              "url": "/portfolio/"
+            "css_classes": "hero mx-native mx-native-hero",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
             },
-            "use_global_hero": "yes",
-            "focal_desktop_override": "inherit",
-            "focal_mobile_override": "inherit"
+            "html_tag": "section"
           },
-          "elements": []
+          "elements": [
+            {
+              "id": "sec00009",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "panel hero-copy",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "w00003",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Your partner for surgical instruments and manufacturing enquiries.",
+                    "header_size": "p",
+                    "_css_classes": "hero-kicker"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00004",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "MEDEXOS. <span>surgical<br>instruments.</span>",
+                    "header_size": "h1",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00005",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Explore seven dedicated surgical instrument and veterinary orthopedic catalogues, backed by responsive specification and wholesale B2B support from Sialkot.</p>",
+                    "_css_classes": "hero-lead"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "sec00008",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "css_classes": "actions mx-native-actions",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w00006",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Who we are",
+                        "link": {
+                          "url": "/who-we-are/"
+                        },
+                        "_css_classes": "mx-native-button mx-button-navy"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00007",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Catalogue downloads",
+                        "link": {
+                          "url": "/portfolio/"
+                        },
+                        "_css_classes": "mx-native-button mx-button-tint"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "w0000a",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "id": "",
+                  "url": "/wp-content/themes/medexos-surgical/assets/medexos-homepage-hero-clean.png",
+                  "alt": "Precision stainless steel instrument joint with technical drawings"
+                },
+                "image_size": "full",
+                "_css_classes": "panel hero-art mx-hero-clean-media mx-native-hero-image"
+              },
+              "elements": []
+            }
+          ]
         }
       ]
     }

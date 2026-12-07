@@ -3,19 +3,19 @@
 Author: **Ali Zar**  
 Client: **Medexos Surgical Enterprises** (Head Marala Road, Kotli Loharan, Sialkot – 51220, Pakistan)
 
-## Repository & Deliverable Structure (v2.0.2 Staging Release)
+## Repository & Deliverable Structure (v2.0.3 Staging Release)
 
-- `medexos-surgical/` — Installable WordPress theme (`Version 2.0.2`, `Author: Ali Zar`) with **Appearance -> Medexos Theme Options** (Branding, Header, Contact + legacy WhatsApp migration, Homepage Hero, Footer, Header & Footer Layout Manager, JSON Export/Import), Footer Columns 1–4, optional Catalogue Sidebar, 4 native WordPress widgets, buying guides excluded from header/footer menus, and explicit MU-plugin installer (**Appearance -> Medexos MU Setup**).
-- `mu-plugins/` — Source for the **Medexos Core** must-use plugin (`Version 2.0.2`, `medexos-mu-loader.php` + `medexos-core/`), consolidating:
-  - **10 custom Elementor Free widgets** in the `Medexos Surgical` category, including the DOPPKON-aligned Contact hero card, Muhammad Omer portrait-and-introduction section (with separate undistorted Medexos logo), and visual placeholder map/address layout
+- `medexos-surgical/` — Installable WordPress theme (`Version 2.0.3`, `Author: Ali Zar`) with **Appearance -> Medexos Theme Options** (Branding, Header, Contact + legacy WhatsApp migration, Homepage Hero, Footer, Header & Footer Layout Manager, JSON Export/Import), Footer Columns 1–4, optional Catalogue Sidebar, 4 native WordPress widgets, buying guides excluded from header/footer menus, and explicit MU-plugin installer (**Appearance -> Medexos MU Setup**).
+- `mu-plugins/` — Source for the **Medexos Core** must-use plugin (`Version 2.0.3`, `medexos-mu-loader.php` + `medexos-core/`), consolidating:
+  - **Native Elementor Free page content**, with dynamic Medexos forms and shared navigation/footer widgets. Legacy Medexos widgets remain registered so earlier Elementor pages can still render.
   - **Shared Layouts** (`medexos_layout` CPT) for global header/footer overrides vs. **Reusable Blocks** (`reusable-blocks/`) for editable page-level copies
-  - **Repeatable Existing-Site Updater** (**Tools -> Medexos Release Updater** + WP-CLI `wp medexos update-site`) with slug matching, dry-run preview, target-site media resolution, optional staging legal publishing, and automatic backup/rollback
+  - **Repeatable Existing-Site Updater** (**Tools -> Medexos Release Updater** + WP-CLI `wp medexos update-site`) with slug matching, dry-run preview, preservation of existing populated content by default, target-site media resolution, optional staging legal publishing, and post-level backup/rollback
   - Server-side catalogue PDF delivery (`[medexos_catalogue id="..."]`) mapped strictly from validated slugs to the 7 approved URLs in `catalogue-links.json`
   - Structured Contact & Quotation form (`[medexos_contact_form]`) supporting `?enquiry=quote&catalogue=<slug>` pre-selection
   - Rank Math Free metadata sync and non-duplicate `rank_math/json_ld` schema enrichment (`Organization`, `ContactPage`, `CollectionPage`/`ItemList`, `ItemPage`/`DigitalDocument`)
-- `dist/medexos-surgical.zip` — Clean installable WordPress theme ZIP (contains synced v2.0.2 `mu-bundle/`; excludes `preview/`).
+- `dist/medexos-surgical.zip` — Clean installable WordPress theme ZIP (contains synced v2.0.3 `mu-bundle/`; excludes `preview/`).
 - `dist/medexos-mu-plugins.zip` — Clean standalone must-use plugin ZIP (`medexos-mu-loader.php` + `medexos-core/` at ZIP root; excludes `preview/`).
-- `dist/medexos-pages-import.xml` — WordPress WXR 1.2 XML import for fresh staging builds (all 22 pages published in staging including Legal Notice, Privacy Policy, and Terms & Conditions with explicit pending-item lists, plus 9 Elementor Reusable Blocks and 2 Shared Layouts).
+- `dist/medexos-pages-import.xml` — WordPress WXR 1.2 XML import for fresh staging builds (all 22 pages published in staging including Legal Notice, Privacy Policy, and Terms & Conditions with explicit pending-item lists, plus 9 Elementor Reusable Blocks and 3 Shared Layouts).
 - `dist/medexos-theme-options.json` — Default Theme Options export (separate from pages XML; includes `medexos-homepage-hero-clean.png` default and Instagram/LinkedIn links).
 - `dist/medexos-reusable-blocks.zip` & `reusable-blocks/` — 9 individual Elementor Free reusable block JSON templates.
 - `dist/catalogue-links.json` — Canonical 7 approved catalogue PDF URLs.
@@ -28,11 +28,11 @@ Client: **Medexos Surgical Enterprises** (Head Marala Road, Kotli Loharan, Sialk
 
 ## WordPress Staging Quick Start (See `RELEASE-SETUP.md` for Full Steps)
 
-1. **Install Theme**: Upload `dist/medexos-surgical.zip` under **Appearance -> Themes -> Add New -> Upload Theme** and activate **Medexos Surgical** (`2.0.2`).
+1. **Install Theme**: Upload `dist/medexos-surgical.zip` under **Appearance -> Themes -> Add New -> Upload Theme** and activate **Medexos Surgical** (`2.0.3`).
 2. **Install Medexos Core MU-Plugin**: Run **Appearance -> Medexos MU Setup -> Install Medexos MU-Plugin Now** (or extract `dist/medexos-mu-plugins.zip` directly into `wp-content/mu-plugins/` on locked filesystems). Deactivate legacy standalone `medexos-catalogue-requests` / `medexos-seo` plugins once active in **Plugins -> Must-Use**.
 3. **Choose Content Workflow**:
    - **Fresh Staging Site**: Import `dist/medexos-pages-import.xml` via **Tools -> Import -> WordPress**, then import `dist/medexos-theme-options.json` under **Appearance -> Medexos Theme Options -> Export / Import**, and set `Home` as the static front page.
-   - **Existing WordPress Site**: Open **Tools -> Medexos Release Updater** (or run `wp medexos update-site --dry-run --publish-legal`), preview slug matches, and apply updates while preserving existing page IDs, URLs, Rank Math overrides, and Theme Options.
+   - **Existing WordPress Site**: Open **Tools -> Medexos Release Updater** (or run `wp medexos update-site --dry-run`), review slug matches and follow the existing-site workflow in RELEASE-SETUP.md. Existing populated content is preserved by default.
 4. **Verify Staging Review Items Before Live Launch**: Confirm `medexos-homepage-hero-clean.png` (`1672×941`) and the Contact page assets (`muhammad-omer-portrait.png`, conceptual `medexos-factory-concept.png`, and unverified visual placeholder `medexos-map-placeholder.png` without a directions link) on desktop and mobile, replace the conceptual facility and unverified map once real photos/verified coordinates are supplied, and complete the missing legal fields listed on `/legal-notice/`, `/privacy-policy/`, and `/terms-and-conditions/`.
 
 ---

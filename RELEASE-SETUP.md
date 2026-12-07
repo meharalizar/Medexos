@@ -1,6 +1,6 @@
 # Medexos Surgical — Integrated WordPress Release & Staging Setup Guide
 
-> **Release Version**: `2.0.2` · **Theme & Core Author**: Ali Zar · **Target**: WordPress Staging (do not deploy straight to live without completing the staging checklist and pending legal/asset items below).
+> **Release Version**: `2.0.3` · **Theme & Core Author**: Ali Zar · **Target**: WordPress Staging (do not deploy straight to live without completing the staging checklist and pending legal/asset items below).
 
 ---
 
@@ -8,9 +8,9 @@
 
 | Deliverable | Path | Purpose |
 |---|---|---|
-| Installable WordPress Theme ZIP | `dist/medexos-surgical.zip` | Medexos Surgical v2.0.2 theme with Appearance → Medexos Theme Options, Header/Footer Layout Manager, Footer Columns 1–4 + Catalogue Sidebar widgets, buying guides excluded from header/footer menus, bundled MU-plugin setup action, `medexos-homepage-hero-clean.png`, and Contact page staging visuals. |
+| Installable WordPress Theme ZIP | `dist/medexos-surgical.zip` | Medexos Surgical v2.0.3 theme with Appearance → Medexos Theme Options, Header/Footer Layout Manager, Footer Columns 1–4 + Catalogue Sidebar widgets, buying guides excluded from header/footer menus, bundled MU-plugin setup action, `medexos-homepage-hero-clean.png`, and Contact page staging visuals. |
 | Standalone Medexos Core MU-Plugin ZIP | `dist/medexos-mu-plugins.zip` | Must-use loader (`medexos-mu-loader.php`) + `medexos-core/`: 10 custom Elementor Free widgets (including DOPPKON-aligned Contact hero card, Muhammad Omer portrait/intro with separate Medexos logo, and visual placeholder map/address layouts), Shared Layouts CPT, server-side 7-catalogue PDF delivery, Rank Math Free integration, and repeatable Existing-Site Updater. |
-| WordPress Pages Import (WXR 1.2) | `dist/medexos-pages-import.xml` | Primary import containing all **22 published staging pages** (including published Legal Notice, Privacy Policy, and Terms & Conditions with explicit missing-detail notes), **9 Reusable Blocks**, and **2 Shared Layouts**, built with Medexos Elementor widgets + Rank Math metadata. |
+| WordPress Pages Import (WXR 1.2) | `dist/medexos-pages-import.xml` | Primary import containing all **22 published staging pages** (including published Legal Notice, Privacy Policy, and Terms & Conditions with explicit missing-detail notes), **9 Reusable Blocks**, and **3 Shared Layouts**, built with Elementor Free containers and individual widgets, Medexos forms, and Rank Math metadata. |
 | Theme Options JSON (Standalone) | `dist/medexos-theme-options.json` | Validated Theme Options payload for Appearance → Medexos Theme Options → Export / Import JSON (kept separate from Pages XML). |
 | Reusable Blocks Bundle | `reusable-blocks/*.json` & `dist/medexos-reusable-blocks.zip` | 9 ready-to-insert editable block copies (`hero`, `about`, `for-professionals`, `b2b`, `catalogue-grid`, `catalogue-request`, `contact`, `header`, `footer`). |
 | Canonical Catalogue URL Map | `dist/catalogue-links.json` | Exact 7-slug-to-approved-PDF URL mapping used server-side by email delivery. |
@@ -21,12 +21,12 @@
 
 ## Path A — Fresh WordPress Staging Installation
 
-1. **Install Prerequisites**: Activate **Elementor (Free)** and **Rank Math SEO (Free)** (keep Rank Math Free as the sole SEO plugin).
+1. **Install Prerequisites**: Activate **Elementor (Free)** and **Rank Math SEO (Free)**. Complete or skip Rank Math account setup using its wizard and keep it as the sole SEO plugin.
 2. **Install the Theme**: Go to **Appearance → Themes → Add New → Upload Theme**, upload `dist/medexos-surgical.zip`, and click **Activate**.
 3. **Install Medexos Core (MU-Plugin)**:
    - *Option 1 (Admin UI if host allows file writes)*: Open **Appearance → Medexos MU Setup**, review the filesystem permission table, and click **Install Medexos MU-Plugin Now**.
    - *Option 2 (Manual / Managed Hosting)*: Upload and extract `dist/medexos-mu-plugins.zip` directly into `wp-content/mu-plugins/` so `wp-content/mu-plugins/medexos-mu-loader.php` and `wp-content/mu-plugins/medexos-core/` sit at the root of `mu-plugins/`. Confirm it appears under **Plugins → Must-Use**.
-4. **Import All 22 Pages, 9 Reusable Blocks & 2 Shared Layouts**:
+4. **Import All 22 Pages, 9 Reusable Blocks & 3 Shared Layouts**:
    - Go to **Tools → Import → WordPress → Run Importer** and upload `dist/medexos-pages-import.xml`.
    - Assign author, check **Download and import file attachments** if prompted, and complete import.
    - Open **Elementor → Tools → Regenerate CSS & Data** and click **Regenerate Files & Data**.
@@ -34,6 +34,7 @@
    - **Settings → Reading**: Set **Your homepage displays** to **A static page** → Homepage: **Home**.
    - **Settings → Permalinks**: Set to **Post name** (`/%postname%/`) and save.
    - **Appearance → Medexos Theme Options**: Review Branding, Header, Contact/WhatsApp, Homepage Hero (`medexos-homepage-hero-clean.png` is pre-set), Footer, and Header & Footer Layouts (or import `dist/medexos-theme-options.json` via the Export / Import JSON tab).
+   - **Appearance → Medexos Theme Options → Header & Footer Layouts**: Assign **Medexos Shared Header** as Global Header and **Medexos Shared Footer** as Global Footer. Save. Edit both from **Medexos Layouts → Edit with Elementor**. The published **Medexos Shared Quality Cards** layout is used site-wide automatically. On **Quality → Edit with Elementor**, replace the six document images individually as the files become available.
    - **Appearance → Menus**: Optionally create a custom menu and assign it to **Primary navigation (Desktop)** (or leave unassigned to use the built-in Medexos dropdown menu).
    - **Appearance → Widgets**: Optionally populate **Footer Columns 1–4** and **Catalogue Sidebar** using the four native Medexos widgets (empty areas stay hidden automatically).
 
@@ -47,14 +48,13 @@
    - Install/update `medexos-mu-plugins.zip` into `wp-content/mu-plugins/` (or use **Appearance → Medexos MU Setup**).
    - Deactivate any legacy standalone `medexos-catalogue-requests` or `medexos-seo` plugins once Medexos Core MU is active.
 3. **Run the Repeatable Release Updater**:
-   - Open **Tools → Medexos Release Updater** (or run `wp medexos update-site --dry-run --publish-legal` via WP-CLI).
-   - Keep **Publish Legal Notice, Privacy Policy, and Terms and Conditions on staging if currently Draft** checked for this staging release (all other existing page statuses remain preserved).
-   - Click **1. Preview Changes (Dry Run)** to inspect every slug match (`update_in_place` / `update_and_publish` vs. `create`) and confirm existing page IDs and URLs will be preserved.
-   - Leave **Overwrite existing Rank Math SEO fields** unchecked to preserve administrator overrides.
-   - Click **2. Apply In-Place Update Now**. The updater automatically saves a pre-update backup snapshot before modifying any page, resolves target-site media references without assuming source-site IDs, updates matched pages/blocks/layouts in place, and clears Elementor CSS cache.
-   - **Idempotency**: Running the updater a second time updates in place with **zero duplicate pages, blocks, layouts, or media**.
+   - Open **Tools → Medexos Release Updater** (or run `wp medexos update-site --dry-run` via WP-CLI).
+   - Preview with the defaults first. The updater fills empty pages, creates missing content, and preserves existing populated pages, reusable blocks and shared layouts. Existing page IDs, URLs, statuses, Theme Options, and Rank Math overrides are preserved.
+   - Review edited pages and layouts on the staging copy. To install the new native Elementor layouts while preserving selected edits, import the relevant JSON templates into the existing pages in Elementor and reapply the site-specific edits before saving. For an approved full replacement of matched content on staging, check **Replace the content and Elementor layouts** and run the dry run again (CLI: `wp medexos update-site --dry-run --replace-existing`).
+   - Apply the reviewed plan with the same options (CLI defaults: `wp medexos update-site`; full replacement: `wp medexos update-site --replace-existing`). Leave the Rank Math and legal status options unchecked to preserve existing values. The updater saves existing posts before it changes them and tracks newly created posts for rollback.
+   - Regenerate Elementor CSS and clear the staging page cache. Confirm **Settings → Reading** still points to the intended homepage, assign shared layouts where appropriate, and confirm the same IDs are in use. A second run with the same options creates no duplicate published pages or layouts.
 4. **Rollback Procedure**:
-   - For immediate page/meta rollback, click **Restore Pre-Update Snapshot (Rollback)** on **Tools → Medexos Release Updater** (or run `wp medexos update-site --rollback`).
+   - To restore the latest changed posts and move posts created by that run to Trash, click **Restore Pre-Update Snapshot (Rollback)** on **Tools → Medexos Release Updater** (or run `wp medexos update-site --rollback`).
    - For full site rollback, restore the hosting database + `wp-content/` backup taken in Step 1.
 
 ---

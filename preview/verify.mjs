@@ -147,7 +147,7 @@ async function verify() {
 		}
 	}
 
-	// Verify WXR XML parses cleanly with Python ElementTree and contains all 22 pages + 9 blocks + 2 shared layouts
+	// Verify WXR XML parses cleanly with Python ElementTree and contains all 22 pages + 9 blocks + 3 shared layouts
 	const wxrCheck = execFileSync(
 		'python3',
 		[
@@ -180,7 +180,7 @@ for it in items:
         layouts.append(slug)
 assert len(pages) == 22, f'Expected 22 pages in WXR, got {len(pages)}'
 assert len(blocks) == 9, f'Expected 9 reusable blocks in WXR, got {len(blocks)}'
-assert len(layouts) == 2, f'Expected 2 shared layouts in WXR, got {len(layouts)}'
+assert len(layouts) == 3, f'Expected 3 shared layouts in WXR, got {len(layouts)}'
 drafts = sorted(s for s, st in pages if st == 'draft')
 assert drafts == [], f'Expected all 22 staging pages published, got drafts: {drafts}'
 published_slugs = {s for s, st in pages if st == 'publish'}
@@ -197,7 +197,7 @@ print(json.dumps({'pages': len(pages), 'blocks': len(blocks), 'layouts': len(lay
 	const manifest = JSON.parse(
 		await fs.readFile(path.join(rootDir, 'mu-plugins', 'medexos-core', 'release-data', 'pages-manifest.json'), 'utf-8')
 	);
-	if (manifest.pages.length !== 22 || manifest.reusable_blocks.length !== 9 || manifest.shared_layouts.length !== 2) {
+	if (manifest.pages.length !== 22 || manifest.reusable_blocks.length !== 9 || manifest.shared_layouts.length !== 3) {
 		throw new Error('pages-manifest.json count mismatch');
 	}
 
@@ -213,8 +213,8 @@ print(json.dumps({'pages': len(pages), 'blocks': len(blocks), 'layouts': len(lay
 	}
 
 	const homeTemplateRaw = await fs.readFile(path.join(rootDir, 'elementor-templates', 'home.json'), 'utf-8');
-	if (!homeTemplateRaw.includes('"widgetType": "medexos-hero"') || !homeTemplateRaw.includes('"use_global_hero": "yes"')) {
-		throw new Error('elementor-templates/home.json must use custom medexos-hero widget with global clean hero default');
+	if (!homeTemplateRaw.includes('mx-native-hero') || !homeTemplateRaw.includes('medexos-homepage-hero-clean.png')) {
+		throw new Error('The home template must use the editable hero and approved clean image');
 	}
 
 	const homePreviewHtml = renderPageHtml('/');
@@ -329,6 +329,34 @@ print(json.dumps({'pages': len(pages), 'blocks': len(blocks), 'layouts': len(lay
 		}
 	}
 
+	// Check the archives against their respective source trees and against each other.
+	execFileSync('python3', ['-c', `
+from pathlib import Path
+from zipfile import ZipFile
+
+def files_at(root, excluded=()):
+    root = Path(root)
+    return {
+        file.relative_to(root).as_posix(): file.read_bytes()
+        for file in root.rglob('*') if file.is_file() and file.name not in excluded
+    }
+
+def packaged(path, prefix=''):
+    with ZipFile(path) as archive:
+        return {
+            entry.filename[len(prefix):]: archive.read(entry)
+            for entry in archive.infolist()
+            if not entry.is_dir() and entry.filename.startswith(prefix)
+        }
+
+mu = files_at('mu-plugins')
+assert mu == files_at('medexos-surgical/mu-bundle'), 'Bundled MU source differs from standalone MU source'
+assert mu == packaged('dist/medexos-mu-plugins.zip'), 'Standalone MU package differs from source'
+assert mu == packaged('dist/medexos-surgical.zip', 'medexos-surgical/mu-bundle/'), 'Theme ZIP has a different MU bundle'
+assert files_at('medexos-surgical', ['medexos-homepage-hero.jpg']) == packaged('dist/medexos-surgical.zip', 'medexos-surgical/'), 'Theme ZIP differs from source'
+assert files_at('reusable-blocks') == packaged('dist/medexos-reusable-blocks.zip'), 'Reusable block ZIP differs from source'
+`], { cwd: rootDir, stdio: 'inherit' });
+
 	// Verify medexos-surgical/functions.php excludes buying guides from header/footer fallback menus
 	const functionsPhp = await fs.readFile(path.join(rootDir, 'medexos-surgical', 'functions.php'), 'utf-8');
 	for (const guideSlug of [
@@ -360,7 +388,7 @@ print(json.dumps({'pages': len(pages), 'blocks': len(blocks), 'layouts': len(lay
 	}
 
 	console.log(
-		`Verified ${REQUIRED_FILES.length} release artifacts, WXR import (22 pages + 9 reusable blocks + 2 shared layouts), 10 custom Elementor widgets, ${allRoutes.length} preview routes (${Object.keys(PAGES).length} site + ${Object.keys(CATALOGUE_PAGES).length} commercial catalogues + ${Object.keys(GUIDE_PAGES).length} guides), ${internalLinkChecks} internal links, and ${assetChecks} assets.`
+		`Verified ${REQUIRED_FILES.length} release artifacts, WXR import (22 pages + 9 reusable blocks + 3 shared layouts), 10 custom Elementor widgets, ${allRoutes.length} preview routes (${Object.keys(PAGES).length} site + ${Object.keys(CATALOGUE_PAGES).length} commercial catalogues + ${Object.keys(GUIDE_PAGES).length} guides), ${internalLinkChecks} internal links, and ${assetChecks} assets.`
 	);
 }
 

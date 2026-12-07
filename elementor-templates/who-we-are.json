@@ -21,32 +21,179 @@
       },
       "elements": [
         {
-          "id": "w00001",
-          "elType": "widget",
-          "widgetType": "medexos-image-content",
+          "id": "sec00019",
+          "elType": "container",
+          "isInner": false,
           "settings": {
-            "variant": "intro_split",
-            "kicker": "About Medexos Surgical Enterprises",
-            "heading": "Dedicated to precision surgical instrumentation from Sialkot.",
-            "body_primary": "Medexos Surgical Enterprises operates from Head Marala Road, Kotli Loharan, Sialkot – 51220, Pakistan—supporting healthcare professionals, clinics, hospital purchasing teams, and international medical distributors.",
-            "body_secondary": "Our portfolio spans seven structured product catalogues across human surgical specialties and veterinary orthopedic implants, backed by responsive specification and wholesale enquiry support.",
-            "meta_strip": "Sialkot, Pakistan | 7 Specialty Catalogues | Direct B2B & Clinical Enquiries",
-            "image": {
-              "id": "",
-              "url": "/wp-content/themes/medexos-surgical/assets/manufacturing-precision.jpg"
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
             },
-            "image_alt": "Precision CNC manufacturing and finished Medexos surgical instruments",
-            "primary_btn_text": "Explore 7 Catalogues",
-            "primary_btn_link": {
-              "url": "/portfolio/"
+            "css_classes": "ref-intro mx-native",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
             },
-            "primary_btn_style": "navy",
-            "secondary_btn_text": "Contact Medexos",
-            "secondary_btn_link": {
-              "url": "/contact/"
-            }
+            "html_tag": "section"
           },
-          "elements": []
+          "elements": [
+            {
+              "id": "w00017",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "id": "",
+                  "url": "/wp-content/themes/medexos-surgical/assets/manufacturing-precision.jpg",
+                  "alt": "Precision CNC manufacturing and finished Medexos surgical instruments"
+                },
+                "image_size": "full",
+                "_css_classes": "intro-visual"
+              },
+              "elements": []
+            },
+            {
+              "id": "sec00018",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "mx-intro-copy",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "w0000f",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "About Medexos Surgical Enterprises",
+                    "header_size": "span",
+                    "_css_classes": "ref-kicker"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00010",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Dedicated to precision surgical instrumentation from Sialkot.",
+                    "header_size": "h2",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00011",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Medexos Surgical Enterprises operates from Head Marala Road, Kotli Loharan, Sialkot – 51220, Pakistan—supporting healthcare professionals, clinics, hospital purchasing teams, and international medical distributors.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00012",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Our portfolio spans seven structured product catalogues across human surgical specialties and veterinary orthopedic implants, backed by responsive specification and wholesale enquiry support.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00013",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Sialkot, Pakistan · 7 Specialty Catalogues · Direct B2B &amp; Clinical Enquiries</p>",
+                    "_css_classes": "intro-meta"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "sec00016",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "css_classes": "actions mx-native-actions",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w00014",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Explore 7 Catalogues",
+                        "link": {
+                          "url": "/portfolio/"
+                        },
+                        "_css_classes": "mx-native-button mx-button-navy"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00015",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Contact Medexos",
+                        "link": {
+                          "url": "/contact/"
+                        },
+                        "_css_classes": "mx-native-button mx-button-white"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -68,49 +215,300 @@
       },
       "elements": [
         {
-          "id": "w00006",
-          "elType": "widget",
-          "widgetType": "medexos-feature-cards",
+          "id": "sec0002c",
+          "elType": "container",
+          "isInner": false,
           "settings": {
-            "kicker": "How We Work",
-            "heading": "Core Pillars of Medexos Surgical Supply",
-            "columns": "3",
-            "columns_tablet": "2",
-            "columns_mobile": "1",
-            "cards": [
-              {
-                "_id": "r00003",
-                "tag": "01 · PORTFOLIO",
-                "title": "Seven Dedicated Specialty Ranges",
-                "description": "Orthopedic spinal punches, titanium ophthalmic micro-instruments, ISO 7376 laryngoscopes, liposuction cannulas, plastic surgery tools, retractor systems, and veterinary orthopedic implants.",
-                "link_label": "Browse Catalogue Hub",
-                "link_url": {
-                  "url": "/portfolio/"
-                }
-              },
-              {
-                "_id": "r00004",
-                "tag": "02 · CLARITY",
-                "title": "Item-Code & Material Transparency",
-                "description": "Every quotation is matched against exact catalogue reference series (MRP, MTA, MLY, MLC, MPC, MI) with written confirmation of dimensions, finishes, and compatible components.",
-                "link_label": "Quality & Documentation",
-                "link_url": {
-                  "url": "/quality/"
-                }
-              },
-              {
-                "_id": "r00005",
-                "tag": "03 · PARTNERSHIP",
-                "title": "Responsive Commercial Support",
-                "description": "Direct communication via WhatsApp, email, and telephone for distributors, hospital tenders, bulk order pricing, and ongoing supply planning.",
-                "link_label": "B2B Partnerships",
-                "link_url": {
-                  "url": "/b2b-partnerships/"
-                }
-              }
-            ]
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "css_classes": "subpage-section mx-native",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            },
+            "html_tag": "section"
           },
-          "elements": []
+          "elements": [
+            {
+              "id": "w0001a",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "How We Work",
+                "header_size": "span",
+                "_css_classes": "ref-kicker"
+              },
+              "elements": []
+            },
+            {
+              "id": "w0001b",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Core Pillars of Medexos Surgical Supply",
+                "header_size": "h2",
+                "_css_classes": ""
+              },
+              "elements": []
+            },
+            {
+              "id": "sec0002b",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "spec-group-grid mx-cols-3",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "sec00020",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "css_classes": "spec-group-card",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    },
+                    "html_tag": "article"
+                  },
+                  "elements": [
+                    {
+                      "id": "w0001c",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "01 · PORTFOLIO",
+                        "header_size": "span",
+                        "_css_classes": "spec-series-code"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0001d",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Seven Dedicated Specialty Ranges",
+                        "header_size": "h3",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0001e",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Orthopedic spinal punches, titanium ophthalmic micro-instruments, ISO 7376 laryngoscopes, liposuction cannulas, plastic surgery tools, retractor systems, and veterinary orthopedic implants.</p>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0001f",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Browse Catalogue Hub",
+                        "link": {
+                          "url": "/portfolio/"
+                        },
+                        "_css_classes": "mx-native-button mx-button-link"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "sec00025",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "css_classes": "spec-group-card",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    },
+                    "html_tag": "article"
+                  },
+                  "elements": [
+                    {
+                      "id": "w00021",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "02 · CLARITY",
+                        "header_size": "span",
+                        "_css_classes": "spec-series-code"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00022",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Item-Code & Material Transparency",
+                        "header_size": "h3",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00023",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Every quotation is matched against exact catalogue reference series (MRP, MTA, MLY, MLC, MPC, MI) with written confirmation of dimensions, finishes, and compatible components.</p>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00024",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Quality & Documentation",
+                        "link": {
+                          "url": "/quality/"
+                        },
+                        "_css_classes": "mx-native-button mx-button-link"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "sec0002a",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "css_classes": "spec-group-card",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    },
+                    "html_tag": "article"
+                  },
+                  "elements": [
+                    {
+                      "id": "w00026",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "03 · PARTNERSHIP",
+                        "header_size": "span",
+                        "_css_classes": "spec-series-code"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00027",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Responsive Commercial Support",
+                        "header_size": "h3",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00028",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Direct communication via WhatsApp, email, and telephone for distributors, hospital tenders, bulk order pricing, and ongoing supply planning.</p>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00029",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "B2B Partnerships",
+                        "link": {
+                          "url": "/b2b-partnerships/"
+                        },
+                        "_css_classes": "mx-native-button mx-button-link"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -132,41 +530,194 @@
       },
       "elements": [
         {
-          "id": "w0000b",
-          "elType": "widget",
-          "widgetType": "medexos-image-content",
+          "id": "sec00037",
+          "elType": "container",
+          "isInner": false,
           "settings": {
-            "variant": "audience_right",
-            "section_heading": "Engineering & Product Specifications",
-            "kicker": "Technical Reference",
-            "heading": "Built around clear instrument geometry and repeat reorder accuracy.",
-            "body_primary": "Whether your team specifies thin-footplate Kerrison rongeurs, 0.10 mm titanium ophthalmic forceps, or Supercut plastic surgery scissors, we organize every product family with transparent reference tables.",
-            "checklist": [
-              {
-                "_id": "r00008",
-                "text": "Consistent item-code numbering across all 7 editions"
-              },
-              {
-                "_id": "r00009",
-                "text": "Item-specific documentation requests against quoted references"
-              },
-              {
-                "_id": "r0000a",
-                "text": "Human healthcare and veterinary orthopedic coverage"
-              }
-            ],
-            "image": {
-              "id": "",
-              "url": "/wp-content/themes/medexos-surgical/assets/surgical-instruments-blueprint.jpg"
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
             },
-            "image_alt": "Technical surgical instrument engineering drawing and finished stainless steel tools",
-            "primary_btn_text": "Review Quality Approach",
-            "primary_btn_link": {
-              "url": "/quality/"
+            "css_classes": "audience mx-native",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
             },
-            "primary_btn_style": "navy"
+            "html_tag": "section"
           },
-          "elements": []
+          "elements": [
+            {
+              "id": "w00034",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Engineering & Product Specifications",
+                "header_size": "h2",
+                "_css_classes": ""
+              },
+              "elements": []
+            },
+            {
+              "id": "sec00036",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "audience-panel",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "sec00035",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "css_classes": "audience-copy",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w0002d",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Technical Reference",
+                        "header_size": "span",
+                        "_css_classes": "ref-kicker"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0002e",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Built around clear instrument geometry and repeat reorder accuracy.",
+                        "header_size": "h3",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0002f",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Whether your team specifies thin-footplate Kerrison rongeurs, 0.10 mm titanium ophthalmic forceps, or Supercut plastic surgery scissors, we organize every product family with transparent reference tables.</p>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00030",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<ul class=\"checks\"><li>Consistent item-code numbering across all 7 editions</li><li>Item-specific documentation requests against quoted references</li><li>Human healthcare and veterinary orthopedic coverage</li></ul>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "sec00032",
+                      "elType": "container",
+                      "isInner": false,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": true
+                        },
+                        "css_classes": "actions mx-native-actions",
+                        "flex_gap": {
+                          "unit": "px",
+                          "size": 0,
+                          "column": "0",
+                          "row": "0",
+                          "isLinked": true
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "w00031",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "settings": {
+                            "text": "Review Quality Approach",
+                            "link": {
+                              "url": "/quality/"
+                            },
+                            "_css_classes": "mx-native-button mx-button-navy"
+                          },
+                          "elements": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "w00033",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "id": "",
+                      "url": "/wp-content/themes/medexos-surgical/assets/surgical-instruments-blueprint.jpg",
+                      "alt": "Technical surgical instrument engineering drawing and finished stainless steel tools"
+                    },
+                    "image_size": "full",
+                    "_css_classes": "mx-audience-image"
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -188,20 +739,234 @@
       },
       "elements": [
         {
-          "id": "w0000d",
-          "elType": "widget",
-          "widgetType": "medexos-contact-details",
+          "id": "sec00049",
+          "elType": "container",
+          "isInner": false,
           "settings": {
-            "layout": "cta_band",
-            "kicker": "Feel free to send us a request",
-            "heading": "Have a question?\nWe're here to help.",
-            "intro": "Reach our team in Sialkot via WhatsApp, telephone, email, or our structured Contact & Quotation page.",
-            "sub_heading": "Let's talk about your requirements.",
-            "sub_body": "Our team assists with product specifications, approved catalogue PDF requests, and wholesale or distributor quotations.",
-            "show_whatsapp": "yes",
-            "show_address": "yes"
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "css_classes": "ref-contact mx-native",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            },
+            "html_tag": "section",
+            "_element_id": "contact"
           },
-          "elements": []
+          "elements": [
+            {
+              "id": "sec00048",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "ref-contact-panel",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "sec00041",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "css_classes": "mx-contact-cta-intro",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w0003e",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Feel free to send us a request",
+                        "header_size": "span",
+                        "_css_classes": "ref-kicker"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0003f",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Have a question?\nWe're here to help.",
+                        "header_size": "h2",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00040",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Reach our team in Sialkot via WhatsApp, telephone, email, or our structured Contact &amp; Quotation page.</p>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "sec00047",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "css_classes": "mx-contact-cta-actions",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w00042",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Let's talk about your requirements.",
+                        "header_size": "h3",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00043",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Our team assists with product specifications, approved catalogue PDF requests, and wholesale or distributor quotations.</p>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "sec00046",
+                      "elType": "container",
+                      "isInner": false,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": true
+                        },
+                        "css_classes": "actions mx-native-actions",
+                        "flex_gap": {
+                          "unit": "px",
+                          "size": 0,
+                          "column": "0",
+                          "row": "0",
+                          "isLinked": true
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "w00039",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "settings": {
+                            "text": "WhatsApp Enquiry",
+                            "link": {
+                              "url": "https://wa.me/923296324928",
+                              "is_external": "on"
+                            },
+                            "_css_classes": "mx-native-button mx-button-navy"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w00044",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "settings": {
+                            "text": "Contact & Quote",
+                            "link": {
+                              "url": "/contact/"
+                            },
+                            "_css_classes": "mx-native-button mx-button-white"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w00045",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "settings": {
+                            "text": "+92 329 6324928",
+                            "link": {
+                              "url": "tel:+923296324928"
+                            },
+                            "_css_classes": "mx-native-button mx-button-white"
+                          },
+                          "elements": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     }

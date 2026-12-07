@@ -21,32 +21,179 @@
       },
       "elements": [
         {
-          "id": "w00001",
-          "elType": "widget",
-          "widgetType": "medexos-image-content",
+          "id": "sec00031",
+          "elType": "container",
+          "isInner": false,
           "settings": {
-            "variant": "intro_split",
-            "kicker": "Quality & Product Documentation",
-            "heading": "Material transparency and item-level specification clarity.",
-            "body_primary": "Procurement and clinical quality teams rely on accurate item identification before approving any surgical instrument order. Medexos supports item-level documentation enquiries directly against your quoted catalogue references.",
-            "body_secondary": "Across our seven catalogues, instruments are clearly specified by material and grade—including titanium ophthalmic micro-instruments, AISI 304 stainless steel ISO 7376 compatible laryngoscopes, Tungsten Carbide and Supercut plastic surgery blades, and titanium veterinary orthopedic implants.",
-            "meta_strip": "Item-Level Specifications | Material Clarity | Written Compatibility Checks",
-            "image": {
-              "id": "",
-              "url": "/wp-content/themes/medexos-surgical/assets/manufacturing-precision.jpg"
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
             },
-            "image_alt": "Precision manufacturing inspection and surgical instrument quality focus",
-            "primary_btn_text": "Request Product Documentation",
-            "primary_btn_link": {
-              "url": "/contact/?enquiry=documentation"
+            "css_classes": "ref-intro mx-native",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
             },
-            "primary_btn_style": "navy",
-            "secondary_btn_text": "Read Documentation Guide",
-            "secondary_btn_link": {
-              "url": "/surgical-instrument-documentation-guide/"
-            }
+            "html_tag": "section"
           },
-          "elements": []
+          "elements": [
+            {
+              "id": "w0002f",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "id": "",
+                  "url": "/wp-content/themes/medexos-surgical/assets/manufacturing-precision.jpg",
+                  "alt": "Precision manufacturing inspection and surgical instrument quality focus"
+                },
+                "image_size": "full",
+                "_css_classes": "intro-visual"
+              },
+              "elements": []
+            },
+            {
+              "id": "sec00030",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "mx-intro-copy",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "w00027",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Quality & Product Documentation",
+                    "header_size": "span",
+                    "_css_classes": "ref-kicker"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00028",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Material transparency and item-level specification clarity.",
+                    "header_size": "h2",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00029",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Procurement and clinical quality teams rely on accurate item identification before approving any surgical instrument order. Medexos supports item-level documentation enquiries directly against your quoted catalogue references.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0002a",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Across our seven catalogues, instruments are clearly specified by material and grade—including titanium ophthalmic micro-instruments, AISI 304 stainless steel ISO 7376 compatible laryngoscopes, Tungsten Carbide and Supercut plastic surgery blades, and titanium veterinary orthopedic implants.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0002b",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Item-Level Specifications · Material Clarity · Written Compatibility Checks</p>",
+                    "_css_classes": "intro-meta"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "sec0002e",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "css_classes": "actions mx-native-actions",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w0002c",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Request Product Documentation",
+                        "link": {
+                          "url": "/contact/?enquiry=documentation"
+                        },
+                        "_css_classes": "mx-native-button mx-button-navy"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0002d",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Read Documentation Guide",
+                        "link": {
+                          "url": "/surgical-instrument-documentation-guide/"
+                        },
+                        "_css_classes": "mx-native-button mx-button-white"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -68,42 +215,266 @@
       },
       "elements": [
         {
-          "id": "w00006",
-          "elType": "widget",
-          "widgetType": "medexos-feature-cards",
+          "id": "sec00041",
+          "elType": "container",
+          "isInner": false,
           "settings": {
-            "kicker": "Verified Range Specifications",
-            "heading": "What We Confirm Before Every Order",
-            "columns": "3",
-            "columns_tablet": "2",
-            "columns_mobile": "1",
-            "cards": [
-              {
-                "_id": "r00003",
-                "tag": "01 · MATERIALS",
-                "title": "Clearly Identified Alloys & Finishes",
-                "description": "Catalogue entries distinguish titanium, AISI 304 stainless steel, hardcoated Kerrison finishes, and Standard/Supercut/TC/Supercut Plus cutting edges."
-              },
-              {
-                "_id": "r00004",
-                "tag": "02 · COMPATIBILITY",
-                "title": "Written Mechanical Fit Confirmation",
-                "description": "For ISO 7376 laryngoscope handles/blades, liposuction cannula hub systems, retractor blades, and veterinary screws, fittings are confirmed in writing."
-              },
-              {
-                "_id": "r00005",
-                "tag": "03 · RECORDS",
-                "title": "Item-Specific Documentation Scope",
-                "description": "Share your destination market and exact quoted reference codes so we can clarify available specifications, labeling details, and supporting records."
-              }
-            ]
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "css_classes": "subpage-section mx-native",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            },
+            "html_tag": "section"
           },
-          "elements": []
+          "elements": [
+            {
+              "id": "w00032",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Verified Range Specifications",
+                "header_size": "span",
+                "_css_classes": "ref-kicker"
+              },
+              "elements": []
+            },
+            {
+              "id": "w00033",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "What We Confirm Before Every Order",
+                "header_size": "h2",
+                "_css_classes": ""
+              },
+              "elements": []
+            },
+            {
+              "id": "sec00040",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "spec-group-grid mx-cols-3",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "sec00037",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "css_classes": "spec-group-card",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    },
+                    "html_tag": "article"
+                  },
+                  "elements": [
+                    {
+                      "id": "w00034",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "01 · MATERIALS",
+                        "header_size": "span",
+                        "_css_classes": "spec-series-code"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00035",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Clearly Identified Alloys & Finishes",
+                        "header_size": "h3",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00036",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Catalogue entries distinguish titanium, AISI 304 stainless steel, hardcoated Kerrison finishes, and Standard/Supercut/TC/Supercut Plus cutting edges.</p>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "sec0003b",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "css_classes": "spec-group-card",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    },
+                    "html_tag": "article"
+                  },
+                  "elements": [
+                    {
+                      "id": "w00038",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "02 · COMPATIBILITY",
+                        "header_size": "span",
+                        "_css_classes": "spec-series-code"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00039",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Written Mechanical Fit Confirmation",
+                        "header_size": "h3",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0003a",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>For ISO 7376 laryngoscope handles/blades, liposuction cannula hub systems, retractor blades, and veterinary screws, fittings are confirmed in writing.</p>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "sec0003f",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "css_classes": "spec-group-card",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    },
+                    "html_tag": "article"
+                  },
+                  "elements": [
+                    {
+                      "id": "w0003c",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "03 · RECORDS",
+                        "header_size": "span",
+                        "_css_classes": "spec-series-code"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0003d",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Item-Specific Documentation Scope",
+                        "header_size": "h3",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0003e",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Share your destination market and exact quoted reference codes so we can clarify available specifications, labeling details, and supporting records.</p>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     },
     {
-      "id": "sec0001c",
+      "id": "sec00024",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -129,7 +500,7 @@
       },
       "elements": [
         {
-          "id": "w00018",
+          "id": "w00020",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -153,7 +524,7 @@
           "elements": []
         },
         {
-          "id": "w00019",
+          "id": "w00021",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -172,11 +543,11 @@
           "elements": []
         },
         {
-          "id": "w0001a",
+          "id": "w00022",
           "elType": "widget",
           "widgetType": "text-editor",
           "settings": {
-            "editor": "<p style=\"text-align:center;max-width:680px;margin:0 auto;\">Upload current Medexos certificates and supporting documents directly into each Image widget below using Elementor.</p>",
+            "editor": "<p style=\"text-align:center;max-width:680px;margin:0 auto;\">Certificate scans and supporting documents.</p>",
             "text_color": "#4b5c6e",
             "typography_typography": "custom",
             "typography_font_size": {
@@ -188,7 +559,7 @@
           "elements": []
         },
         {
-          "id": "grid0001b",
+          "id": "grid00023",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -221,7 +592,7 @@
                 },
                 "width": {
                   "unit": "%",
-                  "size": 23.5,
+                  "size": 32,
                   "sizes": []
                 },
                 "width_tablet": {
@@ -279,7 +650,8 @@
                   "settings": {
                     "image": {
                       "id": "",
-                      "url": "/wp-content/themes/medexos-surgical/assets/certificates/certificate-placeholder.svg"
+                      "url": "/wp-content/themes/medexos-surgical/assets/certificates/certificate-placeholder.svg",
+                      "alt": "ISO 9001 Certificate document placeholder"
                     },
                     "image_size": "full",
                     "align": "center",
@@ -315,7 +687,7 @@
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
-                    "editor": "<p style=\"text-align:center;margin:0;\">Replace this placeholder image with your current ISO 9001 certificate scan.</p>",
+                    "editor": "<p style=\"text-align:center;margin:0;\">Quality management system certificate</p>",
                     "text_color": "#4b5c6e",
                     "typography_typography": "custom",
                     "typography_font_size": {
@@ -345,7 +717,7 @@
                 },
                 "width": {
                   "unit": "%",
-                  "size": 23.5,
+                  "size": 32,
                   "sizes": []
                 },
                 "width_tablet": {
@@ -403,7 +775,8 @@
                   "settings": {
                     "image": {
                       "id": "",
-                      "url": "/wp-content/themes/medexos-surgical/assets/certificates/certificate-placeholder.svg"
+                      "url": "/wp-content/themes/medexos-surgical/assets/certificates/certificate-placeholder.svg",
+                      "alt": "ISO 13485 Certificate document placeholder"
                     },
                     "image_size": "full",
                     "align": "center",
@@ -439,7 +812,7 @@
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
-                    "editor": "<p style=\"text-align:center;margin:0;\">Replace this placeholder image with your current ISO 13485 certificate scan.</p>",
+                    "editor": "<p style=\"text-align:center;margin:0;\">Medical devices quality management system certificate</p>",
                     "text_color": "#4b5c6e",
                     "typography_typography": "custom",
                     "typography_font_size": {
@@ -469,7 +842,7 @@
                 },
                 "width": {
                   "unit": "%",
-                  "size": 23.5,
+                  "size": 32,
                   "sizes": []
                 },
                 "width_tablet": {
@@ -527,7 +900,8 @@
                   "settings": {
                     "image": {
                       "id": "",
-                      "url": "/wp-content/themes/medexos-surgical/assets/certificates/certificate-placeholder.svg"
+                      "url": "/wp-content/themes/medexos-surgical/assets/certificates/certificate-placeholder.svg",
+                      "alt": "CE Declaration of Conformity document placeholder"
                     },
                     "image_size": "full",
                     "align": "center",
@@ -563,7 +937,7 @@
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
-                    "editor": "<p style=\"text-align:center;margin:0;\">Replace this placeholder image with your applicable CE compliance documentation.</p>",
+                    "editor": "<p style=\"text-align:center;margin:0;\">Product conformity documentation</p>",
                     "text_color": "#4b5c6e",
                     "typography_typography": "custom",
                     "typography_font_size": {
@@ -593,7 +967,7 @@
                 },
                 "width": {
                   "unit": "%",
-                  "size": 23.5,
+                  "size": 32,
                   "sizes": []
                 },
                 "width_tablet": {
@@ -651,7 +1025,8 @@
                   "settings": {
                     "image": {
                       "id": "",
-                      "url": "/wp-content/themes/medexos-surgical/assets/certificates/certificate-placeholder.svg"
+                      "url": "/wp-content/themes/medexos-surgical/assets/certificates/certificate-placeholder.svg",
+                      "alt": "SIMAP Membership document placeholder"
                     },
                     "image_size": "full",
                     "align": "center",
@@ -668,7 +1043,7 @@
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
-                    "title": "SIMAP & SCCI Memberships",
+                    "title": "SIMAP Membership",
                     "header_size": "h3",
                     "align": "center",
                     "title_color": "#062c48",
@@ -687,7 +1062,257 @@
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
-                    "editor": "<p style=\"text-align:center;margin:0;\">Replace this placeholder image with your association and chamber membership certificates.</p>",
+                    "editor": "<p style=\"text-align:center;margin:0;\">Association membership document</p>",
+                    "text_color": "#4b5c6e",
+                    "typography_typography": "custom",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 13,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "cert00018",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_justify_content": "flex-start",
+                "flex_align_items": "center",
+                "flex_gap": {
+                  "column": "10",
+                  "row": "10",
+                  "isLinked": true,
+                  "unit": "px"
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 32,
+                  "sizes": []
+                },
+                "width_tablet": {
+                  "unit": "%",
+                  "size": 48,
+                  "sizes": []
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100,
+                  "sizes": []
+                },
+                "background_background": "classic",
+                "background_color": "#ffffff",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "3",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": false
+                },
+                "border_color": "#07466b",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "6",
+                  "right": "6",
+                  "bottom": "6",
+                  "left": "6",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "14",
+                  "bottom": "16",
+                  "left": "14",
+                  "isLinked": false
+                },
+                "box_shadow_box_shadow_type": "yes",
+                "box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 10,
+                  "blur": 24,
+                  "spread": 0,
+                  "color": "rgba(7, 48, 84, 0.06)"
+                }
+              },
+              "elements": [
+                {
+                  "id": "w00019",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "id": "",
+                      "url": "/wp-content/themes/medexos-surgical/assets/certificates/certificate-placeholder.svg",
+                      "alt": "SCCI Membership document placeholder"
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "width": {
+                      "unit": "%",
+                      "size": 100,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0001a",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "SCCI Membership",
+                    "header_size": "h3",
+                    "align": "center",
+                    "title_color": "#062c48",
+                    "typography_typography": "custom",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 16,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "700"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0001b",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p style=\"text-align:center;margin:0;\">Chamber membership document</p>",
+                    "text_color": "#4b5c6e",
+                    "typography_typography": "custom",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 13,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "cert0001c",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_justify_content": "flex-start",
+                "flex_align_items": "center",
+                "flex_gap": {
+                  "column": "10",
+                  "row": "10",
+                  "isLinked": true,
+                  "unit": "px"
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 32,
+                  "sizes": []
+                },
+                "width_tablet": {
+                  "unit": "%",
+                  "size": 48,
+                  "sizes": []
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100,
+                  "sizes": []
+                },
+                "background_background": "classic",
+                "background_color": "#ffffff",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "3",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": false
+                },
+                "border_color": "#07466b",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "6",
+                  "right": "6",
+                  "bottom": "6",
+                  "left": "6",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "14",
+                  "bottom": "16",
+                  "left": "14",
+                  "isLinked": false
+                },
+                "box_shadow_box_shadow_type": "yes",
+                "box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 10,
+                  "blur": 24,
+                  "spread": 0,
+                  "color": "rgba(7, 48, 84, 0.06)"
+                }
+              },
+              "elements": [
+                {
+                  "id": "w0001d",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "id": "",
+                      "url": "/wp-content/themes/medexos-surgical/assets/certificates/certificate-placeholder.svg",
+                      "alt": "FDA / cGMP document placeholder"
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "width": {
+                      "unit": "%",
+                      "size": 100,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0001e",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "FDA / cGMP",
+                    "header_size": "h3",
+                    "align": "center",
+                    "title_color": "#062c48",
+                    "typography_typography": "custom",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 16,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "700"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0001f",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p style=\"text-align:center;margin:0;\">Supporting manufacturing documentation</p>",
                     "text_color": "#4b5c6e",
                     "typography_typography": "custom",
                     "typography_font_size": {
@@ -705,7 +1330,7 @@
       ]
     },
     {
-      "id": "sec0001e",
+      "id": "sec00026",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -722,20 +1347,234 @@
       },
       "elements": [
         {
-          "id": "w0001d",
-          "elType": "widget",
-          "widgetType": "medexos-contact-details",
+          "id": "sec00053",
+          "elType": "container",
+          "isInner": false,
           "settings": {
-            "layout": "cta_band",
-            "kicker": "Feel free to send us a request",
-            "heading": "Have a question?\nWe're here to help.",
-            "intro": "Reach our team in Sialkot via WhatsApp, telephone, email, or our structured Contact & Quotation page.",
-            "sub_heading": "Let's talk about your requirements.",
-            "sub_body": "Our team assists with product specifications, approved catalogue PDF requests, and wholesale or distributor quotations.",
-            "show_whatsapp": "yes",
-            "show_address": "yes"
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "css_classes": "ref-contact mx-native",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            },
+            "html_tag": "section",
+            "_element_id": "contact"
           },
-          "elements": []
+          "elements": [
+            {
+              "id": "sec00052",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "ref-contact-panel",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "sec0004b",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "css_classes": "mx-contact-cta-intro",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w00048",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Feel free to send us a request",
+                        "header_size": "span",
+                        "_css_classes": "ref-kicker"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00049",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Have a question?\nWe're here to help.",
+                        "header_size": "h2",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0004a",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Reach our team in Sialkot via WhatsApp, telephone, email, or our structured Contact &amp; Quotation page.</p>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "sec00051",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "css_classes": "mx-contact-cta-actions",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w0004c",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Let's talk about your requirements.",
+                        "header_size": "h3",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0004d",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Our team assists with product specifications, approved catalogue PDF requests, and wholesale or distributor quotations.</p>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "sec00050",
+                      "elType": "container",
+                      "isInner": false,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": true
+                        },
+                        "css_classes": "actions mx-native-actions",
+                        "flex_gap": {
+                          "unit": "px",
+                          "size": 0,
+                          "column": "0",
+                          "row": "0",
+                          "isLinked": true
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "w00043",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "settings": {
+                            "text": "WhatsApp Enquiry",
+                            "link": {
+                              "url": "https://wa.me/923296324928",
+                              "is_external": "on"
+                            },
+                            "_css_classes": "mx-native-button mx-button-navy"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w0004e",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "settings": {
+                            "text": "Contact & Quote",
+                            "link": {
+                              "url": "/contact/"
+                            },
+                            "_css_classes": "mx-native-button mx-button-white"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w0004f",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "settings": {
+                            "text": "+92 329 6324928",
+                            "link": {
+                              "url": "tel:+923296324928"
+                            },
+                            "_css_classes": "mx-native-button mx-button-white"
+                          },
+                          "elements": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     }

@@ -1,4 +1,5 @@
 import fs from 'node:fs/promises';
+import { execFileSync } from 'node:child_process';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { BUSINESS, CATALOGUES, SUPPORTING_GUIDES } from './catalogues-data.mjs';
@@ -7,7 +8,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..');
 const themeAssets = '/wp-content/themes/medexos-surgical/assets';
 const muCovers = '/wp-content/mu-plugins/medexos-core/assets/covers';
-const RELEASE_VERSION = '2.0.2';
+const RELEASE_VERSION = '2.0.3';
 const RELEASE_DATE = '2026-11-30 12:00:00';
 
 let idCounter = 1;
@@ -59,6 +60,244 @@ function escapeXml(str) {
 function cdata(str) {
 	const safe = String(str ?? '').replace(/]]>/g, ']]]]><![CDATA[>');
 	return `<![CDATA[${safe}]]>`;
+}
+
+function nativeContainer(cssClasses, elements, settings = {}) {
+	return section(elements.filter(Boolean), { css_classes: cssClasses, flex_gap: { unit: 'px', size: 0, column: '0', row: '0', isLinked: true }, ...settings });
+}
+
+function heading(title, tag = 'h2', cssClasses = '') {
+	return title && mxWidget('heading', { title, header_size: tag, _css_classes: cssClasses });
+}
+
+function textWidget(text, cssClasses = '') {
+	return text && mxWidget('text-editor', { editor: text, _css_classes: cssClasses });
+}
+
+function paragraph(text, cssClasses = '') {
+	return textWidget(text && `<p>${escapeXml(text)}</p>`, cssClasses);
+}
+
+function imageWidget(image, cssClasses = '') {
+	return mxWidget('image', { image, image_size: 'full', _css_classes: cssClasses });
+}
+
+function button(text, link, style = 'navy') {
+	return text && link?.url && mxWidget('button', { text, link, _css_classes: `mx-native-button mx-button-${style}` });
+}
+
+function actions(...buttons) {
+	return buttons.some(Boolean) && nativeContainer('actions mx-native-actions', buttons);
+}
+
+function sectionIntro(s) {
+	return [heading(s.kicker, 'span', 'ref-kicker'), heading(s.heading), paragraph(s.intro)];
+}
+
+function featureCards(s) {
+	return nativeContainer('subpage-section mx-native', [
+		...sectionIntro(s),
+		nativeContainer(`spec-group-grid mx-cols-${s.columns || 3}`, s.cards.map((card) =>
+			nativeContainer('spec-group-card', [
+				heading(card.tag, 'span', 'spec-series-code'),
+				heading(card.title, 'h3'),
+				paragraph(card.description),
+				button(card.link_label, card.link_url, 'link'),
+			], { html_tag: 'article' })
+		)),
+	], { html_tag: 'section' });
+}
+
+function procurementSteps(s) {
+	return nativeContainer('subpage-section mx-native', [
+		...sectionIntro(s),
+		nativeContainer('procurement-flow', s.steps.map((step, index) =>
+			nativeContainer('procurement-step', [
+				heading(step.step_code || `STEP 0${index + 1}`, 'span', 'procurement-step-num'),
+				heading(step.title, 'h3'),
+				paragraph(step.description),
+			])
+		)),
+	], { html_tag: 'section' });
+}
+
+function imageContent(s) {
+	const audience = s.variant === 'audience_left' || s.variant === 'audience_right';
+	const copy = [
+		heading(s.number_badge || s.kicker, 'span', s.number_badge ? 'audience-num' : 'ref-kicker'),
+		heading(s.heading, audience ? 'h3' : 'h2'),
+		paragraph(s.body_primary),
+		paragraph(s.body_secondary),
+		s.checklist?.length && textWidget(`<ul class="checks">${s.checklist.map(({ text }) => `<li>${escapeXml(text)}</li>`).join('')}</ul>`),
+		paragraph(s.meta_strip?.split('|').map((item) => item.trim()).join(' · '), 'intro-meta'),
+		actions(button(s.primary_btn_text, s.primary_btn_link, s.primary_btn_style), button(s.secondary_btn_text, s.secondary_btn_link, 'white')),
+	];
+	const image = imageWidget({ ...(s.image || { id: '', url: `${themeAssets}/manufacturing-precision.jpg` }), alt: s.image_alt }, audience ? 'mx-audience-image' : 'intro-visual');
+	if (audience) {
+		return nativeContainer(`audience mx-native${s.variant === 'audience_left' ? ' reverse' : ''}`, [
+			heading(s.section_heading),
+			nativeContainer('audience-panel', [nativeContainer('audience-copy', copy), image]),
+		], { html_tag: 'section' });
+	}
+	return nativeContainer('ref-intro mx-native', [image, nativeContainer('mx-intro-copy', copy)], { html_tag: 'section' });
+}
+
+function hero(s) {
+	return nativeContainer('hero mx-native mx-native-hero', [
+		nativeContainer('panel hero-copy', [
+			heading(s.kicker, 'p', 'hero-kicker'),
+			heading(`${escapeXml(s.headline_primary)} <span>${escapeXml(s.headline_secondary).replace(/\n/g, '<br>')}</span>`, 'h1'),
+			paragraph(s.lead_text, 'hero-lead'),
+			actions(button(s.primary_btn_text, s.primary_btn_link), button(s.secondary_btn_text, s.secondary_btn_link, 'tint')),
+		]),
+		imageWidget({ id: '', url: `${themeAssets}/medexos-homepage-hero-clean.png`, alt: 'Precision stainless steel instrument joint with technical drawings' }, 'panel hero-art mx-hero-clean-media mx-native-hero-image'),
+	], { html_tag: 'section' });
+}
+
+function catalogueGrid(s) {
+	return nativeContainer('portfolio mx-native', [
+		nativeContainer('portfolio-head', [
+			nativeContainer('portfolio-head-copy', sectionIntro(s)),
+			s.show_hub_button === 'yes' && button('Catalogue downloads', { url: '/portfolio/' }, 'white'),
+		]),
+		nativeContainer(`cards medexos-catalogue-grid mx-cols-${s.columns}`, CATALOGUES.map((cat) =>
+			nativeContainer('card', [
+				imageWidget({ id: '', url: `${muCovers}/${cat.coverFile}`, alt: `${cat.title} catalogue cover` }, 'mx-native-catalogue-cover'),
+				nativeContainer('card-body', [
+					s.show_edition_meta === 'yes' && heading(cat.editionMeta, 'span', 'spec-series-code'),
+					heading(cat.title, 'h3'),
+					paragraph(cat.summary),
+					button(s.cta_label, { url: `/${cat.slug}/` }, 'link'),
+				]),
+			], { html_tag: 'article' })
+		)),
+	], { html_tag: 'section' });
+}
+
+function catalogueDetail(s) {
+	const cat = CATALOGUES.find(({ slug }) => slug === s.catalogue_slug);
+	return nativeContainer('mx-native mx-native-catalogue', [
+		nativeContainer('catalogue-pillar-hero', [
+			nativeContainer('mx-catalogue-intro', [
+				heading(s.eyebrow, 'span', 'ref-kicker'),
+				heading(cat.title, 'h1'),
+				paragraph(s.custom_intro, 'hero-lead'),
+				paragraph(`${cat.editionMeta} · Series: ${cat.codeSeries} · Wholesale, Bulk & Distributor Supply`, 'catalogue-spec-bar'),
+				actions(
+					button('Request Catalogue PDF', { url: '#request-catalogue' }),
+					button(s.quote_btn_label, { url: `/contact/?enquiry=quote&catalogue=${cat.slug}` }, 'crimson'),
+				),
+			]),
+			imageWidget({ id: '', url: `${muCovers}/${cat.coverFile}`, alt: `${cat.title} catalogue cover` }, 'catalogue-cover-frame'),
+		], { html_tag: 'section' }),
+		featureCards({
+			kicker: 'Verified PDF Product Scope',
+			heading: `Product Groupings in ${cat.title}`,
+			columns: 2,
+			cards: cat.groups.map(({ code, title, detail }) => ({ tag: code, title, description: detail })),
+		}),
+		procurementSteps({
+			kicker: 'Buyer & Distributor Checklist',
+			heading: 'How to Prepare a Quotation Enquiry for This Range',
+			steps: cat.checklist.map(({ step, title, detail }) => ({ step_code: `STEP ${step}`, title, description: detail })),
+		}),
+		featureCards({
+			kicker: 'Supporting Procurement Guides',
+			heading: 'Helpful Pre-Order Reading',
+			columns: 2,
+			cards: cat.relatedGuides.map((slug) => {
+				const guide = SUPPORTING_GUIDES.find((item) => item.slug === slug);
+				return { tag: 'Buying Guide', title: guide.title, description: guide.intro, link_label: 'Read procurement guide', link_url: { url: `/${slug}/` } };
+			}),
+		}),
+	]);
+}
+
+function contactDetails(s) {
+	const catalogueButton = button('Catalogue Downloads', { url: '/portfolio/' }, 'crimson');
+	const whatsappButton = button('WhatsApp Enquiry', { url: BUSINESS.whatsappUrl, is_external: 'on' });
+	const email = `<a href="mailto:${BUSINESS.email}">${BUSINESS.email}</a>`;
+	const phone = `<a href="${BUSINESS.phoneHref}">${BUSINESS.phone}</a>`;
+	const contact = [
+		textWidget(`<p><strong>Telephone &amp; WhatsApp</strong><br>${phone}</p>`),
+		textWidget(`<p><strong>Email</strong><br>${email}</p>`),
+		paragraph(BUSINESS.fullAddress),
+	];
+	const media = (image, caption, className) => nativeContainer(className, [
+		imageWidget(image),
+		paragraph(caption, 'mx-contact-media-caption'),
+	], { html_tag: 'figure' });
+	const form = mxWidget('shortcode', { shortcode: '[medexos_contact_form]' });
+
+	switch (s.layout) {
+		case 'contact_hero_card':
+			return nativeContainer('mx-contact-split-hero mx-native', [
+				nativeContainer('mx-contact-white-card', [
+					heading(s.kicker, 'span', 'ref-kicker'), heading(s.heading, 'h1'), paragraph(s.intro, 'page-hero-lead'),
+					...contact, actions(whatsappButton, catalogueButton),
+				]),
+				media({ ...s.facility_image, alt: s.facility_alt }, s.facility_caption, 'mx-contact-media-card'),
+			], { html_tag: 'section' });
+		case 'owner_intro':
+			return nativeContainer('subpage-section compact mx-native', [
+				nativeContainer('mx-contact-owner-panel', [
+					media({ ...s.owner_portrait, alt: s.owner_portrait_alt }, s.owner_portrait_caption, 'mx-owner-portrait-frame'),
+					nativeContainer('mx-owner-intro-copy', [
+						imageWidget({ ...s.brand_logo, alt: BUSINESS.name }, 'mx-owner-brand-logo'), heading(s.kicker, 'span', 'ref-kicker'),
+						heading(s.owner_name), paragraph(s.owner_role, 'mx-owner-role'), paragraph(s.intro), paragraph(s.sub_body),
+						actions(button('Send a Direct Enquiry', { url: '#enquiry-form' }), whatsappButton),
+					]),
+				]),
+			], { html_tag: 'section' });
+		case 'map_address':
+			return nativeContainer('subpage-section compact mx-native', [
+				nativeContainer('mx-contact-map-grid', [
+					media({ ...s.map_image, alt: s.map_alt }, s.map_disclaimer, 'mx-contact-map-frame'),
+					nativeContainer('mx-contact-address-card', [
+						...sectionIntro(s), heading(BUSINESS.name, 'h3'), ...contact,
+						actions(button('Instagram', { url: BUSINESS.social.instagram }, 'white'), button('LinkedIn', { url: BUSINESS.social.linkedin }, 'white')),
+					]),
+				]),
+			], { html_tag: 'section' });
+		case 'contact_form':
+			return nativeContainer('subpage-section compact mx-native', [
+				nativeContainer('contact-main-grid', [
+					nativeContainer('panel content', [...sectionIntro(s), form]),
+					nativeContainer('quote-action-card', [
+						heading('Direct Medexos Desk', 'span', 'ref-kicker'), heading(BUSINESS.name, 'h3'),
+						...contact, actions(whatsappButton, catalogueButton),
+					]),
+				]),
+			], { html_tag: 'section', _element_id: 'enquiry-form' });
+		case 'cta_band':
+			return nativeContainer('ref-contact mx-native', [
+				nativeContainer('ref-contact-panel', [
+					nativeContainer('mx-contact-cta-intro', sectionIntro(s)),
+					nativeContainer('mx-contact-cta-actions', [
+						heading(s.sub_heading, 'h3'), paragraph(s.sub_body),
+						actions(whatsappButton, button('Contact & Quote', { url: '/contact/' }, 'white'), button(BUSINESS.phone, { url: BUSINESS.phoneHref }, 'white')),
+					]),
+				]),
+			], { html_tag: 'section', _element_id: 'contact' });
+	}
+}
+
+function nativeEditorialContent(nodes) {
+	const builders = {
+		'medexos-hero': hero,
+		'medexos-image-content': imageContent,
+		'medexos-feature-cards': featureCards,
+		'medexos-procurement-steps': procurementSteps,
+		'medexos-catalogue-grid': catalogueGrid,
+		'medexos-catalogue-detail': catalogueDetail,
+		'medexos-contact-details': contactDetails,
+	};
+	return nodes.map((node) => {
+		const build = builders[node.widgetType];
+		if (build) return build(node.settings) || node;
+		if (node.elements.length) node.elements = nativeEditorialContent(node.elements);
+		return node;
+	});
 }
 
 /* ---------- Reusable Block Builders (9 Editable Copy Blocks) ---------- */
@@ -565,19 +804,27 @@ function buildQualityCertificatesSection() {
 	const slots = [
 		{
 			title: 'ISO 9001 Certificate',
-			desc: 'Replace this placeholder image with your current ISO 9001 certificate scan.',
+			desc: 'Quality management system certificate',
 		},
 		{
 			title: 'ISO 13485 Certificate',
-			desc: 'Replace this placeholder image with your current ISO 13485 certificate scan.',
+			desc: 'Medical devices quality management system certificate',
 		},
 		{
 			title: 'CE Declaration of Conformity',
-			desc: 'Replace this placeholder image with your applicable CE compliance documentation.',
+			desc: 'Product conformity documentation',
 		},
 		{
-			title: 'SIMAP & SCCI Memberships',
-			desc: 'Replace this placeholder image with your association and chamber membership certificates.',
+			title: 'SIMAP Membership',
+			desc: 'Association membership document',
+		},
+		{
+			title: 'SCCI Membership',
+			desc: 'Chamber membership document',
+		},
+		{
+			title: 'FDA / cGMP',
+			desc: 'Supporting manufacturing documentation',
 		},
 	];
 
@@ -591,7 +838,7 @@ function buildQualityCertificatesSection() {
 			flex_justify_content: 'flex-start',
 			flex_align_items: 'center',
 			flex_gap: { column: '10', row: '10', isLinked: true, unit: 'px' },
-			width: { unit: '%', size: 23.5, sizes: [] },
+			width: { unit: '%', size: 32, sizes: [] },
 			width_tablet: { unit: '%', size: 48, sizes: [] },
 			width_mobile: { unit: '%', size: 100, sizes: [] },
 			background_background: 'classic',
@@ -616,7 +863,7 @@ function buildQualityCertificatesSection() {
 				elType: 'widget',
 				widgetType: 'image',
 				settings: {
-					image: { id: '', url: certPlaceholder },
+					image: { id: '', url: certPlaceholder, alt: `${slot.title} document placeholder` },
 					image_size: 'full',
 					align: 'center',
 					width: { unit: '%', size: 100, sizes: [] },
@@ -692,7 +939,7 @@ function buildQualityCertificatesSection() {
 				widgetType: 'text-editor',
 				settings: {
 					editor:
-						'<p style="text-align:center;max-width:680px;margin:0 auto;">Upload current Medexos certificates and supporting documents directly into each Image widget below using Elementor.</p>',
+						'<p style="text-align:center;max-width:680px;margin:0 auto;">Certificate scans and supporting documents.</p>',
 					text_color: '#4b5c6e',
 					typography_typography: 'custom',
 					typography_font_size: { unit: 'px', size: 15, sizes: [] },
@@ -1006,7 +1253,7 @@ function buildFallbackHtmlForCatalogue(cat) {
 
 /* ---------- Master Inventory Assembly ---------- */
 
-function buildReleaseInventory() {
+function buildReleaseInventory(qualityCards) {
 	const mainPages = [
 		{
 			slug: 'home',
@@ -1238,7 +1485,7 @@ function buildReleaseInventory() {
 
 	const pages = [...mainPages, ...cataloguePages, ...guidePages].map((spec) => {
 		resetIds();
-		const elementor_data = spec.build();
+		const elementor_data = nativeEditorialContent(spec.build());
 		return {
 			slug: spec.slug,
 			title: spec.title,
@@ -1291,7 +1538,7 @@ function buildReleaseInventory() {
 			slug: b.slug,
 			title: b.title,
 			usage_mode: 'editable_copy',
-			elementor_data: b.build(),
+			elementor_data: nativeEditorialContent(b.build()),
 		};
 	});
 
@@ -1317,6 +1564,14 @@ function buildReleaseInventory() {
 			})(),
 		},
 	];
+
+	shared_layouts.push({
+		slug: 'medexos-shared-quality',
+		title: 'Medexos Shared Quality Cards',
+		region: 'quality',
+		usage_mode: 'shared_global',
+		elementor_data: qualityCards,
+	});
 
 	return { pages, reusable_blocks, shared_layouts };
 }
@@ -1529,7 +1784,8 @@ function buildThemeOptionsJson() {
 }
 
 async function run() {
-	const inventory = buildReleaseInventory();
+	const qualityTemplate = JSON.parse(await fs.readFile(path.join(rootDir, 'elementor-templates', 'quality-cards-section.json'), 'utf-8'));
+	const inventory = buildReleaseInventory(qualityTemplate.content);
 
 	await fs.mkdir(path.join(rootDir, 'dist'), { recursive: true });
 	await fs.mkdir(path.join(rootDir, 'reusable-blocks'), { recursive: true });
@@ -1609,6 +1865,28 @@ async function run() {
 		JSON.stringify(catMap, null, 2) + '\n',
 		'utf-8'
 	);
+
+	// Package the same MU source in both release archives.
+	execFileSync('python3', ['-c', `
+from pathlib import Path
+from shutil import copytree
+from zipfile import ZipFile, ZIP_DEFLATED
+
+copytree('mu-plugins', 'medexos-surgical/mu-bundle', dirs_exist_ok=True)
+for source, package, prefix in (
+    ('medexos-surgical', 'medexos-surgical.zip', 'medexos-surgical/'),
+    ('mu-plugins', 'medexos-mu-plugins.zip', ''),
+    ('reusable-blocks', 'medexos-reusable-blocks.zip', ''),
+):
+    root = Path(source)
+    target = Path('dist') / package
+    pending = target.with_suffix('.zip.tmp')
+    with ZipFile(pending, 'w', ZIP_DEFLATED) as archive:
+        for file in sorted(root.rglob('*')):
+            if file.is_file() and file.name != 'medexos-homepage-hero.jpg':
+                archive.write(file, prefix + file.relative_to(root).as_posix())
+    pending.replace(target)
+`], { cwd: rootDir, stdio: 'inherit' });
 
 	console.log(
 		`Built release ${RELEASE_VERSION}: dist/medexos-pages-import.xml (${inventory.pages.length} pages + ${inventory.reusable_blocks.length} reusable blocks + ${inventory.shared_layouts.length} shared layouts), ${templateCount} page templates, ${inventory.reusable_blocks.length} reusable-blocks/*.json, pages-manifest.json, medexos-theme-options.json, catalogue-links.json.`

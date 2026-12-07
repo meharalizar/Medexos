@@ -459,11 +459,16 @@ function medexos_is_catalogue_context() {
  * @return int
  */
 function medexos_get_assigned_layout_id($region) {
-	if (!in_array($region, array('header', 'footer'), true)) {
+	if (!in_array($region, array('header', 'footer', 'quality'), true)) {
 		return 0;
 	}
 	if (!did_action('elementor/loaded') || !class_exists('\Elementor\Plugin')) {
 		return 0;
+	}
+
+	if ($region === 'quality') {
+		$layout = get_page_by_path('medexos-shared-quality', OBJECT, 'medexos_layout');
+		return $layout && $layout->post_status === 'publish' ? (int) $layout->ID : 0;
 	}
 
 	$opts      = medexos_get_theme_options();
@@ -502,7 +507,7 @@ function medexos_get_assigned_layout_id($region) {
  */
 function medexos_render_assigned_layout($region) {
 	$layout_id = medexos_get_assigned_layout_id($region);
-	if ($layout_id <= 0) {
+	if ($layout_id <= 0 || $layout_id === get_queried_object_id()) {
 		return false;
 	}
 
@@ -541,7 +546,7 @@ function medexos_get_assignable_layouts() {
 	));
 
 	foreach ($posts as $p) {
-		if ($p->post_name === 'default-kit') {
+		if (in_array($p->post_name, array('default-kit', 'medexos-shared-quality'), true)) {
 			continue;
 		}
 		$badge            = $p->post_type === 'medexos_layout' ? __('Shared Layout', 'medexos') : __('Elementor Template', 'medexos');

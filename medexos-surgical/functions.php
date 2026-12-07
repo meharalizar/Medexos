@@ -10,7 +10,7 @@ if (!defined('ABSPATH')) {
 	exit;
 }
 
-define('MEDEXOS_THEME_VERSION', '2.0.2');
+define('MEDEXOS_THEME_VERSION', '2.0.3');
 
 require_once get_template_directory() . '/inc/theme-options.php';
 require_once get_template_directory() . '/inc/widgets.php';
@@ -207,17 +207,13 @@ function medexos_uses_page_builder() {
 		}
 	}
 
-	if (is_page_template('templates/elementor-full-width.php')) {
-		return true;
-	}
-
 	if (!$post_id || !did_action('elementor/loaded')) {
 		return false;
 	}
 
 	$document = \Elementor\Plugin::$instance->documents->get($post_id);
 
-	return $document && $document->is_built_with_elementor();
+	return $document && $document->is_built_with_elementor() && !empty($document->get_elements_data());
 }
 
 /**
