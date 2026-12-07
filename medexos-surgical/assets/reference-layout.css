@@ -1967,3 +1967,26 @@ body .elementor .mx-native-button .elementor-button:focus-visible {
 		grid-template-columns: minmax(0, 1fr);
 	}
 }
+
+body .mx-native .mx-contact-icon-row.e-con {
+	display: grid;
+	grid-template-columns: 42px minmax(0, 1fr);
+	gap: 12px;
+	align-items: center;
+}
+
+body .mx-native .elementor-widget-icon.mx-native-contact-icon .elementor-icon {
+	display: inline-grid;
+	place-items: center;
+	width: 42px;
+	height: 42px;
+	border-radius: var(--mx-radius);
+	background: var(--mx-surface-tint);
+	color: var(--mx-navy);
+	font-size: 17px;
+}
+
+body .mx-native .mx-contact-icon-val p {
+	margin: 0;
+	overflow-wrap: anywhere;
+}

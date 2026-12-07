@@ -3,17 +3,17 @@
 Author: **Ali Zar**  
 Client: **Medexos Surgical Enterprises** (Head Marala Road, Kotli Loharan, Sialkot – 51220, Pakistan)
 
-## Repository & Deliverable Structure (v2.0.3 Staging Release)
+## Repository & Deliverable Structure (v2.0.4 Staging Release)
 
-- `medexos-surgical/` — Installable WordPress theme (`Version 2.0.3`, `Author: Ali Zar`) with **Appearance -> Medexos Theme Options** (Branding, Header, Contact + legacy WhatsApp migration, Homepage Hero, Footer, Header & Footer Layout Manager, JSON Export/Import), Footer Columns 1–4, optional Catalogue Sidebar, 4 native WordPress widgets, buying guides excluded from header/footer menus, and explicit MU-plugin installer (**Appearance -> Medexos MU Setup**).
-- `mu-plugins/` — Source for the **Medexos Core** must-use plugin (`Version 2.0.3`, `medexos-mu-loader.php` + `medexos-core/`), consolidating:
+- `medexos-surgical/` — Installable WordPress theme (`Version 2.0.4`, `Author: Ali Zar`) with **Appearance -> Medexos Theme Options** (Branding, Header, Contact + legacy WhatsApp migration, Homepage Hero, Footer, Header & Footer Layout Manager, JSON Export/Import), Footer Columns 1–4, optional Catalogue Sidebar, 4 native WordPress widgets, buying guides excluded from header/footer menus, and explicit MU-plugin installer (**Appearance -> Medexos MU Setup**).
+- `mu-plugins/` — Source for the **Medexos Core** must-use plugin (`Version 2.0.4`, `medexos-mu-loader.php` + `medexos-core/`), consolidating:
   - **Native Elementor Free page content**, with dynamic Medexos forms and shared navigation/footer widgets. Legacy Medexos widgets remain registered so earlier Elementor pages can still render.
   - **Shared Layouts** (`medexos_layout` CPT) for global header/footer overrides vs. **Reusable Blocks** (`reusable-blocks/`) for editable page-level copies
   - **Repeatable Existing-Site Updater** (**Tools -> Medexos Release Updater** + WP-CLI `wp medexos update-site`) with slug matching, dry-run preview, preservation of existing populated content by default, target-site media resolution, optional staging legal publishing, and post-level backup/rollback
   - Server-side catalogue PDF delivery (`[medexos_catalogue id="..."]`) mapped strictly from validated slugs to the 7 approved URLs in `catalogue-links.json`
   - Structured Contact & Quotation form (`[medexos_contact_form]`) supporting `?enquiry=quote&catalogue=<slug>` pre-selection
   - Rank Math Free metadata sync and non-duplicate `rank_math/json_ld` schema enrichment (`Organization`, `ContactPage`, `CollectionPage`/`ItemList`, `ItemPage`/`DigitalDocument`)
-- `dist/medexos-surgical.zip` — Clean installable WordPress theme ZIP (contains synced v2.0.3 `mu-bundle/`; excludes `preview/`).
+- `dist/medexos-surgical.zip` — Clean installable WordPress theme ZIP (contains synced v2.0.4 `mu-bundle/`; excludes `preview/`).
 - `dist/medexos-mu-plugins.zip` — Clean standalone must-use plugin ZIP (`medexos-mu-loader.php` + `medexos-core/` at ZIP root; excludes `preview/`).
 - `dist/medexos-pages-import.xml` — WordPress WXR 1.2 XML import for fresh staging builds (all 22 pages published in staging including Legal Notice, Privacy Policy, and Terms & Conditions with explicit pending-item lists, plus 9 Elementor Reusable Blocks and 3 Shared Layouts).
 - `dist/medexos-theme-options.json` — Default Theme Options export (separate from pages XML; includes `medexos-homepage-hero-clean.png` default and Instagram/LinkedIn links).
@@ -28,7 +28,7 @@ Client: **Medexos Surgical Enterprises** (Head Marala Road, Kotli Loharan, Sialk
 
 ## WordPress Staging Quick Start (See `RELEASE-SETUP.md` for Full Steps)
 
-1. **Install Theme**: Upload `dist/medexos-surgical.zip` under **Appearance -> Themes -> Add New -> Upload Theme** and activate **Medexos Surgical** (`2.0.3`).
+1. **Install Theme**: Upload `dist/medexos-surgical.zip` under **Appearance -> Themes -> Add New -> Upload Theme** and activate **Medexos Surgical** (`2.0.4`).
 2. **Install Medexos Core MU-Plugin**: Run **Appearance -> Medexos MU Setup -> Install Medexos MU-Plugin Now** (or extract `dist/medexos-mu-plugins.zip` directly into `wp-content/mu-plugins/` on locked filesystems). Deactivate legacy standalone `medexos-catalogue-requests` / `medexos-seo` plugins once active in **Plugins -> Must-Use**.
 3. **Choose Content Workflow**:
    - **Fresh Staging Site**: Import `dist/medexos-pages-import.xml` via **Tools -> Import -> WordPress**, then import `dist/medexos-theme-options.json` under **Appearance -> Medexos Theme Options -> Export / Import**, and set `Home` as the static front page.

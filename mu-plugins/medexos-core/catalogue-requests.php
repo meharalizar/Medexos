@@ -372,25 +372,28 @@ function medexos_core_handle_catalogue_request() {
 	$clean_title = medexos_core_clean_header_value($item['title']);
 	$clean_email = medexos_core_clean_header_value($email);
 
-	// 1. Send approved PDF link to requester.
+	// 1. Send the approved link as an HTML anchor, without a PDF attachment.
 	$requester_subject = 'Your Medexos Surgical Catalogue: ' . $clean_title;
 	$requester_body    = sprintf(
-		"Hello %s,\n\nThank you for requesting the %s catalogue from %s.\n\nDownload your approved PDF catalogue here:\n%s\n\nCatalogue Reference Series: %s\n\nTo request a written wholesale quotation, bulk pricing, or product documentation, reply to this email or message us on WhatsApp at %s.\n\nBest regards,\n%s\n%s, %s - %s, %s\n%s",
-		$name,
-		$item['title'],
-		$profile['name'],
-		$pdf_url,
-		$item['code_series'],
-		$profile['phone'],
-		$profile['name'],
-		$profile['address_line'],
-		$profile['city'],
-		$profile['postal_code'],
-		$profile['country'],
-		$profile['url']
+		'<p>Hello %1$s,</p><p>Thank you for requesting the %2$s catalogue from %3$s.</p>'
+		. '<p><a href="%4$s">Download the %2$s catalogue (PDF)</a></p>'
+		. '<p>Catalogue Reference Series: %5$s</p>'
+		. '<p>For a written quotation, bulk pricing, or product documentation, reply to this email or message us on WhatsApp at %6$s.</p>'
+		. '<p>Best regards,<br>%3$s<br>%7$s, %8$s – %9$s, %10$s<br>%11$s</p>',
+		esc_html($name),
+		esc_html($item['title']),
+		esc_html($profile['name']),
+		esc_url($pdf_url),
+		esc_html($item['code_series']),
+		esc_html($profile['phone']),
+		esc_html($profile['address_line']),
+		esc_html($profile['city']),
+		esc_html($profile['postal_code']),
+		esc_html($profile['country']),
+		esc_html($profile['url'])
 	);
 	$requester_headers = array(
-		'Content-Type: text/plain; charset=UTF-8',
+		'Content-Type: text/html; charset=UTF-8',
 		'Reply-To: ' . medexos_core_clean_header_value($profile['name'] . ' <' . $recipient . '>'),
 	);
 	$ok_requester = wp_mail($email, $requester_subject, $requester_body, $requester_headers);

@@ -3,7 +3,7 @@
  * Plugin Name: Medexos Surgical Core (MU Loader)
  * Plugin URI: https://medexossurgical.com/
  * Description: Must-use core for Medexos Surgical: custom Elementor Free widgets, shared layouts, verified catalogue PDF email delivery, Rank Math Free integration, and repeatable existing-site updater.
- * Version: 2.0.3
+ * Version: 2.0.4
  * Author: Ali Zar
  * License: GPL-2.0-or-later
  * Requires PHP: 7.4
@@ -55,7 +55,7 @@ if ('' !== $medexos_core_problem) {
 }
 
 define('MEDEXOS_MU_CORE_LOADED', true);
-define('MEDEXOS_MU_CORE_VERSION', '2.0.3');
+define('MEDEXOS_MU_CORE_VERSION', '2.0.4');
 define('MEDEXOS_MU_CORE_DIR', $medexos_core_dir);
 define('MEDEXOS_MU_CORE_URL', plugins_url('medexos-core', __FILE__));
 

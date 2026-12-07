@@ -21,7 +21,7 @@
       },
       "elements": [
         {
-          "id": "sec00017",
+          "id": "sec00026",
           "elType": "container",
           "isInner": false,
           "settings": {
@@ -47,7 +47,7 @@
           },
           "elements": [
             {
-              "id": "sec00013",
+              "id": "sec00022",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -72,7 +72,7 @@
               },
               "elements": [
                 {
-                  "id": "w0000f",
+                  "id": "w0001e",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -83,7 +83,7 @@
                   "elements": []
                 },
                 {
-                  "id": "w00010",
+                  "id": "w0001f",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -94,7 +94,7 @@
                   "elements": []
                 },
                 {
-                  "id": "w00011",
+                  "id": "w00020",
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
@@ -104,37 +104,271 @@
                   "elements": []
                 },
                 {
-                  "id": "w0000b",
-                  "elType": "widget",
-                  "widgetType": "text-editor",
-                  "settings": {
-                    "editor": "<p><strong>Telephone &amp; WhatsApp</strong><br><a href=\"tel:+923296324928\">+92 329 6324928</a></p>",
-                    "_css_classes": ""
-                  },
-                  "elements": []
-                },
-                {
-                  "id": "w0000c",
-                  "elType": "widget",
-                  "widgetType": "text-editor",
-                  "settings": {
-                    "editor": "<p><strong>Email</strong><br><a href=\"mailto:info@medexossurgical.com\">info@medexossurgical.com</a></p>",
-                    "_css_classes": ""
-                  },
-                  "elements": []
-                },
-                {
-                  "id": "w0000d",
-                  "elType": "widget",
-                  "widgetType": "text-editor",
-                  "settings": {
-                    "editor": "<p>Head Marala Road, Kotli Loharan, Sialkot – 51220, Pakistan</p>",
-                    "_css_classes": ""
-                  },
-                  "elements": []
-                },
-                {
                   "id": "sec00012",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "css_classes": "mx-contact-icon-row",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w0000e",
+                      "elType": "widget",
+                      "widgetType": "icon",
+                      "settings": {
+                        "selected_icon": {
+                          "value": "fas fa-phone",
+                          "library": "fa-solid"
+                        },
+                        "_css_classes": "mx-native-contact-icon"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "sec00011",
+                      "elType": "container",
+                      "isInner": false,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": true
+                        },
+                        "css_classes": "mx-native-contact-detail",
+                        "flex_gap": {
+                          "unit": "px",
+                          "size": 0,
+                          "column": "0",
+                          "row": "0",
+                          "isLinked": true
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "w0000f",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Telephone & WhatsApp",
+                            "header_size": "span",
+                            "_css_classes": "mx-contact-icon-label"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w00010",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "settings": {
+                            "editor": "<p><a href=\"tel:+923296324928\">+92 329 6324928</a></p>",
+                            "_css_classes": "mx-contact-icon-val"
+                          },
+                          "elements": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "sec00017",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "css_classes": "mx-contact-icon-row",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w00013",
+                      "elType": "widget",
+                      "widgetType": "icon",
+                      "settings": {
+                        "selected_icon": {
+                          "value": "fas fa-envelope",
+                          "library": "fa-solid"
+                        },
+                        "_css_classes": "mx-native-contact-icon"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "sec00016",
+                      "elType": "container",
+                      "isInner": false,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": true
+                        },
+                        "css_classes": "mx-native-contact-detail",
+                        "flex_gap": {
+                          "unit": "px",
+                          "size": 0,
+                          "column": "0",
+                          "row": "0",
+                          "isLinked": true
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "w00014",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Email",
+                            "header_size": "span",
+                            "_css_classes": "mx-contact-icon-label"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w00015",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "settings": {
+                            "editor": "<p><a href=\"mailto:info@medexossurgical.com\">info@medexossurgical.com</a></p>",
+                            "_css_classes": "mx-contact-icon-val"
+                          },
+                          "elements": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "sec0001c",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "css_classes": "mx-contact-icon-row",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w00018",
+                      "elType": "widget",
+                      "widgetType": "icon",
+                      "settings": {
+                        "selected_icon": {
+                          "value": "fas fa-map-marker-alt",
+                          "library": "fa-solid"
+                        },
+                        "_css_classes": "mx-native-contact-icon"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "sec0001b",
+                      "elType": "container",
+                      "isInner": false,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": true
+                        },
+                        "css_classes": "mx-native-contact-detail",
+                        "flex_gap": {
+                          "unit": "px",
+                          "size": 0,
+                          "column": "0",
+                          "row": "0",
+                          "isLinked": true
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "w00019",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Office & Manufacturing Location",
+                            "header_size": "span",
+                            "_css_classes": "mx-contact-icon-label"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w0001a",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "settings": {
+                            "editor": "<p>Head Marala Road, Kotli Loharan, Sialkot – 51220, Pakistan</p>",
+                            "_css_classes": "mx-contact-icon-val"
+                          },
+                          "elements": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "sec00021",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -190,7 +424,7 @@
               ]
             },
             {
-              "id": "sec00016",
+              "id": "sec00025",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -216,7 +450,7 @@
               },
               "elements": [
                 {
-                  "id": "w00014",
+                  "id": "w00023",
                   "elType": "widget",
                   "widgetType": "image",
                   "settings": {
@@ -231,7 +465,7 @@
                   "elements": []
                 },
                 {
-                  "id": "w00015",
+                  "id": "w00024",
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
@@ -264,7 +498,7 @@
       },
       "elements": [
         {
-          "id": "sec0002a",
+          "id": "sec00048",
           "elType": "container",
           "isInner": false,
           "settings": {
@@ -290,7 +524,7 @@
           },
           "elements": [
             {
-              "id": "sec00029",
+              "id": "sec00047",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -315,7 +549,7 @@
               },
               "elements": [
                 {
-                  "id": "sec0001f",
+                  "id": "sec0003d",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -341,7 +575,7 @@
                   },
                   "elements": [
                     {
-                      "id": "w0001e",
+                      "id": "w0003c",
                       "elType": "widget",
                       "widgetType": "image",
                       "settings": {
@@ -358,7 +592,7 @@
                   ]
                 },
                 {
-                  "id": "sec00028",
+                  "id": "sec00046",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -383,7 +617,7 @@
                   },
                   "elements": [
                     {
-                      "id": "w00020",
+                      "id": "w0003e",
                       "elType": "widget",
                       "widgetType": "image",
                       "settings": {
@@ -398,7 +632,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00021",
+                      "id": "w0003f",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -409,7 +643,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00022",
+                      "id": "w00040",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -420,7 +654,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00023",
+                      "id": "w00041",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -430,7 +664,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00024",
+                      "id": "w00042",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -440,7 +674,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00025",
+                      "id": "w00043",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -450,7 +684,7 @@
                       "elements": []
                     },
                     {
-                      "id": "sec00027",
+                      "id": "sec00045",
                       "elType": "container",
                       "isInner": false,
                       "settings": {
@@ -475,7 +709,7 @@
                       },
                       "elements": [
                         {
-                          "id": "w00026",
+                          "id": "w00044",
                           "elType": "widget",
                           "widgetType": "button",
                           "settings": {
@@ -488,7 +722,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w00019",
+                          "id": "w00028",
                           "elType": "widget",
                           "widgetType": "button",
                           "settings": {
@@ -529,7 +763,7 @@
       },
       "elements": [
         {
-          "id": "sec0003c",
+          "id": "sec00069",
           "elType": "container",
           "isInner": false,
           "settings": {
@@ -555,7 +789,7 @@
           },
           "elements": [
             {
-              "id": "sec0003b",
+              "id": "sec00068",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -580,7 +814,7 @@
               },
               "elements": [
                 {
-                  "id": "sec00033",
+                  "id": "sec00060",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -606,7 +840,7 @@
                   },
                   "elements": [
                     {
-                      "id": "w00031",
+                      "id": "w0005e",
                       "elType": "widget",
                       "widgetType": "image",
                       "settings": {
@@ -621,7 +855,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00032",
+                      "id": "w0005f",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -633,7 +867,7 @@
                   ]
                 },
                 {
-                  "id": "sec0003a",
+                  "id": "sec00067",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -658,7 +892,7 @@
                   },
                   "elements": [
                     {
-                      "id": "w00034",
+                      "id": "w00061",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -669,7 +903,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00035",
+                      "id": "w00062",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -680,7 +914,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00036",
+                      "id": "w00063",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -691,7 +925,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w0002d",
+                      "id": "w0004b",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -701,7 +935,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w0002e",
+                      "id": "w0004c",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -711,7 +945,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w0002f",
+                      "id": "w0004d",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -721,7 +955,7 @@
                       "elements": []
                     },
                     {
-                      "id": "sec00039",
+                      "id": "sec00066",
                       "elType": "container",
                       "isInner": false,
                       "settings": {
@@ -746,7 +980,7 @@
                       },
                       "elements": [
                         {
-                          "id": "w00037",
+                          "id": "w00064",
                           "elType": "widget",
                           "widgetType": "button",
                           "settings": {
@@ -759,7 +993,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w00038",
+                          "id": "w00065",
                           "elType": "widget",
                           "widgetType": "button",
                           "settings": {
@@ -774,6 +1008,170 @@
                       ]
                     }
                   ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec00091",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        },
+        "css_classes": "subpage-section mx-native",
+        "flex_gap": {
+          "unit": "px",
+          "size": 0,
+          "column": "0",
+          "row": "0",
+          "isLinked": true
+        },
+        "html_tag": "section"
+      },
+      "elements": [
+        {
+          "id": "w00089",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Help us route your enquiry",
+            "header_size": "h2",
+            "_css_classes": ""
+          },
+          "elements": []
+        },
+        {
+          "id": "sec00090",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "css_classes": "spec-group-grid mx-cols-2",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "sec0008c",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "spec-group-card",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "w0008a",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Product and catalogue questions",
+                    "header_size": "h3",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0008b",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Use the catalogue request on the relevant range page for its PDF link. In the contact form, select a range and include any item codes or specifications you want us to check.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "sec0008f",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "spec-group-card",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "w0008d",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Wholesale quotes and distributor discussions",
+                    "header_size": "h3",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0008e",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>For a quote, list quantities by item code and give the destination country. For a partnership enquiry, share your markets, priority ranges and expected order volumes.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
                 }
               ]
             }
@@ -799,7 +1197,7 @@
       },
       "elements": [
         {
-          "id": "sec0004c",
+          "id": "sec00088",
           "elType": "container",
           "isInner": false,
           "settings": {
@@ -826,7 +1224,7 @@
           },
           "elements": [
             {
-              "id": "sec0004b",
+              "id": "sec00087",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -851,7 +1249,7 @@
               },
               "elements": [
                 {
-                  "id": "sec00046",
+                  "id": "sec00082",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -876,7 +1274,7 @@
                   },
                   "elements": [
                     {
-                      "id": "w00043",
+                      "id": "w0007f",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -887,7 +1285,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00044",
+                      "id": "w00080",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -898,7 +1296,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00045",
+                      "id": "w00081",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -908,7 +1306,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00042",
+                      "id": "w0007e",
                       "elType": "widget",
                       "widgetType": "shortcode",
                       "settings": {
@@ -919,7 +1317,7 @@
                   ]
                 },
                 {
-                  "id": "sec0004a",
+                  "id": "sec00086",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -944,7 +1342,7 @@
                   },
                   "elements": [
                     {
-                      "id": "w00047",
+                      "id": "w00083",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -955,7 +1353,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00048",
+                      "id": "w00084",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -966,7 +1364,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w0003f",
+                      "id": "w0006c",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -976,7 +1374,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00040",
+                      "id": "w0006d",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -986,7 +1384,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00041",
+                      "id": "w0006e",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -996,7 +1394,7 @@
                       "elements": []
                     },
                     {
-                      "id": "sec00049",
+                      "id": "sec00085",
                       "elType": "container",
                       "isInner": false,
                       "settings": {
@@ -1021,7 +1419,7 @@
                       },
                       "elements": [
                         {
-                          "id": "w0003e",
+                          "id": "w0006b",
                           "elType": "widget",
                           "widgetType": "button",
                           "settings": {
@@ -1035,7 +1433,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w0003d",
+                          "id": "w0006a",
                           "elType": "widget",
                           "widgetType": "button",
                           "settings": {

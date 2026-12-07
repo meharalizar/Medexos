@@ -10,6 +10,7 @@ const rootDir = path.resolve(__dirname, '..');
 const JS_FILES = [
 	'medexos-surgical/assets/menu.js',
 	'preview/catalogues-data.mjs',
+	'preview/procurement-content.mjs',
 	'preview/preview-catalogue.js',
 	'preview/pages.mjs',
 	'preview/server.mjs',
@@ -35,6 +36,7 @@ const ALLOWED_WIDGETS = new Set([
 	'text-editor',
 	'image',
 	'button',
+	'icon',
 	'shortcode',
 ]);
 

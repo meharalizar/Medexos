@@ -890,7 +890,7 @@
       },
       "elements": [
         {
-          "id": "sec00057",
+          "id": "sec00066",
           "elType": "container",
           "isInner": false,
           "settings": {
@@ -917,7 +917,7 @@
           },
           "elements": [
             {
-              "id": "sec00056",
+              "id": "sec00065",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -942,7 +942,7 @@
               },
               "elements": [
                 {
-                  "id": "sec0004f",
+                  "id": "sec0005e",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -967,7 +967,7 @@
                   },
                   "elements": [
                     {
-                      "id": "w0004c",
+                      "id": "w0005b",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -978,7 +978,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w0004d",
+                      "id": "w0005c",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -989,7 +989,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w0004e",
+                      "id": "w0005d",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -1001,7 +1001,7 @@
                   ]
                 },
                 {
-                  "id": "sec00055",
+                  "id": "sec00064",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -1026,7 +1026,7 @@
                   },
                   "elements": [
                     {
-                      "id": "w00050",
+                      "id": "w0005f",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -1037,7 +1037,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00051",
+                      "id": "w00060",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -1047,7 +1047,7 @@
                       "elements": []
                     },
                     {
-                      "id": "sec00054",
+                      "id": "sec00063",
                       "elType": "container",
                       "isInner": false,
                       "settings": {
@@ -1086,7 +1086,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w00052",
+                          "id": "w00061",
                           "elType": "widget",
                           "widgetType": "button",
                           "settings": {
@@ -1099,7 +1099,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w00053",
+                          "id": "w00062",
                           "elType": "widget",
                           "widgetType": "button",
                           "settings": {
@@ -1114,6 +1114,170 @@
                       ]
                     }
                   ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec0006f",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        },
+        "css_classes": "subpage-section mx-native",
+        "flex_gap": {
+          "unit": "px",
+          "size": 0,
+          "column": "0",
+          "row": "0",
+          "isLinked": true
+        },
+        "html_tag": "section"
+      },
+      "elements": [
+        {
+          "id": "w00067",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Prepare a wholesale quotation request",
+            "header_size": "h2",
+            "_css_classes": ""
+          },
+          "elements": []
+        },
+        {
+          "id": "sec0006e",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "css_classes": "spec-group-grid mx-cols-2",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "sec0006a",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "spec-group-card",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "w00068",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Build a line-by-line enquiry",
+                    "header_size": "h3",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00069",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Share quantities by item code and distinguish a trial order from an expected repeat order. Include the delivery destination and the date you need the quotation for your purchasing decision.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "sec0006d",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "spec-group-card",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "w0006b",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Ask about commercial options",
+                    "header_size": "h3",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0006c",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>If you need particular packaging, labelling or private-label arrangements, describe them in the enquiry. Ask Medexos to confirm feasibility, quantities, timing and terms in the written quotation.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
                 }
               ]
             }

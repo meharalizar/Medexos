@@ -1347,7 +1347,7 @@
       },
       "elements": [
         {
-          "id": "sec00053",
+          "id": "sec00062",
           "elType": "container",
           "isInner": false,
           "settings": {
@@ -1374,7 +1374,7 @@
           },
           "elements": [
             {
-              "id": "sec00052",
+              "id": "sec00061",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -1399,7 +1399,7 @@
               },
               "elements": [
                 {
-                  "id": "sec0004b",
+                  "id": "sec0005a",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -1424,7 +1424,7 @@
                   },
                   "elements": [
                     {
-                      "id": "w00048",
+                      "id": "w00057",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -1435,7 +1435,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00049",
+                      "id": "w00058",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -1446,7 +1446,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w0004a",
+                      "id": "w00059",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -1458,7 +1458,7 @@
                   ]
                 },
                 {
-                  "id": "sec00051",
+                  "id": "sec00060",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -1483,7 +1483,7 @@
                   },
                   "elements": [
                     {
-                      "id": "w0004c",
+                      "id": "w0005b",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -1494,7 +1494,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w0004d",
+                      "id": "w0005c",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -1504,7 +1504,7 @@
                       "elements": []
                     },
                     {
-                      "id": "sec00050",
+                      "id": "sec0005f",
                       "elType": "container",
                       "isInner": false,
                       "settings": {
@@ -1543,7 +1543,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w0004e",
+                          "id": "w0005d",
                           "elType": "widget",
                           "widgetType": "button",
                           "settings": {
@@ -1556,7 +1556,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w0004f",
+                          "id": "w0005e",
                           "elType": "widget",
                           "widgetType": "button",
                           "settings": {
@@ -1571,6 +1571,170 @@
                       ]
                     }
                   ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec0006b",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        },
+        "css_classes": "subpage-section mx-native",
+        "flex_gap": {
+          "unit": "px",
+          "size": 0,
+          "column": "0",
+          "row": "0",
+          "isLinked": true
+        },
+        "html_tag": "section"
+      },
+      "elements": [
+        {
+          "id": "w00063",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Request documentation for the items you are reviewing",
+            "header_size": "h2",
+            "_css_classes": ""
+          },
+          "elements": []
+        },
+        {
+          "id": "sec0006a",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "css_classes": "spec-group-grid mx-cols-2",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "sec00066",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "spec-group-card",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "w00064",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Identify the product and destination",
+                    "header_size": "h3",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00065",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Send the item code, catalogue edition and intended market when requesting documentation. Tell us which declaration, inspection record or other document your purchasing team needs.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "sec00069",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "spec-group-card",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "w00067",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Check the scope of the document",
+                    "header_size": "h3",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00068",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Review the named entity, dates, product coverage and any stated limitations on the actual document. Raise questions about a specific item with Medexos before relying on a logo or a catalogue listing.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
                 }
               ]
             }

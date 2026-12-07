@@ -4,7 +4,7 @@
   "type": "page",
   "content": [
     {
-      "id": "sec00003",
+      "id": "sec0000f",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -23,12 +23,55 @@
       },
       "elements": [
         {
-          "id": "w00001",
+          "id": "w0000b",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
             "title": "Terms and Conditions",
-            "header_size": "h1"
+            "header_size": "h1",
+            "_css_classes": ""
+          },
+          "elements": []
+        },
+        {
+          "id": "w0000c",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>General terms governing website use, product catalogue requests, and commercial B2B enquiries with Medexos Surgical Enterprises. Published for staging review; complete the commercial and legal terms below before live deployment.</p>",
+            "_css_classes": ""
+          },
+          "elements": []
+        },
+        {
+          "id": "w0000d",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Details to Complete Before Live Deployment",
+            "header_size": "h2",
+            "_css_classes": ""
+          },
+          "elements": []
+        },
+        {
+          "id": "w0000e",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<ul><li>Quotation validity period, accepted payment methods, deposit/balance terms, and currency rules</li><li>Standard shipping Incoterms, export/customs responsibilities, and transit risk transfer</li><li>Incoming inspection window, shortage/defect claim procedure, and return authorization terms</li><li>Manufacturing warranty scope, sterilization/reprocessing exclusions, and limitation of liability wording</li><li>Governing law, arbitration or court jurisdiction, and force majeure clause</li></ul>",
+            "_css_classes": "staging-completion-note"
+          },
+          "elements": []
+        },
+        {
+          "id": "w00001",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "1. Scope &amp; Non-Binding Website Information",
+            "header_size": "h2",
+            "_css_classes": ""
           },
           "elements": []
         },
@@ -37,7 +80,92 @@
           "elType": "widget",
           "widgetType": "text-editor",
           "settings": {
-            "editor": "<p>General terms governing website use, product catalogue requests, and commercial B2B enquiries with Medexos Surgical Enterprises. Published for staging review; complete the commercial and legal terms below before live deployment.</p><div class=\"staging-completion-note\"><strong>Details to Complete Before Live Deployment</strong><ul><li>Quotation validity period, accepted payment methods, deposit/balance terms, and currency rules</li><li>Standard shipping Incoterms, export/customs responsibilities, and transit risk transfer</li><li>Incoming inspection window, shortage/defect claim procedure, and return authorization terms</li><li>Manufacturing warranty scope, sterilization/reprocessing exclusions, and limitation of liability wording</li><li>Governing law, arbitration or court jurisdiction, and force majeure clause</li></ul></div><h2>1. Scope &amp; Non-Binding Website Information</h2><p>Product catalogues, specifications, and pages published on this website by <strong>Medexos Surgical Enterprises</strong> (Owner: Muhammad Omer) serve as non-binding invitations for commercial enquiries. Binding supply contracts take effect only upon written quotation acceptance and order confirmation.</p><h2>2. Quotations, Pricing &amp; Payment Terms</h2><p>Approved quotation validity periods, accepted currencies, advance/balance payment milestones, and banking or letter-of-credit conditions must be confirmed and inserted prior to live launch.</p><h2>3. Shipping, Incoterms &amp; Inspection</h2><p>Applicable delivery Incoterms (e.g., EXW, FOB, CIF, DDP), freight/customs responsibility, and incoming inspection and claim notification windows must be confirmed before live launch.</p><h2>4. Warranty, Reprocessing &amp; Liability</h2><p>Product warranty scope, care/reprocessing exclusions, return authorization procedures, and liability limits must be reviewed and approved before live launch.</p><h2>5. Governing Law &amp; Jurisdiction</h2><p>Applicable governing law and dispute resolution venue must be confirmed by Medexos Surgical Enterprises and legal counsel before live launch.</p>"
+            "editor": "<p>Product catalogues, specifications, and pages published on this website by <strong>Medexos Surgical Enterprises</strong> (Owner: Muhammad Omer) serve as non-binding invitations for commercial enquiries. Binding supply contracts take effect only upon written quotation acceptance and order confirmation.</p>",
+            "_css_classes": ""
+          },
+          "elements": []
+        },
+        {
+          "id": "w00003",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "2. Quotations, Pricing &amp; Payment Terms",
+            "header_size": "h2",
+            "_css_classes": ""
+          },
+          "elements": []
+        },
+        {
+          "id": "w00004",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>Approved quotation validity periods, accepted currencies, advance/balance payment milestones, and banking or letter-of-credit conditions must be confirmed and inserted prior to live launch.</p>",
+            "_css_classes": ""
+          },
+          "elements": []
+        },
+        {
+          "id": "w00005",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "3. Shipping, Incoterms &amp; Inspection",
+            "header_size": "h2",
+            "_css_classes": ""
+          },
+          "elements": []
+        },
+        {
+          "id": "w00006",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>Applicable delivery Incoterms (e.g., EXW, FOB, CIF, DDP), freight/customs responsibility, and incoming inspection and claim notification windows must be confirmed before live launch.</p>",
+            "_css_classes": ""
+          },
+          "elements": []
+        },
+        {
+          "id": "w00007",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "4. Warranty, Reprocessing &amp; Liability",
+            "header_size": "h2",
+            "_css_classes": ""
+          },
+          "elements": []
+        },
+        {
+          "id": "w00008",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>Product warranty scope, care/reprocessing exclusions, return authorization procedures, and liability limits must be reviewed and approved before live launch.</p>",
+            "_css_classes": ""
+          },
+          "elements": []
+        },
+        {
+          "id": "w00009",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "5. Governing Law &amp; Jurisdiction",
+            "header_size": "h2",
+            "_css_classes": ""
+          },
+          "elements": []
+        },
+        {
+          "id": "w0000a",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>Applicable governing law and dispute resolution venue must be confirmed by Medexos Surgical Enterprises and legal counsel before live launch.</p>",
+            "_css_classes": ""
           },
           "elements": []
         }

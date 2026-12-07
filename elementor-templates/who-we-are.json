@@ -739,7 +739,7 @@
       },
       "elements": [
         {
-          "id": "sec00049",
+          "id": "sec00058",
           "elType": "container",
           "isInner": false,
           "settings": {
@@ -766,7 +766,7 @@
           },
           "elements": [
             {
-              "id": "sec00048",
+              "id": "sec00057",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -791,7 +791,7 @@
               },
               "elements": [
                 {
-                  "id": "sec00041",
+                  "id": "sec00050",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -816,7 +816,7 @@
                   },
                   "elements": [
                     {
-                      "id": "w0003e",
+                      "id": "w0004d",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -827,7 +827,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w0003f",
+                      "id": "w0004e",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -838,7 +838,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00040",
+                      "id": "w0004f",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -850,7 +850,7 @@
                   ]
                 },
                 {
-                  "id": "sec00047",
+                  "id": "sec00056",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -875,7 +875,7 @@
                   },
                   "elements": [
                     {
-                      "id": "w00042",
+                      "id": "w00051",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -886,7 +886,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00043",
+                      "id": "w00052",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -896,7 +896,7 @@
                       "elements": []
                     },
                     {
-                      "id": "sec00046",
+                      "id": "sec00055",
                       "elType": "container",
                       "isInner": false,
                       "settings": {
@@ -935,7 +935,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w00044",
+                          "id": "w00053",
                           "elType": "widget",
                           "widgetType": "button",
                           "settings": {
@@ -948,7 +948,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w00045",
+                          "id": "w00054",
                           "elType": "widget",
                           "widgetType": "button",
                           "settings": {
@@ -963,6 +963,170 @@
                       ]
                     }
                   ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec00061",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        },
+        "css_classes": "subpage-section mx-native",
+        "flex_gap": {
+          "unit": "px",
+          "size": 0,
+          "column": "0",
+          "row": "0",
+          "isLinked": true
+        },
+        "html_tag": "section"
+      },
+      "elements": [
+        {
+          "id": "w00059",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "From the catalogue to a written specification",
+            "header_size": "h2",
+            "_css_classes": ""
+          },
+          "elements": []
+        },
+        {
+          "id": "sec00060",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "css_classes": "spec-group-grid mx-cols-2",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "sec0005c",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "spec-group-card",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "w0005a",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Discuss your requirements with Medexos",
+                    "header_size": "h3",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0005b",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Our Sialkot office is the point of contact for product references, specification questions and wholesale enquiries. If you are comparing instruments, send the drawing or reference alongside a short description of the dimensions or features that matter.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "sec0005f",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "spec-group-card",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "w0005d",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Clarify the scope before ordering",
+                    "header_size": "h3",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0005e",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Ask which catalogue item matches the requirement and whether any differences need written confirmation. Request the relevant product documentation, packaging information or inspection details for the exact item under review.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
                 }
               ]
             }

@@ -1,3 +1,4 @@
+import { renderProcurementContent } from './procurement-content.mjs';
 import { BUSINESS, CATALOGUES, CATALOGUE_BY_SLUG, SUPPORTING_GUIDES } from './catalogues-data.mjs';
 
 export { BUSINESS, CATALOGUES, SUPPORTING_GUIDES };
@@ -171,7 +172,7 @@ function renderHeader(currentRoute) {
 			<span>Menu</span>
 		</button>
 
-		<nav aria-label="Primary navigation" id="primary-nav">
+		<nav aria-label="Primary navigation" id="primary-nav" class="mx-primary-nav">
 			<ul class="nav">
 				<li class="${isHome ? 'current-menu-item' : ''}">
 					<a href="/"${isHome ? ' aria-current="page"' : ''}>Home</a>
@@ -1425,6 +1426,7 @@ ${renderHeader(route)}
 
 <main id="main" class="wrap">
 ${page.renderBody()}
+${renderProcurementContent(route === '/' ? 'home' : route.slice(1, -1), escapeHtml)}
 </main>
 
 ${renderFooter()}

@@ -4,11 +4,12 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { BUSINESS, CATALOGUES, SUPPORTING_GUIDES } from './catalogues-data.mjs';
 
+import { PROCUREMENT_CONTENT, renderProcurementContent } from './procurement-content.mjs';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..');
 const themeAssets = '/wp-content/themes/medexos-surgical/assets';
 const muCovers = '/wp-content/mu-plugins/medexos-core/assets/covers';
-const RELEASE_VERSION = '2.0.3';
+const RELEASE_VERSION = '2.0.4';
 const RELEASE_DATE = '2026-11-30 12:00:00';
 
 let idCounter = 1;
@@ -223,6 +224,21 @@ function contactDetails(s) {
 		textWidget(`<p><strong>Email</strong><br>${email}</p>`),
 		paragraph(BUSINESS.fullAddress),
 	];
+	const contactRows = [
+		['fas fa-phone', 'Telephone & WhatsApp', phone],
+		['fas fa-envelope', 'Email', email],
+		['fas fa-map-marker-alt', 'Office & Manufacturing Location', escapeXml(BUSINESS.fullAddress)],
+	].map(([icon, label, value]) => nativeContainer('mx-contact-icon-row', [
+		mxWidget('icon', {
+			selected_icon: { value: icon, library: 'fa-solid' },
+			_css_classes: 'mx-native-contact-icon',
+		}),
+		nativeContainer('mx-native-contact-detail', [
+			heading(label, 'span', 'mx-contact-icon-label'),
+			textWidget(`<p>${value}</p>`, 'mx-contact-icon-val'),
+		]),
+	]));
+
 	const media = (image, caption, className) => nativeContainer(className, [
 		imageWidget(image),
 		paragraph(caption, 'mx-contact-media-caption'),
@@ -234,7 +250,7 @@ function contactDetails(s) {
 			return nativeContainer('mx-contact-split-hero mx-native', [
 				nativeContainer('mx-contact-white-card', [
 					heading(s.kicker, 'span', 'ref-kicker'), heading(s.heading, 'h1'), paragraph(s.intro, 'page-hero-lead'),
-					...contact, actions(whatsappButton, catalogueButton),
+					...contactRows, actions(whatsappButton, catalogueButton),
 				]),
 				media({ ...s.facility_image, alt: s.facility_alt }, s.facility_caption, 'mx-contact-media-card'),
 			], { html_tag: 'section' });
@@ -1134,22 +1150,18 @@ function buildContactPage() {
 
 function buildPublishedLegalPage(title, introLead, sectionsHtml, missingItems) {
 	const missingList = missingItems.map((item) => `<li>${item}</li>`).join('');
-	const bodyHtml = [
-		`<p>${introLead}</p>`,
-		`<div class="staging-completion-note"><strong>Details to Complete Before Live Deployment</strong><ul>${missingList}</ul></div>`,
-		sectionsHtml,
-	].join('');
+	const legalWidgets = [...sectionsHtml.matchAll(/<h2>(.*?)<\/h2>|<p>(.*?)<\/p>/gs)].map(([, title, body]) =>
+		title ? heading(title) : textWidget(`<p>${body}</p>`)
+	);
 
 	return [
 		section(
 			[
-				mxWidget('heading', {
-					title,
-					header_size: 'h1',
-				}),
-				mxWidget('text-editor', {
-					editor: bodyHtml,
-				}),
+				heading(title, 'h1'),
+				paragraph(introLead),
+				heading('Details to Complete Before Live Deployment'),
+				textWidget(`<ul>${missingList}</ul>`, 'staging-completion-note'),
+				...legalWidgets,
 			],
 			{
 				background_background: 'classic',
@@ -1486,6 +1498,18 @@ function buildReleaseInventory(qualityCards) {
 	const pages = [...mainPages, ...cataloguePages, ...guidePages].map((spec) => {
 		resetIds();
 		const elementor_data = nativeEditorialContent(spec.build());
+		const procurement = PROCUREMENT_CONTENT[spec.slug];
+		if (procurement) {
+			const [heading, cards] = procurement;
+			const section = featureCards({
+				heading,
+				columns: 2,
+				cards: cards.map(([title, description]) => ({ title, description })),
+			});
+			// Keep the enquiry form and catalogue request near the bottom of their page.
+			const terminalContent = spec.is_catalogue ? 2 : spec.slug === 'contact' ? 1 : 0;
+			elementor_data.splice(elementor_data.length - terminalContent, 0, section);
+		}
 		return {
 			slug: spec.slug,
 			title: spec.title,
@@ -1494,7 +1518,7 @@ function buildReleaseInventory(qualityCards) {
 			is_catalogue: Boolean(spec.is_catalogue),
 			is_guide: Boolean(spec.is_guide),
 			rank_math: spec.rank_math,
-			content_html: spec.content_html,
+			content_html: spec.content_html + renderProcurementContent(spec.slug, escapeXml),
 			elementor_data,
 		};
 	});

@@ -1068,6 +1068,170 @@
       ]
     },
     {
+      "id": "sec00071",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        },
+        "css_classes": "subpage-section mx-native",
+        "flex_gap": {
+          "unit": "px",
+          "size": 0,
+          "column": "0",
+          "row": "0",
+          "isLinked": true
+        },
+        "html_tag": "section"
+      },
+      "elements": [
+        {
+          "id": "w00069",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Specify the bone punch or rongeur reference",
+            "header_size": "h2",
+            "_css_classes": ""
+          },
+          "elements": []
+        },
+        {
+          "id": "sec00070",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "css_classes": "spec-group-grid mx-cols-2",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "sec0006c",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "spec-group-card",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "w0006a",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Identify the cutting geometry",
+                    "header_size": "h3",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0006b",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Record the catalogue code, bite width, shaft length and jaw angle. For Kerrison and laminectomy patterns, distinguish upward- and downward-cutting variants in the quotation list.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "sec0006f",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "spec-group-card",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "w0006d",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Distinguish footplate and ejector patterns",
+                    "header_size": "h3",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0006e",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>If a thin footplate or an ejector design matters, specify the exact series. Send the relevant catalogue page alongside any reference from another supplier for a written comparison.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "sec00004",
       "elType": "container",
       "isInner": false,
@@ -1116,7 +1280,7 @@
       },
       "elements": [
         {
-          "id": "sec00059",
+          "id": "sec00068",
           "elType": "container",
           "isInner": false,
           "settings": {
@@ -1143,7 +1307,7 @@
           },
           "elements": [
             {
-              "id": "sec00058",
+              "id": "sec00067",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -1168,7 +1332,7 @@
               },
               "elements": [
                 {
-                  "id": "sec00051",
+                  "id": "sec00060",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -1193,7 +1357,7 @@
                   },
                   "elements": [
                     {
-                      "id": "w0004e",
+                      "id": "w0005d",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -1204,7 +1368,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w0004f",
+                      "id": "w0005e",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -1215,7 +1379,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00050",
+                      "id": "w0005f",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -1227,7 +1391,7 @@
                   ]
                 },
                 {
-                  "id": "sec00057",
+                  "id": "sec00066",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -1252,7 +1416,7 @@
                   },
                   "elements": [
                     {
-                      "id": "w00052",
+                      "id": "w00061",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -1263,7 +1427,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00053",
+                      "id": "w00062",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -1273,7 +1437,7 @@
                       "elements": []
                     },
                     {
-                      "id": "sec00056",
+                      "id": "sec00065",
                       "elType": "container",
                       "isInner": false,
                       "settings": {
@@ -1312,7 +1476,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w00054",
+                          "id": "w00063",
                           "elType": "widget",
                           "widgetType": "button",
                           "settings": {
@@ -1325,7 +1489,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w00055",
+                          "id": "w00064",
                           "elType": "widget",
                           "widgetType": "button",
                           "settings": {

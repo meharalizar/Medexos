@@ -2,6 +2,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { PROCUREMENT_CONTENT } from './procurement-content.mjs';
 import {
 	BUSINESS,
 	PAGES,
@@ -199,6 +200,23 @@ print(json.dumps({'pages': len(pages), 'blocks': len(blocks), 'layouts': len(lay
 	);
 	if (manifest.pages.length !== 22 || manifest.reusable_blocks.length !== 9 || manifest.shared_layouts.length !== 3) {
 		throw new Error('pages-manifest.json count mismatch');
+	}
+
+	for (const [slug, [title, cards]] of Object.entries(PROCUREMENT_CONTENT)) {
+		const page = manifest.pages.find((entry) => entry.slug === slug);
+		const route = slug === 'home' ? '/' : `/${slug}/`;
+		const widgets = function flatten(nodes) {
+			return nodes.flatMap((node) => [node, ...flatten(node.elements || [])]);
+		}(page?.elementor_data || []);
+		const expectedHeadings = [title, ...cards.map(([heading]) => heading)];
+		for (const heading of expectedHeadings) {
+			if (!widgets.some((widget) => widget.widgetType === 'heading' && widget.settings.title === heading)) {
+				throw new Error(`${slug} is missing the native Heading widget for "${heading}"`);
+			}
+		}
+		if (!renderPageHtml(route)?.includes(title)) {
+			throw new Error(`${route} is missing the new procurement section in the static preview`);
+		}
 	}
 
 	// Verify exact approved hero across front-page.php, home.json, and homepage preview

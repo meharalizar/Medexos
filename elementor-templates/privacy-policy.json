@@ -4,7 +4,7 @@
   "type": "page",
   "content": [
     {
-      "id": "sec00003",
+      "id": "sec0000f",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -23,12 +23,55 @@
       },
       "elements": [
         {
-          "id": "w00001",
+          "id": "w0000b",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
             "title": "Privacy Policy",
-            "header_size": "h1"
+            "header_size": "h1",
+            "_css_classes": ""
+          },
+          "elements": []
+        },
+        {
+          "id": "w0000c",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>This notice explains how Medexos Surgical Enterprises handles contact details submitted through our website catalogue request and commercial enquiry forms. Published for staging review; complete the processor and retention details below before live launch.</p>",
+            "_css_classes": ""
+          },
+          "elements": []
+        },
+        {
+          "id": "w0000d",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Details to Complete Before Live Deployment",
+            "header_size": "h2",
+            "_css_classes": ""
+          },
+          "elements": []
+        },
+        {
+          "id": "w0000e",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<ul><li>Live web hosting provider name, country/region, and server access log retention period</li><li>Authenticated SMTP / transactional email provider used to deliver catalogue and contact emails</li><li>Exact retention periods for enquiry emails, quotation records, and spam-prevention transients</li><li>Applicable data protection framework(s) for Medexos operating and destination markets, plus user rights contact procedure</li><li>Cookie / analytics / Google Fonts disclosure matching the final live plugin stack</li></ul>",
+            "_css_classes": "staging-completion-note"
+          },
+          "elements": []
+        },
+        {
+          "id": "w00001",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "1. Data Controller",
+            "header_size": "h2",
+            "_css_classes": ""
           },
           "elements": []
         },
@@ -37,7 +80,92 @@
           "elType": "widget",
           "widgetType": "text-editor",
           "settings": {
-            "editor": "<p>This notice explains how Medexos Surgical Enterprises handles contact details submitted through our website catalogue request and commercial enquiry forms. Published for staging review; complete the processor and retention details below before live launch.</p><div class=\"staging-completion-note\"><strong>Details to Complete Before Live Deployment</strong><ul><li>Live web hosting provider name, country/region, and server access log retention period</li><li>Authenticated SMTP / transactional email provider used to deliver catalogue and contact emails</li><li>Exact retention periods for enquiry emails, quotation records, and spam-prevention transients</li><li>Applicable data protection framework(s) for Medexos operating and destination markets, plus user rights contact procedure</li><li>Cookie / analytics / Google Fonts disclosure matching the final live plugin stack</li></ul></div><h2>1. Data Controller</h2><p><strong>Medexos Surgical Enterprises</strong> (Owner: Muhammad Omer)<br>Head Marala Road, Kotli Loharan, Sialkot – 51220, Pakistan<br>Email: info@medexossurgical.com | Telephone: +92 329 6324928</p><h2>2. Information Submitted Through Website Forms</h2><p>When you request a product catalogue PDF or submit a quotation enquiry, we collect your name, business email address, optional company/clinic name, country, selected catalogue, and message solely to send the requested catalogue link and respond to your commercial enquiry.</p><h2>3. Hosting, Email Delivery &amp; Third-Party Services</h2><p>Website hosting provider details, SMTP transactional email processor details, server log retention periods, and any cookie or analytics disclosures must be completed to match the live production environment.</p><h2>4. External Messaging &amp; Social Platforms</h2><p>Clicking WhatsApp Enquiry, Instagram, or LinkedIn opens those external platforms, which process personal data under their own respective privacy policies.</p><h2>5. Retention &amp; Contact Requests</h2><p>Confirmed data retention periods and applicable privacy rights procedures must be finalized before live launch. For privacy enquiries in the interim, contact info@medexossurgical.com.</p>"
+            "editor": "<p><strong>Medexos Surgical Enterprises</strong> (Owner: Muhammad Omer)<br>Head Marala Road, Kotli Loharan, Sialkot – 51220, Pakistan<br>Email: info@medexossurgical.com | Telephone: +92 329 6324928</p>",
+            "_css_classes": ""
+          },
+          "elements": []
+        },
+        {
+          "id": "w00003",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "2. Information Submitted Through Website Forms",
+            "header_size": "h2",
+            "_css_classes": ""
+          },
+          "elements": []
+        },
+        {
+          "id": "w00004",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>When you request a product catalogue PDF or submit a quotation enquiry, we collect your name, business email address, optional company/clinic name, country, selected catalogue, and message solely to send the requested catalogue link and respond to your commercial enquiry.</p>",
+            "_css_classes": ""
+          },
+          "elements": []
+        },
+        {
+          "id": "w00005",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "3. Hosting, Email Delivery &amp; Third-Party Services",
+            "header_size": "h2",
+            "_css_classes": ""
+          },
+          "elements": []
+        },
+        {
+          "id": "w00006",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>Website hosting provider details, SMTP transactional email processor details, server log retention periods, and any cookie or analytics disclosures must be completed to match the live production environment.</p>",
+            "_css_classes": ""
+          },
+          "elements": []
+        },
+        {
+          "id": "w00007",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "4. External Messaging &amp; Social Platforms",
+            "header_size": "h2",
+            "_css_classes": ""
+          },
+          "elements": []
+        },
+        {
+          "id": "w00008",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>Clicking WhatsApp Enquiry, Instagram, or LinkedIn opens those external platforms, which process personal data under their own respective privacy policies.</p>",
+            "_css_classes": ""
+          },
+          "elements": []
+        },
+        {
+          "id": "w00009",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "5. Retention &amp; Contact Requests",
+            "header_size": "h2",
+            "_css_classes": ""
+          },
+          "elements": []
+        },
+        {
+          "id": "w0000a",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>Confirmed data retention periods and applicable privacy rights procedures must be finalized before live launch. For privacy enquiries in the interim, contact info@medexossurgical.com.</p>",
+            "_css_classes": ""
           },
           "elements": []
         }

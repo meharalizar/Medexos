@@ -1,6 +1,6 @@
 # Medexos Surgical — Integrated WordPress Release & Staging Setup Guide
 
-> **Release Version**: `2.0.3` · **Theme & Core Author**: Ali Zar · **Target**: WordPress Staging (do not deploy straight to live without completing the staging checklist and pending legal/asset items below).
+> **Release Version**: `2.0.4` · **Theme & Core Author**: Ali Zar · **Target**: WordPress Staging (do not deploy straight to live without completing the staging checklist and pending legal/asset items below).
 
 ---
 
@@ -8,7 +8,7 @@
 
 | Deliverable | Path | Purpose |
 |---|---|---|
-| Installable WordPress Theme ZIP | `dist/medexos-surgical.zip` | Medexos Surgical v2.0.3 theme with Appearance → Medexos Theme Options, Header/Footer Layout Manager, Footer Columns 1–4 + Catalogue Sidebar widgets, buying guides excluded from header/footer menus, bundled MU-plugin setup action, `medexos-homepage-hero-clean.png`, and Contact page staging visuals. |
+| Installable WordPress Theme ZIP | `dist/medexos-surgical.zip` | Medexos Surgical v2.0.4 theme with Appearance → Medexos Theme Options, Header/Footer Layout Manager, Footer Columns 1–4 + Catalogue Sidebar widgets, buying guides excluded from header/footer menus, bundled MU-plugin setup action, `medexos-homepage-hero-clean.png`, and Contact page staging visuals. |
 | Standalone Medexos Core MU-Plugin ZIP | `dist/medexos-mu-plugins.zip` | Must-use loader (`medexos-mu-loader.php`) + `medexos-core/`: 10 custom Elementor Free widgets (including DOPPKON-aligned Contact hero card, Muhammad Omer portrait/intro with separate Medexos logo, and visual placeholder map/address layouts), Shared Layouts CPT, server-side 7-catalogue PDF delivery, Rank Math Free integration, and repeatable Existing-Site Updater. |
 | WordPress Pages Import (WXR 1.2) | `dist/medexos-pages-import.xml` | Primary import containing all **22 published staging pages** (including published Legal Notice, Privacy Policy, and Terms & Conditions with explicit missing-detail notes), **9 Reusable Blocks**, and **3 Shared Layouts**, built with Elementor Free containers and individual widgets, Medexos forms, and Rank Math metadata. |
 | Theme Options JSON (Standalone) | `dist/medexos-theme-options.json` | Validated Theme Options payload for Appearance → Medexos Theme Options → Export / Import JSON (kept separate from Pages XML). |
@@ -50,7 +50,7 @@
 3. **Run the Repeatable Release Updater**:
    - Open **Tools → Medexos Release Updater** (or run `wp medexos update-site --dry-run` via WP-CLI).
    - Preview with the defaults first. The updater fills empty pages, creates missing content, and preserves existing populated pages, reusable blocks and shared layouts. Existing page IDs, URLs, statuses, Theme Options, and Rank Math overrides are preserved.
-   - Review edited pages and layouts on the staging copy. To install the new native Elementor layouts while preserving selected edits, import the relevant JSON templates into the existing pages in Elementor and reapply the site-specific edits before saving. For an approved full replacement of matched content on staging, check **Replace the content and Elementor layouts** and run the dry run again (CLI: `wp medexos update-site --dry-run --replace-existing`).
+   - Review edited pages and layouts on the staging copy. To preserve editorial changes, copy only the desired Elementor containers from a clean staging import into the existing pages. You can also open the bundled JSON page templates on a temporary page and copy individual containers from there. Review the result before saving. For an approved full replacement of matched content on staging, check **Replace the content and Elementor layouts** and run the dry run again (CLI: `wp medexos update-site --dry-run --replace-existing`).
    - Apply the reviewed plan with the same options (CLI defaults: `wp medexos update-site`; full replacement: `wp medexos update-site --replace-existing`). Leave the Rank Math and legal status options unchecked to preserve existing values. The updater saves existing posts before it changes them and tracks newly created posts for rollback.
    - Regenerate Elementor CSS and clear the staging page cache. Confirm **Settings → Reading** still points to the intended homepage, assign shared layouts where appropriate, and confirm the same IDs are in use. A second run with the same options creates no duplicate published pages or layouts.
 4. **Rollback Procedure**:

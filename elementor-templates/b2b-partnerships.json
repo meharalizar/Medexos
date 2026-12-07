@@ -1525,7 +1525,7 @@
       },
       "elements": [
         {
-          "id": "sec00076",
+          "id": "sec00085",
           "elType": "container",
           "isInner": false,
           "settings": {
@@ -1552,7 +1552,7 @@
           },
           "elements": [
             {
-              "id": "sec00075",
+              "id": "sec00084",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -1577,7 +1577,7 @@
               },
               "elements": [
                 {
-                  "id": "sec0006e",
+                  "id": "sec0007d",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -1602,7 +1602,7 @@
                   },
                   "elements": [
                     {
-                      "id": "w0006b",
+                      "id": "w0007a",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -1613,7 +1613,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w0006c",
+                      "id": "w0007b",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -1624,7 +1624,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w0006d",
+                      "id": "w0007c",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -1636,7 +1636,7 @@
                   ]
                 },
                 {
-                  "id": "sec00074",
+                  "id": "sec00083",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -1661,7 +1661,7 @@
                   },
                   "elements": [
                     {
-                      "id": "w0006f",
+                      "id": "w0007e",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -1672,7 +1672,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00070",
+                      "id": "w0007f",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -1682,7 +1682,7 @@
                       "elements": []
                     },
                     {
-                      "id": "sec00073",
+                      "id": "sec00082",
                       "elType": "container",
                       "isInner": false,
                       "settings": {
@@ -1721,7 +1721,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w00071",
+                          "id": "w00080",
                           "elType": "widget",
                           "widgetType": "button",
                           "settings": {
@@ -1734,7 +1734,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w00072",
+                          "id": "w00081",
                           "elType": "widget",
                           "widgetType": "button",
                           "settings": {
@@ -1749,6 +1749,170 @@
                       ]
                     }
                   ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec0008e",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        },
+        "css_classes": "subpage-section mx-native",
+        "flex_gap": {
+          "unit": "px",
+          "size": 0,
+          "column": "0",
+          "row": "0",
+          "isLinked": true
+        },
+        "html_tag": "section"
+      },
+      "elements": [
+        {
+          "id": "w00086",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Plan the first distributor discussion",
+            "header_size": "h2",
+            "_css_classes": ""
+          },
+          "elements": []
+        },
+        {
+          "id": "sec0008d",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "css_classes": "spec-group-grid mx-cols-2",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "sec00089",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "spec-group-card",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "w00087",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Describe your market",
+                    "header_size": "h3",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00088",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Tell us where you distribute, which customer groups you serve and which catalogue ranges you want to start with. Identify the documents your market requires before you commit to a range.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "sec0008c",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "spec-group-card",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "w0008a",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Agree how to review the first order",
+                    "header_size": "h3",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0008b",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Share your proposed trial quantities and how your team will assess product fit, packaging and documentation. Discuss any ongoing forecast or sales support requirements once the initial list is clear.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
                 }
               ]
             }

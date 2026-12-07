@@ -2,7 +2,7 @@
 Theme Name: Medexos Surgical
 Author: Ali Zar
 Description: Integrated surgical instruments theme for Medexos Surgical Enterprises with Theme Options, Header/Footer Layout Manager, native Medexos widgets, Elementor Free custom widget support, and verified catalogue delivery.
-Version: 2.0.3
+Version: 2.0.4
 Requires at least: 6.0
 Tested up to: 6.7
 Requires PHP: 7.4
@@ -254,7 +254,7 @@ img {
 	object-position: left center;
 }
 
-#primary-nav {
+.mx-primary-nav {
 	display: flex;
 	align-items: center;
 }
@@ -657,7 +657,7 @@ img {
 		font-size: 0.875rem;
 	}
 
-	#primary-nav {
+	.mx-primary-nav {
 		order: 4;
 		flex-basis: 100%;
 		display: none;
@@ -666,7 +666,7 @@ img {
 		margin-top: 2px;
 	}
 
-	#primary-nav.open {
+	.mx-primary-nav.open {
 		display: block;
 	}
 
@@ -805,7 +805,6 @@ img {
 		font-size: 0.9rem;
 	}
 
-	#primary-nav,
 	.mx-primary-nav {
 		order: 4;
 	}

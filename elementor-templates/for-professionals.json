@@ -1109,7 +1109,7 @@
       },
       "elements": [
         {
-          "id": "sec00069",
+          "id": "sec00078",
           "elType": "container",
           "isInner": false,
           "settings": {
@@ -1136,7 +1136,7 @@
           },
           "elements": [
             {
-              "id": "sec00068",
+              "id": "sec00077",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -1161,7 +1161,7 @@
               },
               "elements": [
                 {
-                  "id": "sec00061",
+                  "id": "sec00070",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -1186,7 +1186,7 @@
                   },
                   "elements": [
                     {
-                      "id": "w0005e",
+                      "id": "w0006d",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -1197,7 +1197,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w0005f",
+                      "id": "w0006e",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -1208,7 +1208,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00060",
+                      "id": "w0006f",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -1220,7 +1220,7 @@
                   ]
                 },
                 {
-                  "id": "sec00067",
+                  "id": "sec00076",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -1245,7 +1245,7 @@
                   },
                   "elements": [
                     {
-                      "id": "w00062",
+                      "id": "w00071",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -1256,7 +1256,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00063",
+                      "id": "w00072",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -1266,7 +1266,7 @@
                       "elements": []
                     },
                     {
-                      "id": "sec00066",
+                      "id": "sec00075",
                       "elType": "container",
                       "isInner": false,
                       "settings": {
@@ -1305,7 +1305,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w00064",
+                          "id": "w00073",
                           "elType": "widget",
                           "widgetType": "button",
                           "settings": {
@@ -1318,7 +1318,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w00065",
+                          "id": "w00074",
                           "elType": "widget",
                           "widgetType": "button",
                           "settings": {
@@ -1333,6 +1333,170 @@
                       ]
                     }
                   ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec00081",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        },
+        "css_classes": "subpage-section mx-native",
+        "flex_gap": {
+          "unit": "px",
+          "size": 0,
+          "column": "0",
+          "row": "0",
+          "isLinked": true
+        },
+        "html_tag": "section"
+      },
+      "elements": [
+        {
+          "id": "w00079",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Prepare a list your purchasing team can use",
+            "header_size": "h2",
+            "_css_classes": ""
+          },
+          "elements": []
+        },
+        {
+          "id": "sec00080",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "css_classes": "spec-group-grid mx-cols-2",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "sec0007c",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "spec-group-card",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "w0007a",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Record the important differences",
+                    "header_size": "h3",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0007b",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>List the preferred pattern, length and working end next to the item reference. If there is a mating component or an existing system, include its specific model and ask for confirmation of fit.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "sec0007f",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "spec-group-card",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "w0007d",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Separate requirements from preferences",
+                    "header_size": "h3",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0007e",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Tell us which features are essential and which can be discussed. Mark any item that needs a sample, a drawing or a written comparison before your team approves the purchase.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
                 }
               ]
             }
