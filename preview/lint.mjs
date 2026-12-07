@@ -17,6 +17,7 @@ const JS_FILES = [
 	'preview/verify.mjs',
 	'preview/lint.mjs',
 	'preview/build-release.mjs',
+	'plugin/medexos-core/demo-import.js',
 ];
 
 const ALLOWED_WIDGETS = new Set([
@@ -28,6 +29,7 @@ const ALLOWED_WIDGETS = new Set([
 	'medexos-catalogue-detail',
 	'medexos-request-catalogue-form',
 	'medexos-contact-details',
+	'medexos-enquiry-form',
 	'medexos-feature-cards',
 	'medexos-image-content',
 	'medexos-procurement-steps',

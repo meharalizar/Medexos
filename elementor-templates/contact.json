@@ -1321,10 +1321,8 @@
                     {
                       "id": "w0007e",
                       "elType": "widget",
-                      "widgetType": "shortcode",
-                      "settings": {
-                        "shortcode": "[medexos_contact_form]"
-                      },
+                      "widgetType": "medexos-enquiry-form",
+                      "settings": {},
                       "elements": []
                     }
                   ]

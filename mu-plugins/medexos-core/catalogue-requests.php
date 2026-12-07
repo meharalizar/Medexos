@@ -177,7 +177,7 @@ function medexos_core_mail_from_name($name) {
  * @return string
  */
 function medexos_core_render_catalogue_shortcode($atts) {
-	$a   = shortcode_atts(array('id' => '', 'layout' => 'full'), $atts);
+	$a   = shortcode_atts(array('id' => '', 'layout' => 'full', 'submit_label' => ''), $atts);
 	$all = medexos_catalogues();
 	$id  = sanitize_key((string) $a['id']);
 
@@ -293,7 +293,7 @@ function medexos_core_render_catalogue_shortcode($atts) {
 				</p>
 
 				<div class="actions">
-					<button type="submit"><?php esc_html_e('Email Me the Catalogue PDF', 'medexos'); ?></button>
+					<button type="submit"><?php echo esc_html($a['submit_label'] ?: __('Email Me the Catalogue PDF', 'medexos')); ?></button>
 					<a class="button white" href="<?php echo esc_url($quote_url); ?>"><?php esc_html_e('Request Quote Instead', 'medexos'); ?></a>
 				</div>
 			</form>
@@ -444,7 +444,8 @@ add_action('admin_post_medexos_core_catalogue_request', 'medexos_core_handle_cat
  *
  * @return string
  */
-function medexos_core_render_contact_form_shortcode() {
+function medexos_core_render_contact_form_shortcode($settings = array()) {
+	$settings = is_array($settings) ? $settings : array();
 	$all          = medexos_catalogues();
 	$profile      = medexos_core_business_profile();
 	$state        = isset($_GET['contact_status']) ? sanitize_key(wp_unslash($_GET['contact_status'])) : '';
@@ -543,8 +544,8 @@ function medexos_core_render_contact_form_shortcode() {
 				</div>
 			</div>
 
-			<label for="c-message"><?php esc_html_e('Catalogue References, Quantities & Requirements *', 'medexos'); ?></label>
-			<textarea id="c-message" name="message" maxlength="3000" required placeholder="<?php esc_attr_e('Share item codes, quantities, target destination, or documentation needed...', 'medexos'); ?>"></textarea>
+			<label for="c-message"><?php echo esc_html($settings['message_label'] ?? __('Catalogue References, Quantities & Requirements *', 'medexos')); ?></label>
+			<textarea id="c-message" name="message" maxlength="3000" required placeholder="<?php echo esc_attr($settings['message_placeholder'] ?? __('Share item codes, quantities, target destination, or documentation needed...', 'medexos')); ?>"></textarea>
 
 			<p>
 				<label class="check">
@@ -556,7 +557,7 @@ function medexos_core_render_contact_form_shortcode() {
 				</label>
 			</p>
 
-			<button type="submit"><?php esc_html_e('Send Enquiry', 'medexos'); ?></button>
+			<button type="submit"><?php echo esc_html($settings['submit_label'] ?? __('Send Enquiry', 'medexos')); ?></button>
 		</form>
 	</div>
 	<?php

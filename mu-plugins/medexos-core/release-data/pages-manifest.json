@@ -1,5 +1,5 @@
 {
-  "version": "2.0.5",
+  "version": "2.0.6",
   "generated_at": "2026-11-30T10:00:00Z",
   "pages": [
     {
@@ -13226,10 +13226,8 @@
                         {
                           "id": "w0007e",
                           "elType": "widget",
-                          "widgetType": "shortcode",
-                          "settings": {
-                            "shortcode": "[medexos_contact_form]"
-                          },
+                          "widgetType": "medexos-enquiry-form",
+                          "settings": {},
                           "elements": []
                         }
                       ]

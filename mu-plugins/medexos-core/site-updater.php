@@ -196,6 +196,17 @@ function medexos_updater_run($args = array()) {
 		return $manifest;
 	}
 
+	$demo = $args['demo'] ?? array();
+	$backup_key = $demo ? MEDEXOS_DEMO_BACKUP : MEDEXOS_BACKUP_OPTION_KEY;
+	if (isset($demo['bucket'], $demo['index'])) {
+		$bucket = $demo['bucket'];
+		$index = $demo['index'];
+		foreach (array('pages', 'reusable_blocks', 'shared_layouts') as $key) {
+			$manifest[$key] = $key === $bucket ? array_slice($manifest[$key], $index, 1) : array();
+		}
+	}
+	$record_marker = $demo ? array('_medexos_demo_run' => $demo['id']) : array();
+
 	$dry_run            = !empty($args['dry_run']);
 	$replace_existing   = !empty($args['replace_existing']);
 	$overwrite_rankmath = !empty($args['overwrite_rankmath']);
@@ -215,15 +226,18 @@ function medexos_updater_run($args = array()) {
 		'backup_ids' => array(),
 	);
 
-	$backup_snapshot = array(
+	$backup_snapshot = ($demo ? get_option($backup_key, null) : null) ?: array(
 		'created_at' => gmdate('c'),
 		'version'    => $release_ver,
 		'posts'      => array(),
 		'created'    => array(),
 	);
 
-	$capture_backup = function ($post) use (&$backup_snapshot, &$report) {
+	$capture_backup = function ($post) use (&$backup_snapshot, &$report, $backup_key) {
 		$pid = (int) $post->ID;
+		if (isset($backup_snapshot['posts'][$pid]) || in_array($pid, $backup_snapshot['created'], true)) {
+			return;
+		}
 		$backup_snapshot['posts'][$pid] = array(
 			'ID'                      => $pid,
 			'post_type'               => $post->post_type,
@@ -244,12 +258,26 @@ function medexos_updater_run($args = array()) {
 			'rank_math_focus_keyword' => (string) get_post_meta($pid, 'rank_math_focus_keyword', true),
 		);
 		$report['backup_ids'][] = $pid;
-		update_option(MEDEXOS_BACKUP_OPTION_KEY, $backup_snapshot, false);
+		update_option($backup_key, $backup_snapshot, false);
 	};
 
-	$record_created = function ($id) use (&$backup_snapshot) {
+	$record_created = function ($id) use (&$backup_snapshot, $backup_key) {
+		if (in_array((int) $id, $backup_snapshot['created'], true)) {
+			return;
+		}
 		$backup_snapshot['created'][] = (int) $id;
-		update_option(MEDEXOS_BACKUP_OPTION_KEY, $backup_snapshot, false);
+		update_option($backup_key, $backup_snapshot, false);
+	};
+
+	$retry_post = function ($post) use ($demo, &$backup_snapshot, $record_created) {
+		if (!$post || !$demo) {
+			return false;
+		}
+		if (get_post_meta($post->ID, '_medexos_demo_run', true) === $demo['id']) {
+			$record_created($post->ID);
+			return true;
+		}
+		return isset($backup_snapshot['posts'][$post->ID]);
 	};
 
 	// 1. Sync all 22 WordPress pages in place by slug
@@ -266,7 +294,9 @@ function medexos_updater_run($args = array()) {
 		$has_el      = !empty($el_nodes);
 		$html_body   = (string) ($page_spec['content_html'] ?? '');
 
-		if ($existing && !$replace_existing && (
+		$retry = $retry_post($existing);
+		$stock_privacy = $existing && $slug === 'privacy-policy' && !empty($demo['fresh']) && medexos_demo_is_stock_privacy($existing);
+		if ($existing && !$replace_existing && !$retry && !$stock_privacy && (
 			trim((string) $existing->post_content) !== '' ||
 			trim((string) get_post_meta($existing->ID, '_elementor_data', true)) !== ''
 		)) {
@@ -278,7 +308,7 @@ function medexos_updater_run($args = array()) {
 		}
 
 		if ($existing) {
-			$will_publish_legal = $publish_legal && in_array($slug, $legal_slugs, true) && $existing->post_status !== 'publish';
+			$will_publish_legal = $stock_privacy || ($publish_legal && in_array($slug, $legal_slugs, true) && $existing->post_status !== 'publish');
 			$target_status      = $will_publish_legal ? 'publish' : $existing->post_status;
 			$report['counts']['updated']++;
 			$report['pages'][] = array(
@@ -299,7 +329,10 @@ function medexos_updater_run($args = array()) {
 				if ($will_publish_legal) {
 					$update_payload['post_status'] = 'publish';
 				}
-				wp_update_post($update_payload);
+				$updated = wp_update_post($update_payload, true);
+				if (is_wp_error($updated)) {
+					return $updated;
+				}
 				$post_id = $existing->ID;
 			} else {
 				continue;
@@ -323,11 +356,11 @@ function medexos_updater_run($args = array()) {
 				'post_title'   => $title,
 				'post_status'  => $init_status,
 				'post_content' => wp_slash($html_body),
+				'meta_input'   => $record_marker,
 			), true);
 
-			if (is_wp_error($post_id) || !$post_id) {
-				$report['counts']['skipped']++;
-				continue;
+			if (is_wp_error($post_id)) {
+				return $post_id;
 			}
 
 			$record_created($post_id);
@@ -380,7 +413,8 @@ function medexos_updater_run($args = array()) {
 			$el_nodes = medexos_updater_resolve_elementor_refs($block['elementor_data'] ?? array());
 			$el_json  = wp_json_encode($el_nodes, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
 
-			if ($existing && !$replace_existing) {
+			$retry = $retry_post($existing);
+			if ($existing && !$replace_existing && !$retry) {
 				$report['counts']['skipped']++;
 				$report['blocks'][] = array('slug' => $slug, 'action' => 'preserve_existing', 'id' => $existing->ID);
 				continue;
@@ -407,8 +441,12 @@ function medexos_updater_run($args = array()) {
 					'post_name'   => $slug,
 					'post_title'  => $title,
 					'post_status' => 'publish',
+					'meta_input'  => $record_marker,
 				), true);
-				if (!is_wp_error($bid) && $bid) {
+				if (is_wp_error($bid)) {
+					return $bid;
+				}
+				if ($bid) {
 					$record_created($bid);
 					update_post_meta($bid, '_elementor_edit_mode', 'builder');
 					update_post_meta($bid, '_elementor_template_type', 'section');
@@ -432,7 +470,8 @@ function medexos_updater_run($args = array()) {
 			$el_nodes = medexos_updater_resolve_elementor_refs($layout['elementor_data'] ?? array());
 			$el_json  = wp_json_encode($el_nodes, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
 
-			if ($existing && !$replace_existing) {
+			$retry = $retry_post($existing);
+			if ($existing && !$replace_existing && !$retry) {
 				$report['counts']['skipped']++;
 				$report['layouts'][] = array('slug' => $slug, 'action' => 'preserve_existing', 'id' => $existing->ID);
 				continue;
@@ -459,8 +498,12 @@ function medexos_updater_run($args = array()) {
 					'post_name'   => $slug,
 					'post_title'  => $title,
 					'post_status' => 'publish',
+					'meta_input'  => $record_marker,
 				), true);
-				if (!is_wp_error($lid) && $lid) {
+				if (is_wp_error($lid)) {
+					return $lid;
+				}
+				if ($lid) {
 					$record_created($lid);
 					update_post_meta($lid, '_elementor_edit_mode', 'builder');
 					update_post_meta($lid, '_elementor_template_type', 'section');
@@ -473,7 +516,7 @@ function medexos_updater_run($args = array()) {
 		}
 	}
 
-	if (!$dry_run) {
+	if (!$dry_run && !$demo) {
 		if (did_action('elementor/loaded') && class_exists('\Elementor\Plugin') && isset(\Elementor\Plugin::$instance->files_manager)) {
 			\Elementor\Plugin::$instance->files_manager->clear_cache();
 		}
@@ -487,8 +530,8 @@ function medexos_updater_run($args = array()) {
  *
  * @return int|WP_Error Count of restored posts.
  */
-function medexos_updater_rollback() {
-	$snapshot = get_option(MEDEXOS_BACKUP_OPTION_KEY, null);
+function medexos_updater_rollback($backup_key = MEDEXOS_BACKUP_OPTION_KEY) {
+	$snapshot = get_option($backup_key, null);
 	if (!is_array($snapshot) || (empty($snapshot['posts']) && empty($snapshot['created']))) {
 		return new WP_Error('medexos_no_backup', __('No pre-update backup snapshot is stored on this site.', 'medexos'));
 	}

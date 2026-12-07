@@ -10,11 +10,21 @@ if (!defined('ABSPATH')) {
 	exit;
 }
 
-define('MEDEXOS_THEME_VERSION', '2.0.5');
+define('MEDEXOS_THEME_VERSION', '2.0.6');
 
 require_once get_template_directory() . '/inc/theme-options.php';
 require_once get_template_directory() . '/inc/widgets.php';
-require_once get_template_directory() . '/inc/mu-installer.php';
+add_action('admin_menu', function () {
+	add_theme_page('Medexos Setup', 'Medexos Setup', 'manage_options', 'medexos-setup', function () {
+		if (function_exists('medexos_demo_screen')) {
+			medexos_demo_screen();
+			return;
+		}
+		echo '<div class="wrap"><h1>Medexos Setup</h1><p>' . esc_html(defined('MEDEXOS_CORE_CONFLICT')
+			? MEDEXOS_CORE_CONFLICT
+			: __('Upload and activate the regular Medexos Core ZIP under Plugins → Add New → Upload Plugin. Then return here to import the demo.', 'medexos')) . '</p></div>';
+	});
+});
 
 add_action('after_setup_theme', function () {
 	add_theme_support('title-tag');
@@ -457,12 +467,22 @@ function medexos_render_header_component($overrides = array()) {
 						'container'  => false,
 						'menu_class' => 'nav',
 					));
-				} elseif (has_nav_menu('primary')) {
+				} elseif (has_nav_menu('primary') || has_nav_menu('mobile')) {
+					$use_mobile_menu = has_nav_menu('mobile') && get_nav_menu_locations()['mobile'] !== (get_nav_menu_locations()['primary'] ?? 0);
 					wp_nav_menu(array(
 						'theme_location' => 'primary',
 						'container'      => false,
-						'menu_class'     => 'nav',
+						'menu_class'     => $use_mobile_menu ? 'nav mx-desktop-menu' : 'nav',
+						'fallback_cb'    => false,
 					));
+					if ($use_mobile_menu) {
+						wp_nav_menu(array(
+							'theme_location' => 'mobile',
+							'container'      => false,
+							'menu_class'     => 'nav mx-mobile-menu',
+							'fallback_cb'    => false,
+						));
+					}
 				} else {
 					$home_active           = medexos_is_active_slug(array(''));
 					$about_active          = medexos_is_active_slug(array('who-we-are'));
@@ -630,6 +650,9 @@ function medexos_render_footer_component($overrides = array()) {
 
 				<div>
 					<p class="footer-heading"><?php esc_html_e('Company', 'medexos'); ?></p>
+					<?php if (has_nav_menu('footer')) :
+						wp_nav_menu(array('theme_location' => 'footer', 'container' => false, 'menu_class' => 'footer-links', 'depth' => 1, 'fallback_cb' => false));
+					else : ?>
 					<ul class="footer-links">
 						<li><a href="<?php echo esc_url(home_url('/')); ?>"><?php esc_html_e('Home', 'medexos'); ?></a></li>
 						<li><a href="<?php echo esc_url(medexos_page_url('who-we-are')); ?>"><?php esc_html_e('About Medexos', 'medexos'); ?></a></li>
@@ -637,6 +660,7 @@ function medexos_render_footer_component($overrides = array()) {
 						<li><a href="<?php echo esc_url(medexos_catalogue_downloads_url()); ?>"><?php echo esc_html($opts['catalogue_btn_label']); ?></a></li>
 						<li><a href="<?php echo esc_url(medexos_page_url('contact')); ?>"><?php esc_html_e('Contact', 'medexos'); ?></a></li>
 					</ul>
+					<?php endif; ?>
 				</div>
 
 				<?php if ($grid_cols >= 3) : ?>

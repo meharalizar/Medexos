@@ -111,6 +111,22 @@ class Medexos_Widget_Header extends Widget_Base {
 			),
 		));
 
+		$this->add_responsive_control('logo_width', array(
+			'label' => __('Logo width', 'medexos'),
+			'type' => Controls_Manager::SLIDER,
+			'size_units' => array('px'),
+			'selectors' => array('{{WRAPPER}} .brand' => 'width: {{SIZE}}{{UNIT}};'),
+		));
+		$this->add_responsive_control('bar_padding', array(
+			'label' => __('Main bar padding', 'medexos'),
+			'type' => Controls_Manager::DIMENSIONS,
+			'selectors' => array('{{WRAPPER}} .header' => 'padding: {{TOP}}{{UNIT}} {{RIGHT}}{{UNIT}} {{BOTTOM}}{{UNIT}} {{LEFT}}{{UNIT}};'),
+		));
+		$this->add_group_control(\Elementor\Group_Control_Typography::get_type(), array(
+			'name' => 'menu_typography',
+			'selector' => '{{WRAPPER}} .mx-primary-nav a',
+		));
+
 		$this->end_controls_section();
 	}
 

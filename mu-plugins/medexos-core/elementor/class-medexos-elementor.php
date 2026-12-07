@@ -49,6 +49,7 @@ class Medexos_Core_Elementor {
 			'widget-catalogue-grid.php'         => 'Medexos_Widget_Catalogue_Grid',
 			'widget-catalogue-detail.php'       => 'Medexos_Widget_Catalogue_Detail',
 			'widget-request-catalogue-form.php' => 'Medexos_Widget_Request_Catalogue_Form',
+			'widget-enquiry-form.php'           => 'Medexos_Widget_Enquiry_Form',
 			'widget-contact-details.php'        => 'Medexos_Widget_Contact_Details',
 			'widget-feature-cards.php'          => 'Medexos_Widget_Feature_Cards',
 			'widget-image-content.php'          => 'Medexos_Widget_Image_Content',
@@ -79,6 +80,19 @@ function medexos_core_resolve_packaged_media($elements) {
 			$element['elements'] = medexos_core_resolve_packaged_media($element['elements']);
 		}
 
+		$link = $element['settings']['link']['url'] ?? '';
+		if (is_string($link) && preg_match('~^/([a-z0-9-]+)/?(?:\?([^#]*))?(#.*)?$~D', $link, $route)) {
+			$target = get_page_by_path($route[1]);
+			if ($target && $target->post_status === 'publish') {
+				$url = get_permalink($target);
+				if (!empty($route[2])) {
+					$separator = strpos($url, '?') === false ? '?' : '&';
+					$url .= $separator . $route[2];
+				}
+				$element['settings']['link']['url'] = $url . ($route[3] ?? '');
+			}
+		}
+
 		$image = $element['settings']['image'] ?? array();
 		$url = $image['url'] ?? '';
 		if (!empty($image['id']) || !is_string($url)) {
@@ -99,8 +113,8 @@ function medexos_core_resolve_packaged_media($elements) {
 				$element['settings']['image']['url'] = $hero['url'];
 				$element['settings']['image']['alt'] = $hero['alt'];
 			}
-		} elseif (strpos($url, $cover_prefix) === 0) {
-			$element['settings']['image']['url'] = MEDEXOS_MU_CORE_URL . '/assets/covers/' . basename($url);
+		} elseif (strpos((string) wp_parse_url($url, PHP_URL_PATH), $cover_prefix) !== false) {
+			$element['settings']['image']['url'] = MEDEXOS_MU_CORE_URL . '/assets/covers/' . basename((string) wp_parse_url($url, PHP_URL_PATH));
 		}
 	}
 	return $elements;

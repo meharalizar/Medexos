@@ -79,6 +79,12 @@ class Medexos_Widget_Request_Catalogue_Form extends Widget_Base {
 			'condition' => array('show_quote_panel' => 'yes'),
 		));
 
+		$this->add_control('submit_label', array(
+			'label' => __('Submit button', 'medexos'),
+			'type' => Controls_Manager::TEXT,
+			'default' => __('Email Me the Catalogue PDF', 'medexos'),
+		));
+
 		$this->end_controls_section();
 
 		$this->start_controls_section('section_style', array(
@@ -128,7 +134,7 @@ class Medexos_Widget_Request_Catalogue_Form extends Widget_Base {
 			<?php if ($show_quote) : ?>
 				<div class="catalogue-action-grid">
 					<div class="panel content">
-						<?php echo medexos_core_render_catalogue_shortcode(array('id' => $slug)); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
+						<?php echo medexos_core_render_catalogue_shortcode(array('id' => $slug, 'submit_label' => $s['submit_label'] ?? '')); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
 					</div>
 					<aside class="quote-action-card">
 						<span class="ref-kicker"><?php esc_html_e('Commercial & Wholesale Desk', 'medexos'); ?></span>
@@ -150,7 +156,7 @@ class Medexos_Widget_Request_Catalogue_Form extends Widget_Base {
 				</div>
 			<?php else : ?>
 				<div class="panel content">
-					<?php echo medexos_core_render_catalogue_shortcode(array('id' => $slug)); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
+					<?php echo medexos_core_render_catalogue_shortcode(array('id' => $slug, 'submit_label' => $s['submit_label'] ?? '')); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
 				</div>
 			<?php endif; ?>
 		</section>

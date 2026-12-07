@@ -42,6 +42,7 @@ const CUSTOM_WIDGET_FILES = [
 	'widget-catalogue-detail.php',
 	'widget-request-catalogue-form.php',
 	'widget-contact-details.php',
+	'widget-enquiry-form.php',
 	'widget-feature-cards.php',
 	'widget-image-content.php',
 	'widget-procurement-steps.php',
@@ -69,7 +70,8 @@ const REQUIRED_FILES = [
 	'medexos-surgical/index.php',
 	'medexos-surgical/inc/theme-options.php',
 	'medexos-surgical/inc/widgets.php',
-	'medexos-surgical/inc/mu-installer.php',
+	'plugin/medexos-core/medexos-core.php',
+	'mu-plugins/medexos-core/demo-importer.php',
 	'medexos-surgical/templates/elementor-full-width.php',
 	'medexos-surgical/assets/reference-layout.css',
 	'medexos-surgical/assets/menu.js',
@@ -88,7 +90,7 @@ const REQUIRED_FILES = [
 	...CATALOGUES.map((item) => `mu-plugins/medexos-core/assets/covers/${item.coverFile}`),
 	...REUSABLE_BLOCK_FILES.map((f) => `reusable-blocks/${f}`),
 	'dist/medexos-surgical.zip',
-	'dist/medexos-mu-plugins.zip',
+	'dist/medexos-core.zip',
 	'dist/medexos-reusable-blocks.zip',
 	'dist/medexos-pages-import.xml',
 	'dist/medexos-theme-options.json',
@@ -338,7 +340,7 @@ print(json.dumps({'pages': len(pages), 'blocks': len(blocks), 'layouts': len(lay
 	}
 
 	// Verify installable ZIP packages cleanly exclude preview/ and node_modules/
-	for (const zipRel of ['dist/medexos-surgical.zip', 'dist/medexos-mu-plugins.zip', 'dist/medexos-reusable-blocks.zip']) {
+	for (const zipRel of ['dist/medexos-surgical.zip', 'dist/medexos-core.zip', 'dist/medexos-reusable-blocks.zip']) {
 		const listing = execFileSync('python3', ['-m', 'zipfile', '-l', path.join(rootDir, zipRel)], {
 			encoding: 'utf-8',
 		});
@@ -356,7 +358,7 @@ def files_at(root, excluded=()):
     root = Path(root)
     return {
         file.relative_to(root).as_posix(): file.read_bytes()
-        for file in root.rglob('*') if file.is_file() and file.name not in excluded
+        for file in root.rglob('*') if file.is_file() and not any(part in excluded for part in file.relative_to(root).parts)
     }
 
 def packaged(path, prefix=''):
@@ -367,11 +369,11 @@ def packaged(path, prefix=''):
             if not entry.is_dir() and entry.filename.startswith(prefix)
         }
 
-mu = files_at('mu-plugins')
-assert mu == files_at('medexos-surgical/mu-bundle'), 'Bundled MU source differs from standalone MU source'
-assert mu == packaged('dist/medexos-mu-plugins.zip'), 'Standalone MU package differs from source'
-assert mu == packaged('dist/medexos-surgical.zip', 'medexos-surgical/mu-bundle/'), 'Theme ZIP has a different MU bundle'
-assert files_at('medexos-surgical', ['medexos-homepage-hero.jpg']) == packaged('dist/medexos-surgical.zip', 'medexos-surgical/'), 'Theme ZIP differs from source'
+core = {**files_at('plugin/medexos-core'), **{
+    'medexos-core/' + path: contents for path, contents in files_at('mu-plugins/medexos-core').items()
+}}
+assert core == packaged('dist/medexos-core.zip', 'medexos-core/'), 'Regular Core ZIP differs from source'
+assert files_at('medexos-surgical', ['medexos-homepage-hero.jpg', 'mu-bundle', 'mu-installer.php']) == packaged('dist/medexos-surgical.zip', 'medexos-surgical/'), 'Theme ZIP differs from source'
 assert files_at('reusable-blocks') == packaged('dist/medexos-reusable-blocks.zip'), 'Reusable block ZIP differs from source'
 `], { cwd: rootDir, stdio: 'inherit' });
 
@@ -406,7 +408,7 @@ assert files_at('reusable-blocks') == packaged('dist/medexos-reusable-blocks.zip
 	}
 
 	console.log(
-		`Verified ${REQUIRED_FILES.length} release artifacts, WXR import (22 pages + 9 reusable blocks + 3 shared layouts), 10 custom Elementor widgets, ${allRoutes.length} preview routes (${Object.keys(PAGES).length} site + ${Object.keys(CATALOGUE_PAGES).length} commercial catalogues + ${Object.keys(GUIDE_PAGES).length} guides), ${internalLinkChecks} internal links, and ${assetChecks} assets.`
+		`Verified ${REQUIRED_FILES.length} release artifacts, WXR import (22 pages + 9 reusable blocks + 3 shared layouts), 11 custom Elementor widgets, ${allRoutes.length} preview routes (${Object.keys(PAGES).length} site + ${Object.keys(CATALOGUE_PAGES).length} commercial catalogues + ${Object.keys(GUIDE_PAGES).length} guides), ${internalLinkChecks} internal links, and ${assetChecks} assets.`
 	);
 }
 

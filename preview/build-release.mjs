@@ -9,7 +9,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..');
 const themeAssets = '/wp-content/themes/medexos-surgical/assets';
 const muCovers = '/wp-content/mu-plugins/medexos-core/assets/covers';
-const RELEASE_VERSION = '2.0.5';
+const RELEASE_VERSION = '2.0.6';
 const RELEASE_DATE = '2026-11-30 12:00:00';
 
 let idCounter = 1;
@@ -243,7 +243,7 @@ function contactDetails(s) {
 		imageWidget(image),
 		paragraph(caption, 'mx-contact-media-caption'),
 	], { html_tag: 'figure' });
-	const form = mxWidget('shortcode', { shortcode: '[medexos_contact_form]' });
+	const form = mxWidget('medexos-enquiry-form');
 
 	switch (s.layout) {
 		case 'contact_hero_card':
@@ -1892,26 +1892,29 @@ async function run() {
 		'utf-8'
 	);
 
-	// Package the same MU source in both release archives.
+	// Both installable packages are ready for WordPress's ZIP upload screens.
 	execFileSync('python3', ['-c', `
 from pathlib import Path
-from shutil import copytree
 from zipfile import ZipFile, ZIP_DEFLATED
 
-copytree('mu-plugins', 'medexos-surgical/mu-bundle', dirs_exist_ok=True)
-for source, package, prefix in (
-    ('medexos-surgical', 'medexos-surgical.zip', 'medexos-surgical/'),
-    ('mu-plugins', 'medexos-mu-plugins.zip', ''),
-    ('reusable-blocks', 'medexos-reusable-blocks.zip', ''),
-):
-    root = Path(source)
+def pack(package, sources):
     target = Path('dist') / package
     pending = target.with_suffix('.zip.tmp')
     with ZipFile(pending, 'w', ZIP_DEFLATED) as archive:
-        for file in sorted(root.rglob('*')):
-            if file.is_file() and file.name != 'medexos-homepage-hero.jpg':
-                archive.write(file, prefix + file.relative_to(root).as_posix())
+        for source, prefix, excluded in sources:
+            root = Path(source)
+            for file in sorted(root.rglob('*')):
+                relative = file.relative_to(root)
+                if file.is_file() and not any(part in excluded for part in relative.parts):
+                    archive.write(file, prefix + relative.as_posix())
     pending.replace(target)
+
+pack('medexos-surgical.zip', [('medexos-surgical', 'medexos-surgical/', {'medexos-homepage-hero.jpg', 'mu-bundle', 'mu-installer.php'})])
+pack('medexos-core.zip', [
+    ('plugin/medexos-core', 'medexos-core/', set()),
+    ('mu-plugins/medexos-core', 'medexos-core/medexos-core/', set()),
+])
+pack('medexos-reusable-blocks.zip', [('reusable-blocks', '', set())])
 `], { cwd: rootDir, stdio: 'inherit' });
 
 	console.log(
