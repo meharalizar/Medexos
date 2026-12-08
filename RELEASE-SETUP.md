@@ -1,4 +1,4 @@
-# Medexos Surgical 2.0.8 staging setup
+# Medexos Surgical 2.0.9 staging setup
 
 The two installable packages are [Medexos Surgical](dist/medexos-surgical.zip) and [Medexos Core](dist/medexos-core.zip). Core is a regular WordPress plugin. Elementor Free is required for the editable demo. Rank Math Free is optional and activates the SEO integration.
 
@@ -16,7 +16,7 @@ The regular Core ZIP contains all seven PDFs and the PDF.js viewer. Allow at lea
 ## Existing site and legacy plugin migration
 
 1. Make a full database and files backup on staging. Keep copies of the installed theme and old plugin files.
-2. Use the same dashboard upload screens to upload the 2.0.8 theme and regular Core ZIPs. Choose **Replace current with uploaded** for each installed package and verify both remain active. Keep Elementor Free active. Have the host remove the old Medexos MU loader from the must-use plugin directory after taking the backup. Deactivate the legacy Medexos Catalogue Requests and Medexos SEO under **Plugins**, if present. Install or activate the regular Core ZIP. Core displays a notice and leaves conflicting plugins in place until an administrator resolves the conflict.
+2. Use the same dashboard upload screens to upload the 2.0.9 theme and regular Core ZIPs. Choose **Replace current with uploaded** for each installed package and verify both remain active. Keep Elementor Free active. Have the host remove the old Medexos MU loader from the must-use plugin directory after taking the backup. Deactivate the legacy Medexos Catalogue Requests and Medexos SEO under **Plugins**, if present. Install or activate the regular Core ZIP. Core displays a notice and leaves conflicting plugins in place until an administrator resolves the conflict.
 3. Run **Appearance → Medexos Setup → Dry run** with replacement unchecked. The importer keeps populated pages, Elementor data, shared layouts, menus, homepage settings, recipient settings, and editorial changes by default. It creates missing demo records. The default also keeps already-imported form widget settings. Existing site menu assignments and theme options stay under administrator control.
 4. To bring selected changes into an edited site, import into a separate staging copy and copy the desired Elementor containers into the existing pages. To replace the matching editorial layouts in bulk, use a backed-up staging copy, select **Replace content and Elementor layouts of matching records in place**, run the dry run, then explicitly confirm the import. Matching posts retain their IDs, slugs, and existing publication status. Review all content before publication.
 5. **Tools → Medexos Release Updater** remains available for page and layout updates with its own dry run and rollback. It does not assign site menus or homepage settings.
@@ -32,7 +32,9 @@ The regular Core ZIP contains all seven PDFs and the PDF.js viewer. Allow at lea
 
 Open **Appearance → Medexos Setup → Edit Quality Layout**. Each card has its own Elementor Image widget. Select it, choose a file from Media Library and update the page. On an existing site, the default import keeps your assigned layout and its images. Copy the revised image widgets from a fresh staging import or replace them directly in the assigned layout.
 
-The release uses the supplied CE artwork and sourced SIMAP and SCCI graphics. ISO 9001, ISO 13485 and FDA / cGMP use editorial illustrations. Before publishing certification or regulatory artwork, confirm the applicable entity and facility, scope and current status. For each ISO standard, obtain the certification body's name, certificate and authorized artwork. Obtain documented FDA or cGMP status and confirm the wording and permissible artwork before changing that card.
+The release uses the supplied CE artwork and sourced SIMAP and SCCI graphics. ISO 9001, ISO 13485 and FDA / cGMP use editorial illustrations.
+
+The supplied ISO 9001 and ISO 13485 graphics use ISO organization branding and do not name an issuing certification body. The project handoff calls for the certification body's permitted artwork. The supplied FDA/cGMP artwork says “Crafted in our FDA Registered Facility.” The project documentation does not verify that claim for a named Medexos facility. The imported layout therefore retains the editorial illustrations for all three cards. To replace them, use the assigned layout once you have the current certificates and mark-use terms, or verifiable facility registration details and wording suitable for the documented status.
 
 ## Forms and mail
 

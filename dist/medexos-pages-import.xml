@@ -9,7 +9,7 @@
 <channel>
 	<title>Medexos Surgical Enterprises</title>
 	<link>https://medexossurgical.com</link>
-	<description>Medexos Surgical Enterprises — Integrated WordPress Pages, Custom Medexos Elementor Widgets, Reusable Blocks &amp; Shared Layouts Release (2.0.8)</description>
+	<description>Medexos Surgical Enterprises — Integrated WordPress Pages, Custom Medexos Elementor Widgets, Reusable Blocks &amp; Shared Layouts Release (2.0.9)</description>
 	<pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
 	<language>en-US</language>
 	<wp:wxr_version>1.2</wp:wxr_version>
@@ -23,7 +23,7 @@
 		<wp:author_first_name><![CDATA[Ali]]></wp:author_first_name>
 		<wp:author_last_name><![CDATA[Zar]]></wp:author_last_name>
 	</wp:author>
-	<generator>Medexos Surgical Release Builder 2.0.8</generator>
+	<generator>Medexos Surgical Release Builder 2.0.9</generator>
 	<item>
 		<title><![CDATA[Home]]></title>
 		<link>https://medexossurgical.com/</link>
@@ -73,7 +73,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.8]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.9]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -137,7 +137,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.8]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.9]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -201,7 +201,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.8]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.9]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -265,7 +265,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.8]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.9]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -329,7 +329,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.8]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.9]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -393,7 +393,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.8]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.9]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -457,7 +457,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.8]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.9]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -521,7 +521,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.8]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.9]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -585,7 +585,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.8]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.9]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -645,7 +645,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.8]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.9]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -705,7 +705,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.8]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.9]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -765,7 +765,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.8]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.9]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -829,7 +829,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.8]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.9]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -893,7 +893,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.8]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.9]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -957,7 +957,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.8]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.9]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -1021,7 +1021,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.8]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.9]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -1085,7 +1085,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.8]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.9]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -1149,7 +1149,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.8]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.9]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -1213,7 +1213,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.8]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.9]]></wp:meta_value>
 		</wp:postmeta>
 	</item>
 	<item>
@@ -1265,7 +1265,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.8]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.9]]></wp:meta_value>
 		</wp:postmeta>
 	</item>
 	<item>
@@ -1317,7 +1317,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.8]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.9]]></wp:meta_value>
 		</wp:postmeta>
 	</item>
 	<item>
@@ -1369,7 +1369,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.8]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.9]]></wp:meta_value>
 		</wp:postmeta>
 	</item>
 	<item>
@@ -1421,7 +1421,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.8]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.9]]></wp:meta_value>
 		</wp:postmeta>
 	</item>
 	<item>
@@ -1473,7 +1473,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.8]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.9]]></wp:meta_value>
 		</wp:postmeta>
 	</item>
 	<item>
@@ -1525,7 +1525,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.8]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.9]]></wp:meta_value>
 		</wp:postmeta>
 	</item>
 	<item>
@@ -1577,7 +1577,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.8]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.9]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_seo_guide]]></wp:meta_key>
@@ -1645,7 +1645,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.8]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.9]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_seo_guide]]></wp:meta_key>
@@ -1713,7 +1713,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.8]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.9]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_seo_guide]]></wp:meta_key>
@@ -1781,7 +1781,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.8]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.9]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_seo_guide]]></wp:meta_key>

@@ -2,7 +2,7 @@
 Theme Name: Medexos Surgical
 Author: Ali Zar
 Description: Integrated surgical instruments theme for Medexos Surgical Enterprises with Theme Options, Header/Footer Layout Manager, native Medexos widgets, Elementor Free custom widget support, and verified catalogue delivery.
-Version: 2.0.8
+Version: 2.0.9
 Requires at least: 6.0
 Tested up to: 6.7
 Requires PHP: 7.4
@@ -1075,6 +1075,41 @@ img {
 }
 @media (max-width: 540px) {
 	.mx-credentials ul.mx-credentials__grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+/* Keep the imported six-card row aligned on existing and fresh installs. */
+body .medexos-shared-quality .elementor-element-qgrid01.e-con {
+	display: grid;
+	grid-template-columns: repeat(6, minmax(0, 1fr));
+	gap: clamp(10px, 1.1vw, 16px);
+}
+
+body .medexos-shared-quality .elementor-element-qgrid01.e-con > .e-con {
+	width: 100%;
+	min-width: 0;
+	justify-content: flex-start;
+}
+
+.medexos-shared-quality .elementor-element-qgrid01 .elementor-widget-image {
+	width: 100%;
+}
+
+.medexos-shared-quality .elementor-element-qgrid01 .elementor-widget-image img {
+	max-width: min(100%, 140px);
+	object-fit: contain;
+	object-position: center;
+}
+
+@media (max-width: 1023px) {
+	body .medexos-shared-quality .elementor-element-qgrid01.e-con {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 540px) {
+	body .medexos-shared-quality .elementor-element-qgrid01.e-con {
 		grid-template-columns: repeat(2, minmax(0, 1fr));
 	}
 }
