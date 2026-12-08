@@ -2019,3 +2019,50 @@ body .mx-native .mx-contact-icon-val p {
 	max-width: 100%;
 	margin-inline: auto;
 }
+
+/* Inner page composition used by the editable demo containers. */
+body .elementor .mx-inner-hero.e-con {
+	display: grid;
+	padding: clamp(28px, 5vw, 72px);
+	gap: clamp(24px, 5vw, 64px);
+}
+
+body .mx-inner-hero .mx-inner-copy.e-con {
+	gap: 10px;
+}
+
+body .mx-inner-hero .mx-inner-copy h1 {
+	margin: 0;
+	text-wrap: balance;
+}
+
+body .mx-inner-hero .elementor-widget-text-editor p {
+	margin-block: 0;
+}
+
+.mx-inner-hero .mx-inner-summary p {
+	font-weight: 650;
+	color: var(--mx-navy);
+}
+
+.mx-inner-hero .mx-native-actions {
+	margin-top: 8px;
+}
+
+body .mx-inner-hero .page-hero-media.elementor-widget {
+	align-self: center;
+}
+
+.mx-inner-hero .page-hero-media img {
+	height: clamp(270px, 28vw, 410px);
+}
+
+body .elementor .mx-catalogue-viewer-page.e-con {
+	padding: clamp(24px, 4vw, 52px);
+	gap: 12px;
+}
+
+.mx-contact-white-card {
+	background-image: repeating-linear-gradient(150deg, transparent 0 39px,
+		rgba(7, 70, 107, 0.035) 40px, transparent 41px);
+}

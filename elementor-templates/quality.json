@@ -4,7 +4,7 @@
   "type": "page",
   "content": [
     {
-      "id": "sec00002",
+      "id": "sec0000b",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -17,11 +17,20 @@
           "bottom": "0",
           "left": "0",
           "isLinked": true
-        }
+        },
+        "css_classes": "page-hero mx-native mx-inner-hero",
+        "flex_gap": {
+          "unit": "px",
+          "size": 0,
+          "column": "0",
+          "row": "0",
+          "isLinked": true
+        },
+        "html_tag": "section"
       },
       "elements": [
         {
-          "id": "sec00031",
+          "id": "sec00009",
           "elType": "container",
           "isInner": false,
           "settings": {
@@ -35,34 +44,70 @@
               "left": "0",
               "isLinked": true
             },
-            "css_classes": "ref-intro mx-native",
+            "css_classes": "mx-inner-copy",
             "flex_gap": {
               "unit": "px",
               "size": 0,
               "column": "0",
               "row": "0",
               "isLinked": true
-            },
-            "html_tag": "section"
+            }
           },
           "elements": [
             {
-              "id": "w0002f",
+              "id": "w00001",
               "elType": "widget",
-              "widgetType": "image",
+              "widgetType": "heading",
               "settings": {
-                "image": {
-                  "id": "",
-                  "url": "/wp-content/themes/medexos-surgical/assets/manufacturing-precision.jpg",
-                  "alt": "Precision manufacturing inspection and surgical instrument quality focus"
-                },
-                "image_size": "full",
-                "_css_classes": "intro-visual"
+                "title": "Quality & Product Documentation",
+                "header_size": "span",
+                "_css_classes": "ref-kicker"
               },
               "elements": []
             },
             {
-              "id": "sec00030",
+              "id": "w00002",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Quality & Documentation",
+                "header_size": "h1",
+                "_css_classes": ""
+              },
+              "elements": []
+            },
+            {
+              "id": "w00003",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Material transparency and item-level specification clarity.</p>",
+                "_css_classes": "mx-inner-summary"
+              },
+              "elements": []
+            },
+            {
+              "id": "w00004",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Procurement and clinical quality teams rely on accurate item identification before approving any surgical instrument order. Medexos supports item-level documentation enquiries directly against your quoted catalogue references.</p>",
+                "_css_classes": "page-hero-lead"
+              },
+              "elements": []
+            },
+            {
+              "id": "w00005",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Across our seven catalogues, instruments are clearly specified by material and grade—including titanium ophthalmic micro-instruments, AISI 304 stainless steel ISO 7376 compatible laryngoscopes, Tungsten Carbide and Supercut plastic surgery blades, and titanium veterinary orthopedic implants.</p>",
+                "_css_classes": "page-hero-lead"
+              },
+              "elements": []
+            },
+            {
+              "id": "sec00008",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -76,7 +121,7 @@
                   "left": "0",
                   "isLinked": true
                 },
-                "css_classes": "mx-intro-copy",
+                "css_classes": "actions mx-native-actions",
                 "flex_gap": {
                   "unit": "px",
                   "size": 0,
@@ -87,118 +132,54 @@
               },
               "elements": [
                 {
-                  "id": "w00027",
+                  "id": "w00006",
                   "elType": "widget",
-                  "widgetType": "heading",
+                  "widgetType": "button",
                   "settings": {
-                    "title": "Quality & Product Documentation",
-                    "header_size": "span",
-                    "_css_classes": "ref-kicker"
-                  },
-                  "elements": []
-                },
-                {
-                  "id": "w00028",
-                  "elType": "widget",
-                  "widgetType": "heading",
-                  "settings": {
-                    "title": "Material transparency and item-level specification clarity.",
-                    "header_size": "h2",
-                    "_css_classes": ""
-                  },
-                  "elements": []
-                },
-                {
-                  "id": "w00029",
-                  "elType": "widget",
-                  "widgetType": "text-editor",
-                  "settings": {
-                    "editor": "<p>Procurement and clinical quality teams rely on accurate item identification before approving any surgical instrument order. Medexos supports item-level documentation enquiries directly against your quoted catalogue references.</p>",
-                    "_css_classes": ""
-                  },
-                  "elements": []
-                },
-                {
-                  "id": "w0002a",
-                  "elType": "widget",
-                  "widgetType": "text-editor",
-                  "settings": {
-                    "editor": "<p>Across our seven catalogues, instruments are clearly specified by material and grade—including titanium ophthalmic micro-instruments, AISI 304 stainless steel ISO 7376 compatible laryngoscopes, Tungsten Carbide and Supercut plastic surgery blades, and titanium veterinary orthopedic implants.</p>",
-                    "_css_classes": ""
-                  },
-                  "elements": []
-                },
-                {
-                  "id": "w0002b",
-                  "elType": "widget",
-                  "widgetType": "text-editor",
-                  "settings": {
-                    "editor": "<p>Item-Level Specifications · Material Clarity · Written Compatibility Checks</p>",
-                    "_css_classes": "intro-meta"
-                  },
-                  "elements": []
-                },
-                {
-                  "id": "sec0002e",
-                  "elType": "container",
-                  "isInner": false,
-                  "settings": {
-                    "content_width": "full",
-                    "flex_direction": "column",
-                    "padding": {
-                      "unit": "px",
-                      "top": "0",
-                      "right": "0",
-                      "bottom": "0",
-                      "left": "0",
-                      "isLinked": true
+                    "text": "Request Product Documentation",
+                    "link": {
+                      "url": "/contact/?enquiry=documentation"
                     },
-                    "css_classes": "actions mx-native-actions",
-                    "flex_gap": {
-                      "unit": "px",
-                      "size": 0,
-                      "column": "0",
-                      "row": "0",
-                      "isLinked": true
-                    }
+                    "_css_classes": "mx-native-button mx-button-navy"
                   },
-                  "elements": [
-                    {
-                      "id": "w0002c",
-                      "elType": "widget",
-                      "widgetType": "button",
-                      "settings": {
-                        "text": "Request Product Documentation",
-                        "link": {
-                          "url": "/contact/?enquiry=documentation"
-                        },
-                        "_css_classes": "mx-native-button mx-button-navy"
-                      },
-                      "elements": []
+                  "elements": []
+                },
+                {
+                  "id": "w00007",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Read Documentation Guide",
+                    "link": {
+                      "url": "/surgical-instrument-documentation-guide/"
                     },
-                    {
-                      "id": "w0002d",
-                      "elType": "widget",
-                      "widgetType": "button",
-                      "settings": {
-                        "text": "Read Documentation Guide",
-                        "link": {
-                          "url": "/surgical-instrument-documentation-guide/"
-                        },
-                        "_css_classes": "mx-native-button mx-button-white"
-                      },
-                      "elements": []
-                    }
-                  ]
+                    "_css_classes": "mx-native-button mx-button-white"
+                  },
+                  "elements": []
                 }
               ]
             }
           ]
+        },
+        {
+          "id": "w0000a",
+          "elType": "widget",
+          "widgetType": "image",
+          "settings": {
+            "image": {
+              "id": "",
+              "url": "/wp-content/themes/medexos-surgical/assets/manufacturing-precision.jpg",
+              "alt": "Precision manufacturing inspection and surgical instrument quality focus"
+            },
+            "image_size": "full",
+            "_css_classes": "page-hero-media center-crop"
+          },
+          "elements": []
         }
       ]
     },
     {
-      "id": "sec00007",
+      "id": "sec00010",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -215,7 +196,7 @@
       },
       "elements": [
         {
-          "id": "sec00041",
+          "id": "sec0003f",
           "elType": "container",
           "isInner": false,
           "settings": {
@@ -241,7 +222,7 @@
           },
           "elements": [
             {
-              "id": "w00032",
+              "id": "w00030",
               "elType": "widget",
               "widgetType": "heading",
               "settings": {
@@ -252,7 +233,7 @@
               "elements": []
             },
             {
-              "id": "w00033",
+              "id": "w00031",
               "elType": "widget",
               "widgetType": "heading",
               "settings": {
@@ -263,7 +244,7 @@
               "elements": []
             },
             {
-              "id": "sec00040",
+              "id": "sec0003e",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -288,7 +269,7 @@
               },
               "elements": [
                 {
-                  "id": "sec00037",
+                  "id": "sec00035",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -314,7 +295,7 @@
                   },
                   "elements": [
                     {
-                      "id": "w00034",
+                      "id": "w00032",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -325,7 +306,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00035",
+                      "id": "w00033",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -336,7 +317,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00036",
+                      "id": "w00034",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -348,7 +329,7 @@
                   ]
                 },
                 {
-                  "id": "sec0003b",
+                  "id": "sec00039",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -374,7 +355,7 @@
                   },
                   "elements": [
                     {
-                      "id": "w00038",
+                      "id": "w00036",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -385,7 +366,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00039",
+                      "id": "w00037",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -396,7 +377,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w0003a",
+                      "id": "w00038",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -408,7 +389,7 @@
                   ]
                 },
                 {
-                  "id": "sec0003f",
+                  "id": "sec0003d",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -434,7 +415,7 @@
                   },
                   "elements": [
                     {
-                      "id": "w0003c",
+                      "id": "w0003a",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -445,7 +426,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w0003d",
+                      "id": "w0003b",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -456,7 +437,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w0003e",
+                      "id": "w0003c",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -474,7 +455,7 @@
       ]
     },
     {
-      "id": "sec00024",
+      "id": "sec0002d",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -500,7 +481,7 @@
       },
       "elements": [
         {
-          "id": "w00020",
+          "id": "w00029",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -524,7 +505,7 @@
           "elements": []
         },
         {
-          "id": "w00021",
+          "id": "w0002a",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -543,7 +524,7 @@
           "elements": []
         },
         {
-          "id": "w00022",
+          "id": "w0002b",
           "elType": "widget",
           "widgetType": "text-editor",
           "settings": {
@@ -559,7 +540,7 @@
           "elements": []
         },
         {
-          "id": "grid00023",
+          "id": "grid0002c",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -576,7 +557,7 @@
           },
           "elements": [
             {
-              "id": "cert00008",
+              "id": "cert00011",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -644,7 +625,7 @@
               },
               "elements": [
                 {
-                  "id": "w00009",
+                  "id": "w00012",
                   "elType": "widget",
                   "widgetType": "image",
                   "settings": {
@@ -664,7 +645,7 @@
                   "elements": []
                 },
                 {
-                  "id": "w0000a",
+                  "id": "w00013",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -683,7 +664,7 @@
                   "elements": []
                 },
                 {
-                  "id": "w0000b",
+                  "id": "w00014",
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
@@ -701,7 +682,7 @@
               ]
             },
             {
-              "id": "cert0000c",
+              "id": "cert00015",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -769,7 +750,7 @@
               },
               "elements": [
                 {
-                  "id": "w0000d",
+                  "id": "w00016",
                   "elType": "widget",
                   "widgetType": "image",
                   "settings": {
@@ -789,7 +770,7 @@
                   "elements": []
                 },
                 {
-                  "id": "w0000e",
+                  "id": "w00017",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -808,7 +789,7 @@
                   "elements": []
                 },
                 {
-                  "id": "w0000f",
+                  "id": "w00018",
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
@@ -826,7 +807,7 @@
               ]
             },
             {
-              "id": "cert00010",
+              "id": "cert00019",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -894,7 +875,7 @@
               },
               "elements": [
                 {
-                  "id": "w00011",
+                  "id": "w0001a",
                   "elType": "widget",
                   "widgetType": "image",
                   "settings": {
@@ -914,7 +895,7 @@
                   "elements": []
                 },
                 {
-                  "id": "w00012",
+                  "id": "w0001b",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -933,7 +914,7 @@
                   "elements": []
                 },
                 {
-                  "id": "w00013",
+                  "id": "w0001c",
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
@@ -951,7 +932,7 @@
               ]
             },
             {
-              "id": "cert00014",
+              "id": "cert0001d",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -1019,7 +1000,7 @@
               },
               "elements": [
                 {
-                  "id": "w00015",
+                  "id": "w0001e",
                   "elType": "widget",
                   "widgetType": "image",
                   "settings": {
@@ -1039,7 +1020,7 @@
                   "elements": []
                 },
                 {
-                  "id": "w00016",
+                  "id": "w0001f",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -1058,7 +1039,7 @@
                   "elements": []
                 },
                 {
-                  "id": "w00017",
+                  "id": "w00020",
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
@@ -1076,7 +1057,7 @@
               ]
             },
             {
-              "id": "cert00018",
+              "id": "cert00021",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -1144,7 +1125,7 @@
               },
               "elements": [
                 {
-                  "id": "w00019",
+                  "id": "w00022",
                   "elType": "widget",
                   "widgetType": "image",
                   "settings": {
@@ -1164,7 +1145,7 @@
                   "elements": []
                 },
                 {
-                  "id": "w0001a",
+                  "id": "w00023",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -1183,7 +1164,7 @@
                   "elements": []
                 },
                 {
-                  "id": "w0001b",
+                  "id": "w00024",
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
@@ -1201,7 +1182,7 @@
               ]
             },
             {
-              "id": "cert0001c",
+              "id": "cert00025",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -1269,7 +1250,7 @@
               },
               "elements": [
                 {
-                  "id": "w0001d",
+                  "id": "w00026",
                   "elType": "widget",
                   "widgetType": "image",
                   "settings": {
@@ -1289,7 +1270,7 @@
                   "elements": []
                 },
                 {
-                  "id": "w0001e",
+                  "id": "w00027",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -1308,7 +1289,7 @@
                   "elements": []
                 },
                 {
-                  "id": "w0001f",
+                  "id": "w00028",
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
@@ -1330,7 +1311,184 @@
       ]
     },
     {
-      "id": "sec00026",
+      "id": "sec0006a",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        },
+        "css_classes": "subpage-section mx-native",
+        "flex_gap": {
+          "unit": "px",
+          "size": 0,
+          "column": "0",
+          "row": "0",
+          "isLinked": true
+        },
+        "html_tag": "section"
+      },
+      "elements": [
+        {
+          "id": "w00061",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Request documentation for the items you are reviewing",
+            "header_size": "h2",
+            "_css_classes": ""
+          },
+          "elements": []
+        },
+        {
+          "id": "sec00069",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "css_classes": "spec-group-grid mx-cols-2",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "sec00065",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "spec-group-card",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "w00062",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Identify the product and destination",
+                    "header_size": "h3",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00063",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Say whether your team needs a product specification, inspection record, declaration or instructions for use. Include the exact catalogue reference and destination so Medexos can confirm what documentation is available for the requested item.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00064",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Open the documentation guide",
+                    "link": {
+                      "url": "/surgical-instrument-documentation-guide/"
+                    },
+                    "_css_classes": "mx-native-button mx-button-link"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "sec00068",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "spec-group-card",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "w00066",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Check the scope of the document",
+                    "header_size": "h3",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00067",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Review the named entity, dates, product coverage and any stated limitations on the actual document. Raise questions about a specific item with Medexos before relying on a logo or a catalogue listing.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec0002f",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -1347,7 +1505,7 @@
       },
       "elements": [
         {
-          "id": "sec00062",
+          "id": "sec00060",
           "elType": "container",
           "isInner": false,
           "settings": {
@@ -1374,7 +1532,7 @@
           },
           "elements": [
             {
-              "id": "sec00061",
+              "id": "sec0005f",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -1399,7 +1557,7 @@
               },
               "elements": [
                 {
-                  "id": "sec0005a",
+                  "id": "sec00058",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -1424,33 +1582,33 @@
                   },
                   "elements": [
                     {
-                      "id": "w00057",
+                      "id": "w00055",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
-                        "title": "Feel free to send us a request",
+                        "title": "Documentation Enquiries",
                         "header_size": "span",
                         "_css_classes": "ref-kicker"
                       },
                       "elements": []
                     },
                     {
-                      "id": "w00058",
+                      "id": "w00056",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
-                        "title": "Have a question?\nWe're here to help.",
+                        "title": "Ask for documentation by product reference.",
                         "header_size": "h2",
                         "_css_classes": ""
                       },
                       "elements": []
                     },
                     {
-                      "id": "w00059",
+                      "id": "w00057",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
-                        "editor": "<p>Reach our team in Sialkot via WhatsApp, telephone, email, or our structured Contact &amp; Quotation page.</p>",
+                        "editor": "<p>Specify the model, destination market and requested document. We can confirm which records apply to the quoted item and which need further review.</p>",
                         "_css_classes": ""
                       },
                       "elements": []
@@ -1458,7 +1616,7 @@
                   ]
                 },
                 {
-                  "id": "sec00060",
+                  "id": "sec0005e",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -1483,7 +1641,7 @@
                   },
                   "elements": [
                     {
-                      "id": "w0005b",
+                      "id": "w00059",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -1494,7 +1652,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w0005c",
+                      "id": "w0005a",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -1504,7 +1662,7 @@
                       "elements": []
                     },
                     {
-                      "id": "sec0005f",
+                      "id": "sec0005d",
                       "elType": "container",
                       "isInner": false,
                       "settings": {
@@ -1529,7 +1687,7 @@
                       },
                       "elements": [
                         {
-                          "id": "w00043",
+                          "id": "w00041",
                           "elType": "widget",
                           "widgetType": "button",
                           "settings": {
@@ -1543,7 +1701,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w0005d",
+                          "id": "w0005b",
                           "elType": "widget",
                           "widgetType": "button",
                           "settings": {
@@ -1556,7 +1714,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w0005e",
+                          "id": "w0005c",
                           "elType": "widget",
                           "widgetType": "button",
                           "settings": {
@@ -1571,183 +1729,6 @@
                       ]
                     }
                   ]
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sec0006c",
-      "elType": "container",
-      "isInner": false,
-      "settings": {
-        "content_width": "full",
-        "flex_direction": "column",
-        "padding": {
-          "unit": "px",
-          "top": "0",
-          "right": "0",
-          "bottom": "0",
-          "left": "0",
-          "isLinked": true
-        },
-        "css_classes": "subpage-section mx-native",
-        "flex_gap": {
-          "unit": "px",
-          "size": 0,
-          "column": "0",
-          "row": "0",
-          "isLinked": true
-        },
-        "html_tag": "section"
-      },
-      "elements": [
-        {
-          "id": "w00063",
-          "elType": "widget",
-          "widgetType": "heading",
-          "settings": {
-            "title": "Request documentation for the items you are reviewing",
-            "header_size": "h2",
-            "_css_classes": ""
-          },
-          "elements": []
-        },
-        {
-          "id": "sec0006b",
-          "elType": "container",
-          "isInner": false,
-          "settings": {
-            "content_width": "full",
-            "flex_direction": "column",
-            "padding": {
-              "unit": "px",
-              "top": "0",
-              "right": "0",
-              "bottom": "0",
-              "left": "0",
-              "isLinked": true
-            },
-            "css_classes": "spec-group-grid mx-cols-2",
-            "flex_gap": {
-              "unit": "px",
-              "size": 0,
-              "column": "0",
-              "row": "0",
-              "isLinked": true
-            }
-          },
-          "elements": [
-            {
-              "id": "sec00067",
-              "elType": "container",
-              "isInner": false,
-              "settings": {
-                "content_width": "full",
-                "flex_direction": "column",
-                "padding": {
-                  "unit": "px",
-                  "top": "0",
-                  "right": "0",
-                  "bottom": "0",
-                  "left": "0",
-                  "isLinked": true
-                },
-                "css_classes": "spec-group-card",
-                "flex_gap": {
-                  "unit": "px",
-                  "size": 0,
-                  "column": "0",
-                  "row": "0",
-                  "isLinked": true
-                },
-                "html_tag": "article"
-              },
-              "elements": [
-                {
-                  "id": "w00064",
-                  "elType": "widget",
-                  "widgetType": "heading",
-                  "settings": {
-                    "title": "Identify the product and destination",
-                    "header_size": "h3",
-                    "_css_classes": ""
-                  },
-                  "elements": []
-                },
-                {
-                  "id": "w00065",
-                  "elType": "widget",
-                  "widgetType": "text-editor",
-                  "settings": {
-                    "editor": "<p>Say whether your team needs a product specification, inspection record, declaration or instructions for use. Include the exact catalogue reference and destination so Medexos can confirm what documentation is available for the requested item.</p>",
-                    "_css_classes": ""
-                  },
-                  "elements": []
-                },
-                {
-                  "id": "w00066",
-                  "elType": "widget",
-                  "widgetType": "button",
-                  "settings": {
-                    "text": "Open the documentation guide",
-                    "link": {
-                      "url": "/surgical-instrument-documentation-guide/"
-                    },
-                    "_css_classes": "mx-native-button mx-button-link"
-                  },
-                  "elements": []
-                }
-              ]
-            },
-            {
-              "id": "sec0006a",
-              "elType": "container",
-              "isInner": false,
-              "settings": {
-                "content_width": "full",
-                "flex_direction": "column",
-                "padding": {
-                  "unit": "px",
-                  "top": "0",
-                  "right": "0",
-                  "bottom": "0",
-                  "left": "0",
-                  "isLinked": true
-                },
-                "css_classes": "spec-group-card",
-                "flex_gap": {
-                  "unit": "px",
-                  "size": 0,
-                  "column": "0",
-                  "row": "0",
-                  "isLinked": true
-                },
-                "html_tag": "article"
-              },
-              "elements": [
-                {
-                  "id": "w00068",
-                  "elType": "widget",
-                  "widgetType": "heading",
-                  "settings": {
-                    "title": "Check the scope of the document",
-                    "header_size": "h3",
-                    "_css_classes": ""
-                  },
-                  "elements": []
-                },
-                {
-                  "id": "w00069",
-                  "elType": "widget",
-                  "widgetType": "text-editor",
-                  "settings": {
-                    "editor": "<p>Review the named entity, dates, product coverage and any stated limitations on the actual document. Raise questions about a specific item with Medexos before relying on a logo or a catalogue listing.</p>",
-                    "_css_classes": ""
-                  },
-                  "elements": []
                 }
               ]
             }

@@ -4,7 +4,7 @@
   "type": "page",
   "content": [
     {
-      "id": "sec00002",
+      "id": "sec00009",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -17,11 +17,20 @@
           "bottom": "0",
           "left": "0",
           "isLinked": true
-        }
+        },
+        "css_classes": "page-hero mx-native mx-inner-hero",
+        "flex_gap": {
+          "unit": "px",
+          "size": 0,
+          "column": "0",
+          "row": "0",
+          "isLinked": true
+        },
+        "html_tag": "section"
       },
       "elements": [
         {
-          "id": "sec00015",
+          "id": "sec00007",
           "elType": "container",
           "isInner": false,
           "settings": {
@@ -35,34 +44,60 @@
               "left": "0",
               "isLinked": true
             },
-            "css_classes": "ref-intro mx-native",
+            "css_classes": "mx-inner-copy",
             "flex_gap": {
               "unit": "px",
               "size": 0,
               "column": "0",
               "row": "0",
               "isLinked": true
-            },
-            "html_tag": "section"
+            }
           },
           "elements": [
             {
-              "id": "w00013",
+              "id": "w00001",
               "elType": "widget",
-              "widgetType": "image",
+              "widgetType": "heading",
               "settings": {
-                "image": {
-                  "id": "",
-                  "url": "/wp-content/themes/medexos-surgical/assets/surgical-instruments-blueprint.jpg",
-                  "alt": "Technical surgical instrument drawings and finished Medexos instruments"
-                },
-                "image_size": "full",
-                "_css_classes": "intro-visual"
+                "title": "Catalogue Downloads Hub",
+                "header_size": "span",
+                "_css_classes": "ref-kicker"
               },
               "elements": []
             },
             {
-              "id": "sec00014",
+              "id": "w00002",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Surgical Instrument Catalogues",
+                "header_size": "h1",
+                "_css_classes": ""
+              },
+              "elements": []
+            },
+            {
+              "id": "w00003",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Seven dedicated surgical instrument &amp; veterinary catalogues.</p>",
+                "_css_classes": "mx-inner-summary"
+              },
+              "elements": []
+            },
+            {
+              "id": "w00004",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Browse the seven Medexos ranges and compare product groups before requesting a catalogue. Each request emails a link to the matching online viewer, where you can open or download the PDF.</p>",
+                "_css_classes": "page-hero-lead"
+              },
+              "elements": []
+            },
+            {
+              "id": "sec00006",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -76,7 +111,7 @@
                   "left": "0",
                   "isLinked": true
                 },
-                "css_classes": "mx-intro-copy",
+                "css_classes": "actions mx-native-actions",
                 "flex_gap": {
                   "unit": "px",
                   "size": 0,
@@ -87,95 +122,41 @@
               },
               "elements": [
                 {
-                  "id": "w0000d",
+                  "id": "w00005",
                   "elType": "widget",
-                  "widgetType": "heading",
+                  "widgetType": "button",
                   "settings": {
-                    "title": "Catalogue Downloads Hub",
-                    "header_size": "span",
-                    "_css_classes": "ref-kicker"
-                  },
-                  "elements": []
-                },
-                {
-                  "id": "w0000e",
-                  "elType": "widget",
-                  "widgetType": "heading",
-                  "settings": {
-                    "title": "Seven dedicated surgical instrument & veterinary catalogues.",
-                    "header_size": "h2",
-                    "_css_classes": ""
-                  },
-                  "elements": []
-                },
-                {
-                  "id": "w0000f",
-                  "elType": "widget",
-                  "widgetType": "text-editor",
-                  "settings": {
-                    "editor": "<p>Browse all seven Medexos commercial catalogue pages below. Each page details verified product groupings from the matching PDF edition, provides a buyer procurement checklist, emails the approved PDF download link automatically, and offers a direct Request Quote action.</p>",
-                    "_css_classes": ""
-                  },
-                  "elements": []
-                },
-                {
-                  "id": "w00010",
-                  "elType": "widget",
-                  "widgetType": "text-editor",
-                  "settings": {
-                    "editor": "<p>7 Approved PDF Editions · Automated Email Delivery · Direct Bulk Quotes</p>",
-                    "_css_classes": "intro-meta"
-                  },
-                  "elements": []
-                },
-                {
-                  "id": "sec00012",
-                  "elType": "container",
-                  "isInner": false,
-                  "settings": {
-                    "content_width": "full",
-                    "flex_direction": "column",
-                    "padding": {
-                      "unit": "px",
-                      "top": "0",
-                      "right": "0",
-                      "bottom": "0",
-                      "left": "0",
-                      "isLinked": true
+                    "text": "Request Multi-Range Quote",
+                    "link": {
+                      "url": "/contact/?enquiry=quote"
                     },
-                    "css_classes": "actions mx-native-actions",
-                    "flex_gap": {
-                      "unit": "px",
-                      "size": 0,
-                      "column": "0",
-                      "row": "0",
-                      "isLinked": true
-                    }
+                    "_css_classes": "mx-native-button mx-button-crimson"
                   },
-                  "elements": [
-                    {
-                      "id": "w00011",
-                      "elType": "widget",
-                      "widgetType": "button",
-                      "settings": {
-                        "text": "Request Multi-Range Quote",
-                        "link": {
-                          "url": "/contact/?enquiry=quote"
-                        },
-                        "_css_classes": "mx-native-button mx-button-crimson"
-                      },
-                      "elements": []
-                    }
-                  ]
+                  "elements": []
                 }
               ]
             }
           ]
+        },
+        {
+          "id": "w00008",
+          "elType": "widget",
+          "widgetType": "image",
+          "settings": {
+            "image": {
+              "id": "",
+              "url": "/wp-content/themes/medexos-surgical/assets/surgical-instruments-blueprint.jpg",
+              "alt": "Technical surgical instrument drawings and finished Medexos instruments"
+            },
+            "image_size": "full",
+            "_css_classes": "page-hero-media center-crop"
+          },
+          "elements": []
         }
       ]
     },
     {
-      "id": "sec00004",
+      "id": "sec0000b",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -192,7 +173,7 @@
       },
       "elements": [
         {
-          "id": "sec0004e",
+          "id": "sec0004c",
           "elType": "container",
           "isInner": false,
           "settings": {
@@ -218,7 +199,7 @@
           },
           "elements": [
             {
-              "id": "sec0001b",
+              "id": "sec00019",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -243,7 +224,7 @@
               },
               "elements": [
                 {
-                  "id": "sec00019",
+                  "id": "sec00017",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -268,7 +249,7 @@
                   },
                   "elements": [
                     {
-                      "id": "w00016",
+                      "id": "w00014",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -279,7 +260,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00017",
+                      "id": "w00015",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -290,7 +271,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00018",
+                      "id": "w00016",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -302,7 +283,7 @@
                   ]
                 },
                 {
-                  "id": "w0001a",
+                  "id": "w00018",
                   "elType": "widget",
                   "widgetType": "button",
                   "settings": {
@@ -317,7 +298,7 @@
               ]
             },
             {
-              "id": "sec0004d",
+              "id": "sec0004b",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -342,7 +323,7 @@
               },
               "elements": [
                 {
-                  "id": "sec00022",
+                  "id": "sec00020",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -368,7 +349,7 @@
                   },
                   "elements": [
                     {
-                      "id": "w0001c",
+                      "id": "w0001a",
                       "elType": "widget",
                       "widgetType": "image",
                       "settings": {
@@ -383,7 +364,7 @@
                       "elements": []
                     },
                     {
-                      "id": "sec00021",
+                      "id": "sec0001f",
                       "elType": "container",
                       "isInner": false,
                       "settings": {
@@ -408,7 +389,7 @@
                       },
                       "elements": [
                         {
-                          "id": "w0001d",
+                          "id": "w0001b",
                           "elType": "widget",
                           "widgetType": "heading",
                           "settings": {
@@ -419,7 +400,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w0001e",
+                          "id": "w0001c",
                           "elType": "widget",
                           "widgetType": "heading",
                           "settings": {
@@ -430,7 +411,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w0001f",
+                          "id": "w0001d",
                           "elType": "widget",
                           "widgetType": "text-editor",
                           "settings": {
@@ -440,7 +421,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w00020",
+                          "id": "w0001e",
                           "elType": "widget",
                           "widgetType": "button",
                           "settings": {
@@ -457,7 +438,7 @@
                   ]
                 },
                 {
-                  "id": "sec00029",
+                  "id": "sec00027",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -483,7 +464,7 @@
                   },
                   "elements": [
                     {
-                      "id": "w00023",
+                      "id": "w00021",
                       "elType": "widget",
                       "widgetType": "image",
                       "settings": {
@@ -498,7 +479,7 @@
                       "elements": []
                     },
                     {
-                      "id": "sec00028",
+                      "id": "sec00026",
                       "elType": "container",
                       "isInner": false,
                       "settings": {
@@ -523,7 +504,7 @@
                       },
                       "elements": [
                         {
-                          "id": "w00024",
+                          "id": "w00022",
                           "elType": "widget",
                           "widgetType": "heading",
                           "settings": {
@@ -534,7 +515,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w00025",
+                          "id": "w00023",
                           "elType": "widget",
                           "widgetType": "heading",
                           "settings": {
@@ -545,7 +526,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w00026",
+                          "id": "w00024",
                           "elType": "widget",
                           "widgetType": "text-editor",
                           "settings": {
@@ -555,7 +536,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w00027",
+                          "id": "w00025",
                           "elType": "widget",
                           "widgetType": "button",
                           "settings": {
@@ -572,7 +553,7 @@
                   ]
                 },
                 {
-                  "id": "sec00030",
+                  "id": "sec0002e",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -598,7 +579,7 @@
                   },
                   "elements": [
                     {
-                      "id": "w0002a",
+                      "id": "w00028",
                       "elType": "widget",
                       "widgetType": "image",
                       "settings": {
@@ -613,7 +594,7 @@
                       "elements": []
                     },
                     {
-                      "id": "sec0002f",
+                      "id": "sec0002d",
                       "elType": "container",
                       "isInner": false,
                       "settings": {
@@ -638,7 +619,7 @@
                       },
                       "elements": [
                         {
-                          "id": "w0002b",
+                          "id": "w00029",
                           "elType": "widget",
                           "widgetType": "heading",
                           "settings": {
@@ -649,7 +630,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w0002c",
+                          "id": "w0002a",
                           "elType": "widget",
                           "widgetType": "heading",
                           "settings": {
@@ -660,7 +641,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w0002d",
+                          "id": "w0002b",
                           "elType": "widget",
                           "widgetType": "text-editor",
                           "settings": {
@@ -670,7 +651,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w0002e",
+                          "id": "w0002c",
                           "elType": "widget",
                           "widgetType": "button",
                           "settings": {
@@ -687,7 +668,7 @@
                   ]
                 },
                 {
-                  "id": "sec00037",
+                  "id": "sec00035",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -713,7 +694,7 @@
                   },
                   "elements": [
                     {
-                      "id": "w00031",
+                      "id": "w0002f",
                       "elType": "widget",
                       "widgetType": "image",
                       "settings": {
@@ -728,7 +709,7 @@
                       "elements": []
                     },
                     {
-                      "id": "sec00036",
+                      "id": "sec00034",
                       "elType": "container",
                       "isInner": false,
                       "settings": {
@@ -753,7 +734,7 @@
                       },
                       "elements": [
                         {
-                          "id": "w00032",
+                          "id": "w00030",
                           "elType": "widget",
                           "widgetType": "heading",
                           "settings": {
@@ -764,7 +745,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w00033",
+                          "id": "w00031",
                           "elType": "widget",
                           "widgetType": "heading",
                           "settings": {
@@ -775,7 +756,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w00034",
+                          "id": "w00032",
                           "elType": "widget",
                           "widgetType": "text-editor",
                           "settings": {
@@ -785,7 +766,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w00035",
+                          "id": "w00033",
                           "elType": "widget",
                           "widgetType": "button",
                           "settings": {
@@ -802,7 +783,7 @@
                   ]
                 },
                 {
-                  "id": "sec0003e",
+                  "id": "sec0003c",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -828,7 +809,7 @@
                   },
                   "elements": [
                     {
-                      "id": "w00038",
+                      "id": "w00036",
                       "elType": "widget",
                       "widgetType": "image",
                       "settings": {
@@ -843,7 +824,7 @@
                       "elements": []
                     },
                     {
-                      "id": "sec0003d",
+                      "id": "sec0003b",
                       "elType": "container",
                       "isInner": false,
                       "settings": {
@@ -868,7 +849,7 @@
                       },
                       "elements": [
                         {
-                          "id": "w00039",
+                          "id": "w00037",
                           "elType": "widget",
                           "widgetType": "heading",
                           "settings": {
@@ -879,7 +860,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w0003a",
+                          "id": "w00038",
                           "elType": "widget",
                           "widgetType": "heading",
                           "settings": {
@@ -890,7 +871,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w0003b",
+                          "id": "w00039",
                           "elType": "widget",
                           "widgetType": "text-editor",
                           "settings": {
@@ -900,7 +881,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w0003c",
+                          "id": "w0003a",
                           "elType": "widget",
                           "widgetType": "button",
                           "settings": {
@@ -917,7 +898,7 @@
                   ]
                 },
                 {
-                  "id": "sec00045",
+                  "id": "sec00043",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -943,7 +924,7 @@
                   },
                   "elements": [
                     {
-                      "id": "w0003f",
+                      "id": "w0003d",
                       "elType": "widget",
                       "widgetType": "image",
                       "settings": {
@@ -958,7 +939,7 @@
                       "elements": []
                     },
                     {
-                      "id": "sec00044",
+                      "id": "sec00042",
                       "elType": "container",
                       "isInner": false,
                       "settings": {
@@ -983,7 +964,7 @@
                       },
                       "elements": [
                         {
-                          "id": "w00040",
+                          "id": "w0003e",
                           "elType": "widget",
                           "widgetType": "heading",
                           "settings": {
@@ -994,7 +975,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w00041",
+                          "id": "w0003f",
                           "elType": "widget",
                           "widgetType": "heading",
                           "settings": {
@@ -1005,7 +986,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w00042",
+                          "id": "w00040",
                           "elType": "widget",
                           "widgetType": "text-editor",
                           "settings": {
@@ -1015,7 +996,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w00043",
+                          "id": "w00041",
                           "elType": "widget",
                           "widgetType": "button",
                           "settings": {
@@ -1032,7 +1013,7 @@
                   ]
                 },
                 {
-                  "id": "sec0004c",
+                  "id": "sec0004a",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -1058,7 +1039,7 @@
                   },
                   "elements": [
                     {
-                      "id": "w00046",
+                      "id": "w00044",
                       "elType": "widget",
                       "widgetType": "image",
                       "settings": {
@@ -1073,7 +1054,7 @@
                       "elements": []
                     },
                     {
-                      "id": "sec0004b",
+                      "id": "sec00049",
                       "elType": "container",
                       "isInner": false,
                       "settings": {
@@ -1098,7 +1079,7 @@
                       },
                       "elements": [
                         {
-                          "id": "w00047",
+                          "id": "w00045",
                           "elType": "widget",
                           "widgetType": "heading",
                           "settings": {
@@ -1109,7 +1090,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w00048",
+                          "id": "w00046",
                           "elType": "widget",
                           "widgetType": "heading",
                           "settings": {
@@ -1120,7 +1101,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w00049",
+                          "id": "w00047",
                           "elType": "widget",
                           "widgetType": "text-editor",
                           "settings": {
@@ -1130,7 +1111,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w0004a",
+                          "id": "w00048",
                           "elType": "widget",
                           "widgetType": "button",
                           "settings": {
@@ -1153,7 +1134,7 @@
       ]
     },
     {
-      "id": "sec0000a",
+      "id": "sec00011",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -1170,7 +1151,7 @@
       },
       "elements": [
         {
-          "id": "sec00066",
+          "id": "sec00064",
           "elType": "container",
           "isInner": false,
           "settings": {
@@ -1196,7 +1177,7 @@
           },
           "elements": [
             {
-              "id": "w0004f",
+              "id": "w0004d",
               "elType": "widget",
               "widgetType": "heading",
               "settings": {
@@ -1207,7 +1188,7 @@
               "elements": []
             },
             {
-              "id": "w00050",
+              "id": "w0004e",
               "elType": "widget",
               "widgetType": "heading",
               "settings": {
@@ -1218,7 +1199,7 @@
               "elements": []
             },
             {
-              "id": "sec00065",
+              "id": "sec00063",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -1243,7 +1224,7 @@
               },
               "elements": [
                 {
-                  "id": "sec00055",
+                  "id": "sec00053",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -1269,7 +1250,7 @@
                   },
                   "elements": [
                     {
-                      "id": "w00051",
+                      "id": "w0004f",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -1280,7 +1261,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00052",
+                      "id": "w00050",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -1291,7 +1272,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00053",
+                      "id": "w00051",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -1301,7 +1282,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00054",
+                      "id": "w00052",
                       "elType": "widget",
                       "widgetType": "button",
                       "settings": {
@@ -1316,7 +1297,7 @@
                   ]
                 },
                 {
-                  "id": "sec0005a",
+                  "id": "sec00058",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -1342,7 +1323,7 @@
                   },
                   "elements": [
                     {
-                      "id": "w00056",
+                      "id": "w00054",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -1353,7 +1334,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00057",
+                      "id": "w00055",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -1364,7 +1345,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00058",
+                      "id": "w00056",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -1374,7 +1355,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00059",
+                      "id": "w00057",
                       "elType": "widget",
                       "widgetType": "button",
                       "settings": {
@@ -1389,7 +1370,7 @@
                   ]
                 },
                 {
-                  "id": "sec0005f",
+                  "id": "sec0005d",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -1415,7 +1396,7 @@
                   },
                   "elements": [
                     {
-                      "id": "w0005b",
+                      "id": "w00059",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -1426,7 +1407,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w0005c",
+                      "id": "w0005a",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -1437,7 +1418,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w0005d",
+                      "id": "w0005b",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -1447,7 +1428,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w0005e",
+                      "id": "w0005c",
                       "elType": "widget",
                       "widgetType": "button",
                       "settings": {
@@ -1462,7 +1443,7 @@
                   ]
                 },
                 {
-                  "id": "sec00064",
+                  "id": "sec00062",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -1488,7 +1469,7 @@
                   },
                   "elements": [
                     {
-                      "id": "w00060",
+                      "id": "w0005e",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -1499,7 +1480,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00061",
+                      "id": "w0005f",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -1510,7 +1491,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00062",
+                      "id": "w00060",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -1520,7 +1501,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00063",
+                      "id": "w00061",
                       "elType": "widget",
                       "widgetType": "button",
                       "settings": {
@@ -1541,7 +1522,171 @@
       ]
     },
     {
-      "id": "sec0000c",
+      "id": "sec0008e",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        },
+        "css_classes": "subpage-section mx-native",
+        "flex_gap": {
+          "unit": "px",
+          "size": 0,
+          "column": "0",
+          "row": "0",
+          "isLinked": true
+        },
+        "html_tag": "section"
+      },
+      "elements": [
+        {
+          "id": "w00086",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Compare ranges before you request a quote",
+            "header_size": "h2",
+            "_css_classes": ""
+          },
+          "elements": []
+        },
+        {
+          "id": "sec0008d",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "css_classes": "spec-group-grid mx-cols-2",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "sec00089",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "spec-group-card",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "w00087",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Use the catalogue title and item code together",
+                    "header_size": "h3",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00088",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Keep each product reference with the catalogue it came from. Send mixed-range enquiries as one list with the originating catalogue named for each line.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "sec0008c",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "spec-group-card",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "w0008a",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Keep copies tied to the edition",
+                    "header_size": "h3",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0008b",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Record the PDF title and the page or table you used. The number printed on a product page can differ from the PDF viewer’s page number, so include the item code as well as the page when asking about a variant.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec00013",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -1558,7 +1703,7 @@
       },
       "elements": [
         {
-          "id": "sec00087",
+          "id": "sec00085",
           "elType": "container",
           "isInner": false,
           "settings": {
@@ -1585,7 +1730,7 @@
           },
           "elements": [
             {
-              "id": "sec00086",
+              "id": "sec00084",
               "elType": "container",
               "isInner": false,
               "settings": {
@@ -1610,7 +1755,7 @@
               },
               "elements": [
                 {
-                  "id": "sec0007f",
+                  "id": "sec0007d",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -1635,33 +1780,33 @@
                   },
                   "elements": [
                     {
-                      "id": "w0007c",
+                      "id": "w0007a",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
-                        "title": "Feel free to send us a request",
+                        "title": "Multi-Range Enquiries",
                         "header_size": "span",
                         "_css_classes": "ref-kicker"
                       },
                       "elements": []
                     },
                     {
-                      "id": "w0007d",
+                      "id": "w0007b",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
-                        "title": "Have a question?\nWe're here to help.",
+                        "title": "Combine several ranges in one enquiry.",
                         "header_size": "h2",
                         "_css_classes": ""
                       },
                       "elements": []
                     },
                     {
-                      "id": "w0007e",
+                      "id": "w0007c",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
-                        "editor": "<p>Reach our team in Sialkot via WhatsApp, telephone, email, or our structured Contact &amp; Quotation page.</p>",
+                        "editor": "<p>List the catalogue name and reference for each item so we can identify overlapping codes and confirm configurations line by line.</p>",
                         "_css_classes": ""
                       },
                       "elements": []
@@ -1669,7 +1814,7 @@
                   ]
                 },
                 {
-                  "id": "sec00085",
+                  "id": "sec00083",
                   "elType": "container",
                   "isInner": false,
                   "settings": {
@@ -1694,7 +1839,7 @@
                   },
                   "elements": [
                     {
-                      "id": "w00080",
+                      "id": "w0007e",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -1705,7 +1850,7 @@
                       "elements": []
                     },
                     {
-                      "id": "w00081",
+                      "id": "w0007f",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -1715,7 +1860,7 @@
                       "elements": []
                     },
                     {
-                      "id": "sec00084",
+                      "id": "sec00082",
                       "elType": "container",
                       "isInner": false,
                       "settings": {
@@ -1740,7 +1885,7 @@
                       },
                       "elements": [
                         {
-                          "id": "w00068",
+                          "id": "w00066",
                           "elType": "widget",
                           "widgetType": "button",
                           "settings": {
@@ -1754,7 +1899,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w00082",
+                          "id": "w00080",
                           "elType": "widget",
                           "widgetType": "button",
                           "settings": {
@@ -1767,7 +1912,7 @@
                           "elements": []
                         },
                         {
-                          "id": "w00083",
+                          "id": "w00081",
                           "elType": "widget",
                           "widgetType": "button",
                           "settings": {
@@ -1782,170 +1927,6 @@
                       ]
                     }
                   ]
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sec00090",
-      "elType": "container",
-      "isInner": false,
-      "settings": {
-        "content_width": "full",
-        "flex_direction": "column",
-        "padding": {
-          "unit": "px",
-          "top": "0",
-          "right": "0",
-          "bottom": "0",
-          "left": "0",
-          "isLinked": true
-        },
-        "css_classes": "subpage-section mx-native",
-        "flex_gap": {
-          "unit": "px",
-          "size": 0,
-          "column": "0",
-          "row": "0",
-          "isLinked": true
-        },
-        "html_tag": "section"
-      },
-      "elements": [
-        {
-          "id": "w00088",
-          "elType": "widget",
-          "widgetType": "heading",
-          "settings": {
-            "title": "Compare ranges before you request a quote",
-            "header_size": "h2",
-            "_css_classes": ""
-          },
-          "elements": []
-        },
-        {
-          "id": "sec0008f",
-          "elType": "container",
-          "isInner": false,
-          "settings": {
-            "content_width": "full",
-            "flex_direction": "column",
-            "padding": {
-              "unit": "px",
-              "top": "0",
-              "right": "0",
-              "bottom": "0",
-              "left": "0",
-              "isLinked": true
-            },
-            "css_classes": "spec-group-grid mx-cols-2",
-            "flex_gap": {
-              "unit": "px",
-              "size": 0,
-              "column": "0",
-              "row": "0",
-              "isLinked": true
-            }
-          },
-          "elements": [
-            {
-              "id": "sec0008b",
-              "elType": "container",
-              "isInner": false,
-              "settings": {
-                "content_width": "full",
-                "flex_direction": "column",
-                "padding": {
-                  "unit": "px",
-                  "top": "0",
-                  "right": "0",
-                  "bottom": "0",
-                  "left": "0",
-                  "isLinked": true
-                },
-                "css_classes": "spec-group-card",
-                "flex_gap": {
-                  "unit": "px",
-                  "size": 0,
-                  "column": "0",
-                  "row": "0",
-                  "isLinked": true
-                },
-                "html_tag": "article"
-              },
-              "elements": [
-                {
-                  "id": "w00089",
-                  "elType": "widget",
-                  "widgetType": "heading",
-                  "settings": {
-                    "title": "Use the catalogue title and item code together",
-                    "header_size": "h3",
-                    "_css_classes": ""
-                  },
-                  "elements": []
-                },
-                {
-                  "id": "w0008a",
-                  "elType": "widget",
-                  "widgetType": "text-editor",
-                  "settings": {
-                    "editor": "<p>Keep each product reference with the catalogue it came from. Send mixed-range enquiries as one list with the originating catalogue named for each line.</p>",
-                    "_css_classes": ""
-                  },
-                  "elements": []
-                }
-              ]
-            },
-            {
-              "id": "sec0008e",
-              "elType": "container",
-              "isInner": false,
-              "settings": {
-                "content_width": "full",
-                "flex_direction": "column",
-                "padding": {
-                  "unit": "px",
-                  "top": "0",
-                  "right": "0",
-                  "bottom": "0",
-                  "left": "0",
-                  "isLinked": true
-                },
-                "css_classes": "spec-group-card",
-                "flex_gap": {
-                  "unit": "px",
-                  "size": 0,
-                  "column": "0",
-                  "row": "0",
-                  "isLinked": true
-                },
-                "html_tag": "article"
-              },
-              "elements": [
-                {
-                  "id": "w0008c",
-                  "elType": "widget",
-                  "widgetType": "heading",
-                  "settings": {
-                    "title": "Keep copies tied to the edition",
-                    "header_size": "h3",
-                    "_css_classes": ""
-                  },
-                  "elements": []
-                },
-                {
-                  "id": "w0008d",
-                  "elType": "widget",
-                  "widgetType": "text-editor",
-                  "settings": {
-                    "editor": "<p>Record the PDF title and the page or table you used. The number printed on a product page can differ from the PDF viewer’s page number, so include the item code as well as the page when asking about a variant.</p>",
-                    "_css_classes": ""
-                  },
-                  "elements": []
                 }
               ]
             }

@@ -1781,6 +1781,183 @@
       ]
     },
     {
+      "id": "sec000a1",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        },
+        "css_classes": "subpage-section mx-native",
+        "flex_gap": {
+          "unit": "px",
+          "size": 0,
+          "column": "0",
+          "row": "0",
+          "isLinked": true
+        },
+        "html_tag": "section"
+      },
+      "elements": [
+        {
+          "id": "w00098",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Start with the right catalogue",
+            "header_size": "h2",
+            "_css_classes": ""
+          },
+          "elements": []
+        },
+        {
+          "id": "sec000a0",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "css_classes": "spec-group-grid mx-cols-2",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "sec0009c",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "spec-group-card",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "w00099",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Find the instrument range",
+                    "header_size": "h3",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0009a",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Choose the specialty first, then open its range page to compare product families. Each of the seven range pages has a form that emails the PDF for that range.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0009b",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Browse the catalogues",
+                    "link": {
+                      "url": "/portfolio/"
+                    },
+                    "_css_classes": "mx-native-button mx-button-link"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "sec0009f",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "spec-group-card",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "w0009d",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Send us the references",
+                    "header_size": "h3",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0009e",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>For a written quote, send the catalogue title, page number and item code beside each quantity. Tell us which dimensions and configurations are essential and where the order will be delivered.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "sec00012",
       "elType": "container",
       "isInner": false,
@@ -2022,183 +2199,6 @@
                       ]
                     }
                   ]
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sec000a1",
-      "elType": "container",
-      "isInner": false,
-      "settings": {
-        "content_width": "full",
-        "flex_direction": "column",
-        "padding": {
-          "unit": "px",
-          "top": "0",
-          "right": "0",
-          "bottom": "0",
-          "left": "0",
-          "isLinked": true
-        },
-        "css_classes": "subpage-section mx-native",
-        "flex_gap": {
-          "unit": "px",
-          "size": 0,
-          "column": "0",
-          "row": "0",
-          "isLinked": true
-        },
-        "html_tag": "section"
-      },
-      "elements": [
-        {
-          "id": "w00098",
-          "elType": "widget",
-          "widgetType": "heading",
-          "settings": {
-            "title": "Start with the right catalogue",
-            "header_size": "h2",
-            "_css_classes": ""
-          },
-          "elements": []
-        },
-        {
-          "id": "sec000a0",
-          "elType": "container",
-          "isInner": false,
-          "settings": {
-            "content_width": "full",
-            "flex_direction": "column",
-            "padding": {
-              "unit": "px",
-              "top": "0",
-              "right": "0",
-              "bottom": "0",
-              "left": "0",
-              "isLinked": true
-            },
-            "css_classes": "spec-group-grid mx-cols-2",
-            "flex_gap": {
-              "unit": "px",
-              "size": 0,
-              "column": "0",
-              "row": "0",
-              "isLinked": true
-            }
-          },
-          "elements": [
-            {
-              "id": "sec0009c",
-              "elType": "container",
-              "isInner": false,
-              "settings": {
-                "content_width": "full",
-                "flex_direction": "column",
-                "padding": {
-                  "unit": "px",
-                  "top": "0",
-                  "right": "0",
-                  "bottom": "0",
-                  "left": "0",
-                  "isLinked": true
-                },
-                "css_classes": "spec-group-card",
-                "flex_gap": {
-                  "unit": "px",
-                  "size": 0,
-                  "column": "0",
-                  "row": "0",
-                  "isLinked": true
-                },
-                "html_tag": "article"
-              },
-              "elements": [
-                {
-                  "id": "w00099",
-                  "elType": "widget",
-                  "widgetType": "heading",
-                  "settings": {
-                    "title": "Find the instrument range",
-                    "header_size": "h3",
-                    "_css_classes": ""
-                  },
-                  "elements": []
-                },
-                {
-                  "id": "w0009a",
-                  "elType": "widget",
-                  "widgetType": "text-editor",
-                  "settings": {
-                    "editor": "<p>Choose the specialty first, then open its range page to compare product families. Each of the seven range pages has a form that emails the PDF for that range.</p>",
-                    "_css_classes": ""
-                  },
-                  "elements": []
-                },
-                {
-                  "id": "w0009b",
-                  "elType": "widget",
-                  "widgetType": "button",
-                  "settings": {
-                    "text": "Browse the catalogues",
-                    "link": {
-                      "url": "/portfolio/"
-                    },
-                    "_css_classes": "mx-native-button mx-button-link"
-                  },
-                  "elements": []
-                }
-              ]
-            },
-            {
-              "id": "sec0009f",
-              "elType": "container",
-              "isInner": false,
-              "settings": {
-                "content_width": "full",
-                "flex_direction": "column",
-                "padding": {
-                  "unit": "px",
-                  "top": "0",
-                  "right": "0",
-                  "bottom": "0",
-                  "left": "0",
-                  "isLinked": true
-                },
-                "css_classes": "spec-group-card",
-                "flex_gap": {
-                  "unit": "px",
-                  "size": 0,
-                  "column": "0",
-                  "row": "0",
-                  "isLinked": true
-                },
-                "html_tag": "article"
-              },
-              "elements": [
-                {
-                  "id": "w0009d",
-                  "elType": "widget",
-                  "widgetType": "heading",
-                  "settings": {
-                    "title": "Send us the references",
-                    "header_size": "h3",
-                    "_css_classes": ""
-                  },
-                  "elements": []
-                },
-                {
-                  "id": "w0009e",
-                  "elType": "widget",
-                  "widgetType": "text-editor",
-                  "settings": {
-                    "editor": "<p>For a written quote, send the catalogue title, page number and item code beside each quantity. Tell us which dimensions and configurations are essential and where the order will be delivered.</p>",
-                    "_css_classes": ""
-                  },
-                  "elements": []
                 }
               ]
             }

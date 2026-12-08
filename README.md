@@ -1,6 +1,6 @@
 # Medexos Surgical WordPress release
 
-Medexos 2.0.7 ships a WordPress theme and one regular Core plugin with a dashboard demo importer. It includes the approved Medexos designs, 29 Elementor pages, reusable blocks, shared layouts, catalogue email delivery, contact and quotation forms, optional Rank Math integration and the existing-site updater.
+Medexos 2.0.8 ships a WordPress theme and one regular Core plugin with a dashboard demo importer. It includes the approved Medexos designs, 29 Elementor pages, reusable blocks, shared layouts, catalogue email delivery, contact and quotation forms, optional Rank Math integration and the existing-site updater.
 
 ## Install on staging
 

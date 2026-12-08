@@ -87,7 +87,7 @@
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
-                    "title": "Contact.",
+                    "title": "Contact Medexos",
                     "header_size": "h1",
                     "_css_classes": ""
                   },
@@ -469,7 +469,7 @@
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
-                    "editor": "<p>Conceptual architectural visual for Medexos — not an actual photograph of the premises.</p>",
+                    "editor": "<p>Illustration of a facility concept for Medexos.</p>",
                     "_css_classes": "mx-contact-media-caption"
                   },
                   "elements": []
@@ -859,7 +859,7 @@
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
-                        "editor": "<p>Visual placeholder only: the Medexos pin shown near Kotli Loharan is unverified and must not be used for directions. A directions link will only be enabled once exact premises coordinates are confirmed.</p>",
+                        "editor": "<p>Illustrative map of Kotli Loharan. The marker is unverified. Contact Medexos for directions.</p>",
                         "_css_classes": "mx-contact-media-caption"
                       },
                       "elements": []

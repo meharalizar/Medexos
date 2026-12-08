@@ -37,12 +37,14 @@ if (!is_array($mx_credential_items) || !$mx_credential_items) {
 				$mx_approved_rel   = $mx_approved_file !== '' ? 'assets/approved-credential-marks/' . $mx_approved_file : '';
 				$mx_default_rel    = $mx_default_file !== '' ? 'assets/credential-marks/' . $mx_default_file : '';
 				$mx_img_url        = '';
+				$mx_img_alt        = $mx_credential['label'];
 				$mx_is_official_ce = !empty($mx_credential['official_ce']);
 
 				if ($mx_approved_rel !== '' && is_file(get_template_directory() . '/' . $mx_approved_rel)) {
 					$mx_img_url = get_template_directory_uri() . '/' . $mx_approved_rel;
 				} elseif ($mx_default_rel !== '' && is_file(get_template_directory() . '/' . $mx_default_rel)) {
 					$mx_img_url = get_template_directory_uri() . '/' . $mx_default_rel;
+					$mx_img_alt = $mx_credential['default_alt'] ?? $mx_img_alt;
 				}
 				?>
 				<li class="mx-credentials__card">
@@ -50,7 +52,7 @@ if (!is_array($mx_credential_items) || !$mx_credential_items) {
 						<div class="mx-credentials__logo-stage">
 							<img
 								src="<?php echo esc_url($mx_img_url); ?>"
-								alt="<?php echo esc_attr($mx_credential['label']); ?>"
+								alt="<?php echo esc_attr($mx_img_alt); ?>"
 								class="<?php echo $mx_is_official_ce ? 'mx-credentials__img mx-credentials__img--ce' : 'mx-credentials__img'; ?>"
 								loading="lazy"
 								decoding="async"

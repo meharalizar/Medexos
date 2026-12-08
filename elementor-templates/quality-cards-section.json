@@ -173,7 +173,8 @@
                   "widgetType": "image",
                   "settings": {
                     "image": {
-                      "url": "/wp-content/themes/medexos-surgical/assets/credential-marks/placeholder-logo.svg",
+                      "url": "/wp-content/themes/medexos-surgical/assets/credential-marks/quality-management.svg",
+                      "alt": "Illustration of a quality management checklist",
                       "id": ""
                     },
                     "image_size": "full",
@@ -298,7 +299,8 @@
                   "widgetType": "image",
                   "settings": {
                     "image": {
-                      "url": "/wp-content/themes/medexos-surgical/assets/credential-marks/placeholder-logo.svg",
+                      "url": "/wp-content/themes/medexos-surgical/assets/credential-marks/device-documentation.svg",
+                      "alt": "Illustration of medical device documentation",
                       "id": ""
                     },
                     "image_size": "full",
@@ -798,7 +800,8 @@
                   "widgetType": "image",
                   "settings": {
                     "image": {
-                      "url": "/wp-content/themes/medexos-surgical/assets/credential-marks/placeholder-logo.svg",
+                      "url": "/wp-content/themes/medexos-surgical/assets/credential-marks/manufacturing-records.svg",
+                      "alt": "Illustration of manufacturing records",
                       "id": ""
                     },
                     "image_size": "full",
