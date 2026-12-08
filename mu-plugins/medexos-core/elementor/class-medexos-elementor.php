@@ -18,6 +18,9 @@ class Medexos_Core_Elementor {
 	public static function init() {
 		add_action('elementor/elements/categories_registered', array(__CLASS__, 'register_category'));
 		add_action('elementor/widgets/register', array(__CLASS__, 'register_widgets'));
+		add_action('wp_enqueue_scripts', function () {
+			wp_register_script('medexos-catalogue-viewer', MEDEXOS_MU_CORE_URL . '/assets/catalogue-viewer.js', array(), MEDEXOS_MU_CORE_VERSION, true);
+		});
 	}
 
 	/**
@@ -49,6 +52,7 @@ class Medexos_Core_Elementor {
 			'widget-catalogue-grid.php'         => 'Medexos_Widget_Catalogue_Grid',
 			'widget-catalogue-detail.php'       => 'Medexos_Widget_Catalogue_Detail',
 			'widget-request-catalogue-form.php' => 'Medexos_Widget_Request_Catalogue_Form',
+			'widget-catalogue-viewer.php'       => 'Medexos_Widget_Catalogue_Viewer',
 			'widget-enquiry-form.php'           => 'Medexos_Widget_Enquiry_Form',
 			'widget-contact-details.php'        => 'Medexos_Widget_Contact_Details',
 			'widget-feature-cards.php'          => 'Medexos_Widget_Feature_Cards',

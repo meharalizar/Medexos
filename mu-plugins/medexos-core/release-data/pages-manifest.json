@@ -1,5 +1,5 @@
 {
-  "version": "2.0.6",
+  "version": "2.0.7",
   "generated_at": "2026-11-30T10:00:00Z",
   "pages": [
     {
@@ -7,6 +7,7 @@
       "title": "Home",
       "status": "publish",
       "is_catalogue": false,
+      "is_viewer": false,
       "is_guide": false,
       "rank_math": {
         "title": "Surgical Instruments Supplier & Manufacturer | Medexos",
@@ -2225,6 +2226,7 @@
       "title": "About Medexos",
       "status": "publish",
       "is_catalogue": false,
+      "is_viewer": false,
       "is_guide": false,
       "rank_math": {
         "title": "About Medexos Surgical Enterprises | Sialkot Manufacturer",
@@ -3384,6 +3386,7 @@
       "title": "For Professionals",
       "status": "publish",
       "is_catalogue": false,
+      "is_viewer": false,
       "is_guide": false,
       "rank_math": {
         "title": "Surgical Instruments for Healthcare Professionals | Medexos",
@@ -4913,6 +4916,7 @@
       "title": "For B2B / Sales",
       "status": "publish",
       "is_catalogue": false,
+      "is_viewer": false,
       "is_guide": false,
       "rank_math": {
         "title": "B2B Surgical Instruments Wholesale & OEM Supply | Medexos",
@@ -6223,6 +6227,7 @@
       "title": "B2B Partnerships",
       "status": "publish",
       "is_catalogue": false,
+      "is_viewer": false,
       "is_guide": false,
       "rank_math": {
         "title": "Surgical Instrument Distributor Partnerships | Medexos",
@@ -8168,6 +8173,7 @@
       "title": "Quality",
       "status": "publish",
       "is_catalogue": false,
+      "is_viewer": false,
       "is_guide": false,
       "rank_math": {
         "title": "Surgical Instrument Quality & Documentation | Medexos",
@@ -9935,6 +9941,7 @@
       "title": "Product Portfolio / Catalogues",
       "status": "publish",
       "is_catalogue": false,
+      "is_viewer": false,
       "is_guide": false,
       "rank_math": {
         "title": "Surgical Instrument Catalogues & Downloads | Medexos",
@@ -11900,6 +11907,7 @@
       "title": "Contact",
       "status": "publish",
       "is_catalogue": false,
+      "is_viewer": false,
       "is_guide": false,
       "rank_math": {
         "title": "Contact Medexos Surgical Enterprises | Request Quote",
@@ -13378,6 +13386,7 @@
       "title": "Legal Notice",
       "status": "publish",
       "is_catalogue": false,
+      "is_viewer": false,
       "is_guide": false,
       "rank_math": {
         "title": "Legal Notice | Medexos Surgical Enterprises",
@@ -13540,6 +13549,7 @@
       "title": "Privacy Policy",
       "status": "publish",
       "is_catalogue": false,
+      "is_viewer": false,
       "is_guide": false,
       "rank_math": {
         "title": "Privacy Policy | Medexos Surgical Enterprises",
@@ -13723,6 +13733,7 @@
       "title": "Terms and Conditions",
       "status": "publish",
       "is_catalogue": false,
+      "is_viewer": false,
       "is_guide": false,
       "rank_math": {
         "title": "Terms and Conditions | Medexos Surgical Enterprises",
@@ -13906,6 +13917,7 @@
       "title": "Orthopedic Spinal Instruments",
       "status": "publish",
       "is_catalogue": true,
+      "is_viewer": false,
       "is_guide": false,
       "rank_math": {
         "title": "Orthopedic Spinal Instruments Supplier & Catalogue | Medexos",
@@ -15442,6 +15454,7 @@
       "title": "Ophthalmic Instruments",
       "status": "publish",
       "is_catalogue": true,
+      "is_viewer": false,
       "is_guide": false,
       "rank_math": {
         "title": "Titanium Ophthalmic Instruments Wholesale & Catalogue | Medexos",
@@ -16965,6 +16978,7 @@
       "title": "Laryngoscopes",
       "status": "publish",
       "is_catalogue": true,
+      "is_viewer": false,
       "is_guide": false,
       "rank_math": {
         "title": "Fiber Optic Laryngoscopes Supplier & Bulk Catalogue | Medexos",
@@ -18488,6 +18502,7 @@
       "title": "Liposuction Cannulas & Accessories",
       "status": "publish",
       "is_catalogue": true,
+      "is_viewer": false,
       "is_guide": false,
       "rank_math": {
         "title": "Liposuction Cannulas Wholesale Supplier & Catalogue | Medexos",
@@ -20011,6 +20026,7 @@
       "title": "Plastic Surgery Instruments",
       "status": "publish",
       "is_catalogue": true,
+      "is_viewer": false,
       "is_guide": false,
       "rank_math": {
         "title": "Plastic Surgery Instruments Supplier & Catalogue | Medexos",
@@ -21534,6 +21550,7 @@
       "title": "Retractor Systems",
       "status": "publish",
       "is_catalogue": true,
+      "is_viewer": false,
       "is_guide": false,
       "rank_math": {
         "title": "Surgical Retractor Systems Supplier & Catalogue | Medexos",
@@ -23057,6 +23074,7 @@
       "title": "Veterinary Orthopedic Implants",
       "status": "publish",
       "is_catalogue": true,
+      "is_viewer": false,
       "is_guide": false,
       "rank_math": {
         "title": "Veterinary Orthopedic Implants Wholesale & Catalogue | Medexos",
@@ -24576,10 +24594,473 @@
       ]
     },
     {
+      "slug": "orthopedic-spinal-instruments-catalogue-viewer",
+      "title": "Orthopedic Spinal Instruments Catalogue Viewer",
+      "status": "publish",
+      "is_catalogue": false,
+      "is_viewer": true,
+      "is_guide": false,
+      "content_html": "<p>View the Orthopedic Spinal Instruments catalogue from Medexos Surgical Enterprises.</p>",
+      "elementor_data": [
+        {
+          "id": "sec00004",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "css_classes": "subpage-section mx-native",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "w00001",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Orthopedic Spinal Instruments Catalogue",
+                "header_size": "h1",
+                "_css_classes": ""
+              },
+              "elements": []
+            },
+            {
+              "id": "w00002",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Use the viewer below or open the PDF directly.</p>",
+                "_css_classes": ""
+              },
+              "elements": []
+            },
+            {
+              "id": "w00003",
+              "elType": "widget",
+              "widgetType": "medexos-catalogue-viewer",
+              "settings": {},
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ophthalmic-instruments-catalogue-viewer",
+      "title": "Ophthalmic Instruments Catalogue Viewer",
+      "status": "publish",
+      "is_catalogue": false,
+      "is_viewer": true,
+      "is_guide": false,
+      "content_html": "<p>View the Ophthalmic Instruments catalogue from Medexos Surgical Enterprises.</p>",
+      "elementor_data": [
+        {
+          "id": "sec00004",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "css_classes": "subpage-section mx-native",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "w00001",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Ophthalmic Instruments Catalogue",
+                "header_size": "h1",
+                "_css_classes": ""
+              },
+              "elements": []
+            },
+            {
+              "id": "w00002",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Use the viewer below or open the PDF directly.</p>",
+                "_css_classes": ""
+              },
+              "elements": []
+            },
+            {
+              "id": "w00003",
+              "elType": "widget",
+              "widgetType": "medexos-catalogue-viewer",
+              "settings": {},
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "laryngoscopes-catalogue-viewer",
+      "title": "Laryngoscopes Catalogue Viewer",
+      "status": "publish",
+      "is_catalogue": false,
+      "is_viewer": true,
+      "is_guide": false,
+      "content_html": "<p>View the Laryngoscopes catalogue from Medexos Surgical Enterprises.</p>",
+      "elementor_data": [
+        {
+          "id": "sec00004",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "css_classes": "subpage-section mx-native",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "w00001",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Laryngoscopes Catalogue",
+                "header_size": "h1",
+                "_css_classes": ""
+              },
+              "elements": []
+            },
+            {
+              "id": "w00002",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Use the viewer below or open the PDF directly.</p>",
+                "_css_classes": ""
+              },
+              "elements": []
+            },
+            {
+              "id": "w00003",
+              "elType": "widget",
+              "widgetType": "medexos-catalogue-viewer",
+              "settings": {},
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "liposuction-cannulas-accessories-catalogue-viewer",
+      "title": "Liposuction Cannulas & Accessories Catalogue Viewer",
+      "status": "publish",
+      "is_catalogue": false,
+      "is_viewer": true,
+      "is_guide": false,
+      "content_html": "<p>View the Liposuction Cannulas &amp; Accessories catalogue from Medexos Surgical Enterprises.</p>",
+      "elementor_data": [
+        {
+          "id": "sec00004",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "css_classes": "subpage-section mx-native",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "w00001",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Liposuction Cannulas & Accessories Catalogue",
+                "header_size": "h1",
+                "_css_classes": ""
+              },
+              "elements": []
+            },
+            {
+              "id": "w00002",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Use the viewer below or open the PDF directly.</p>",
+                "_css_classes": ""
+              },
+              "elements": []
+            },
+            {
+              "id": "w00003",
+              "elType": "widget",
+              "widgetType": "medexos-catalogue-viewer",
+              "settings": {},
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "plastic-surgery-instruments-catalogue-viewer",
+      "title": "Plastic Surgery Instruments Catalogue Viewer",
+      "status": "publish",
+      "is_catalogue": false,
+      "is_viewer": true,
+      "is_guide": false,
+      "content_html": "<p>View the Plastic Surgery Instruments catalogue from Medexos Surgical Enterprises.</p>",
+      "elementor_data": [
+        {
+          "id": "sec00004",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "css_classes": "subpage-section mx-native",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "w00001",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Plastic Surgery Instruments Catalogue",
+                "header_size": "h1",
+                "_css_classes": ""
+              },
+              "elements": []
+            },
+            {
+              "id": "w00002",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Use the viewer below or open the PDF directly.</p>",
+                "_css_classes": ""
+              },
+              "elements": []
+            },
+            {
+              "id": "w00003",
+              "elType": "widget",
+              "widgetType": "medexos-catalogue-viewer",
+              "settings": {},
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "retractor-systems-catalogue-viewer",
+      "title": "Retractor Systems Catalogue Viewer",
+      "status": "publish",
+      "is_catalogue": false,
+      "is_viewer": true,
+      "is_guide": false,
+      "content_html": "<p>View the Retractor Systems catalogue from Medexos Surgical Enterprises.</p>",
+      "elementor_data": [
+        {
+          "id": "sec00004",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "css_classes": "subpage-section mx-native",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "w00001",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Retractor Systems Catalogue",
+                "header_size": "h1",
+                "_css_classes": ""
+              },
+              "elements": []
+            },
+            {
+              "id": "w00002",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Use the viewer below or open the PDF directly.</p>",
+                "_css_classes": ""
+              },
+              "elements": []
+            },
+            {
+              "id": "w00003",
+              "elType": "widget",
+              "widgetType": "medexos-catalogue-viewer",
+              "settings": {},
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "veterinary-orthopedic-implants-catalogue-viewer",
+      "title": "Veterinary Orthopedic Implants Catalogue Viewer",
+      "status": "publish",
+      "is_catalogue": false,
+      "is_viewer": true,
+      "is_guide": false,
+      "content_html": "<p>View the Veterinary Orthopedic Implants catalogue from Medexos Surgical Enterprises.</p>",
+      "elementor_data": [
+        {
+          "id": "sec00004",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "css_classes": "subpage-section mx-native",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "w00001",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Veterinary Orthopedic Implants Catalogue",
+                "header_size": "h1",
+                "_css_classes": ""
+              },
+              "elements": []
+            },
+            {
+              "id": "w00002",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Use the viewer below or open the PDF directly.</p>",
+                "_css_classes": ""
+              },
+              "elements": []
+            },
+            {
+              "id": "w00003",
+              "elType": "widget",
+              "widgetType": "medexos-catalogue-viewer",
+              "settings": {},
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
       "slug": "surgical-instrument-buying-guide",
       "title": "Surgical Instrument Buying Guide",
       "status": "publish",
       "is_catalogue": false,
+      "is_viewer": false,
       "is_guide": true,
       "rank_math": {
         "title": "Surgical Instrument Buying Guide | Medexos Surgical",
@@ -26147,6 +26628,7 @@
       "title": "Orthopedic Spinal & Retractor Buying Guide",
       "status": "publish",
       "is_catalogue": false,
+      "is_viewer": false,
       "is_guide": true,
       "rank_math": {
         "title": "Orthopedic Spinal & Retractor Buying Guide | Medexos",
@@ -27654,6 +28136,7 @@
       "title": "Surgical Instrument Documentation Guide",
       "status": "publish",
       "is_catalogue": false,
+      "is_viewer": false,
       "is_guide": true,
       "rank_math": {
         "title": "Surgical Instrument Documentation Guide | Medexos",
@@ -29148,6 +29631,7 @@
       "title": "Surgical Instrument Distributor Guide",
       "status": "publish",
       "is_catalogue": false,
+      "is_viewer": false,
       "is_guide": true,
       "rank_math": {
         "title": "Surgical Instrument Distributor Guide | Medexos",

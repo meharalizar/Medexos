@@ -43,6 +43,7 @@ const CUSTOM_WIDGET_FILES = [
 	'widget-request-catalogue-form.php',
 	'widget-contact-details.php',
 	'widget-enquiry-form.php',
+	'widget-catalogue-viewer.php',
 	'widget-feature-cards.php',
 	'widget-image-content.php',
 	'widget-procurement-steps.php',
@@ -150,7 +151,7 @@ async function verify() {
 		}
 	}
 
-	// Verify WXR XML parses cleanly with Python ElementTree and contains all 22 pages + 9 blocks + 3 shared layouts
+	// Verify WXR XML parses cleanly with Python ElementTree and contains all 29 pages + 9 blocks + 3 shared layouts
 	const wxrCheck = execFileSync(
 		'python3',
 		[
@@ -181,11 +182,11 @@ for it in items:
         blocks.append(slug)
     elif pt == 'medexos_layout':
         layouts.append(slug)
-assert len(pages) == 22, f'Expected 22 pages in WXR, got {len(pages)}'
+assert len(pages) == 29, f'Expected 29 pages in WXR, got {len(pages)}'
 assert len(blocks) == 9, f'Expected 9 reusable blocks in WXR, got {len(blocks)}'
 assert len(layouts) == 3, f'Expected 3 shared layouts in WXR, got {len(layouts)}'
 drafts = sorted(s for s, st in pages if st == 'draft')
-assert drafts == [], f'Expected all 22 staging pages published, got drafts: {drafts}'
+assert drafts == [], f'Expected all 29 staging pages published, got drafts: {drafts}'
 published_slugs = {s for s, st in pages if st == 'publish'}
 for req_legal in ('legal-notice', 'privacy-policy', 'terms-and-conditions'):
     assert req_legal in published_slugs, f'Expected {req_legal} published in staging WXR'
@@ -196,12 +197,25 @@ print(json.dumps({'pages': len(pages), 'blocks': len(blocks), 'layouts': len(lay
 	);
 	JSON.parse(wxrCheck.trim());
 
-	// Verify pages-manifest.json matches all 22 pages + 9 blocks + 2 layouts
+	// Verify pages-manifest.json matches all 29 pages + 9 blocks + 2 layouts
 	const manifest = JSON.parse(
 		await fs.readFile(path.join(rootDir, 'mu-plugins', 'medexos-core', 'release-data', 'pages-manifest.json'), 'utf-8')
 	);
-	if (manifest.pages.length !== 22 || manifest.reusable_blocks.length !== 9 || manifest.shared_layouts.length !== 3) {
+	if (manifest.pages.length !== 29 || manifest.reusable_blocks.length !== 9 || manifest.shared_layouts.length !== 3) {
 		throw new Error('pages-manifest.json count mismatch');
+	}
+
+	for (const catalogue of CATALOGUES) {
+		const slug = `${catalogue.slug}-catalogue-viewer`;
+		const page = manifest.pages.find((entry) => entry.slug === slug && entry.is_viewer);
+		if (!page?.elementor_data.some((section) => section.elements.some((widget) => widget.widgetType === 'medexos-catalogue-viewer'))) {
+			throw new Error(`Missing dedicated Elementor viewer for ${catalogue.slug}`);
+		}
+		const filename = new URL(catalogue.pdfUrl).pathname.split('/').pop();
+		const pdf = await fs.readFile(path.join(rootDir, 'mu-plugins/medexos-core/assets/pdf', filename));
+		if (pdf.subarray(0, 5).toString() !== '%PDF-') {
+			throw new Error(`Invalid catalogue PDF header: ${filename}`);
+		}
 	}
 
 	for (const [slug, [title, cards]] of Object.entries(PROCUREMENT_CONTENT)) {
@@ -408,7 +422,7 @@ assert files_at('reusable-blocks') == packaged('dist/medexos-reusable-blocks.zip
 	}
 
 	console.log(
-		`Verified ${REQUIRED_FILES.length} release artifacts, WXR import (22 pages + 9 reusable blocks + 3 shared layouts), 11 custom Elementor widgets, ${allRoutes.length} preview routes (${Object.keys(PAGES).length} site + ${Object.keys(CATALOGUE_PAGES).length} commercial catalogues + ${Object.keys(GUIDE_PAGES).length} guides), ${internalLinkChecks} internal links, and ${assetChecks} assets.`
+		`Verified ${REQUIRED_FILES.length} release artifacts, WXR import (29 pages + 9 reusable blocks + 3 shared layouts), 12 custom Elementor widgets, ${allRoutes.length} preview routes (${Object.keys(PAGES).length} site + ${Object.keys(CATALOGUE_PAGES).length} commercial catalogues + ${Object.keys(GUIDE_PAGES).length} guides), ${internalLinkChecks} internal links, and ${assetChecks} assets.`
 	);
 }
 

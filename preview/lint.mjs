@@ -18,6 +18,7 @@ const JS_FILES = [
 	'preview/lint.mjs',
 	'preview/build-release.mjs',
 	'plugin/medexos-core/demo-import.js',
+	'mu-plugins/medexos-core/assets/catalogue-viewer.js',
 ];
 
 const ALLOWED_WIDGETS = new Set([

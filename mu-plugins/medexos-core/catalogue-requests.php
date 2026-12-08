@@ -177,7 +177,7 @@ function medexos_core_mail_from_name($name) {
  * @return string
  */
 function medexos_core_render_catalogue_shortcode($atts) {
-	$a   = shortcode_atts(array('id' => '', 'layout' => 'full', 'submit_label' => ''), $atts);
+	$a   = shortcode_atts(array('id' => '', 'layout' => 'full', 'submit_label' => '', 'form_heading' => '', 'form_intro' => ''), $atts);
 	$all = medexos_catalogues();
 	$id  = sanitize_key((string) $a['id']);
 
@@ -226,12 +226,12 @@ function medexos_core_render_catalogue_shortcode($atts) {
 		</div>
 
 		<div>
-			<h2><?php esc_html_e('Request the catalogue PDF', 'medexos'); ?></h2>
-			<p><?php esc_html_e('Submit your details below and we will email the approved PDF download link for this catalogue automatically.', 'medexos'); ?></p>
+			<h2><?php echo esc_html($a['form_heading'] ?: __('Request the catalogue PDF', 'medexos')); ?></h2>
+			<p><?php echo esc_html($a['form_intro'] ?: __('Submit your details and we will email a link to this catalogue’s viewer.', 'medexos')); ?></p>
 
 			<?php if ($state === 'sent') : ?>
 				<p class="notice notice-ok" role="status">
-					<?php esc_html_e('Thank you. Your catalogue request was submitted and the approved PDF link has been emailed to you. Please check your inbox and spam folder.', 'medexos'); ?>
+					<?php esc_html_e('Thank you. Your catalogue request was submitted and the catalogue viewer link has been emailed to you. Please check your inbox and spam folder.', 'medexos'); ?>
 				</p>
 			<?php elseif ($state === 'rate_limited') : ?>
 				<p class="notice notice-err" role="alert">
@@ -347,13 +347,14 @@ function medexos_core_handle_catalogue_request() {
 	}
 	set_transient($rl_key, 1, 60);
 
-	// Server-side approved PDF lookup only.
-	$pdf_url   = medexos_core_get_approved_pdf_url($id);
+	// Resolve both destinations from the approved catalogue key.
+	$viewer_url = medexos_core_catalogue_viewer_url($id);
+	$pdf_url    = medexos_core_get_approved_pdf_url($id);
 	$recipient = medexos_core_get_recipient_email();
 
-	if ($pdf_url === '' || !is_email($recipient)) {
+	if ($viewer_url === '' || $pdf_url === '' || !is_email($recipient)) {
 		delete_transient($rl_key);
-		medexos_core_log_mail_failure('catalogue_' . $id, array('Missing approved PDF URL or valid recipient email.'));
+		medexos_core_log_mail_failure('catalogue_' . $id, array('Missing public viewer page, approved PDF URL or valid recipient email.'));
 		$redirect_with('mail_error');
 	}
 
@@ -372,26 +373,15 @@ function medexos_core_handle_catalogue_request() {
 	$clean_title = medexos_core_clean_header_value($item['title']);
 	$clean_email = medexos_core_clean_header_value($email);
 
-	// 1. Send the approved link as an HTML anchor, without a PDF attachment.
-	$requester_subject = 'Your Medexos Surgical Catalogue: ' . $clean_title;
-	$requester_body    = sprintf(
-		'<p>Hello %1$s,</p><p>Thank you for requesting the %2$s catalogue from %3$s.</p>'
-		. '<p><a href="%4$s">Download the %2$s catalogue (PDF)</a></p>'
-		. '<p>Catalogue Reference Series: %5$s</p>'
-		. '<p>For a written quotation, bulk pricing, or product documentation, reply to this email or message us on WhatsApp at %6$s.</p>'
-		. '<p>Best regards,<br>%3$s<br>%7$s, %8$s – %9$s, %10$s<br>%11$s</p>',
-		esc_html($name),
-		esc_html($item['title']),
-		esc_html($profile['name']),
-		esc_url($pdf_url),
-		esc_html($item['code_series']),
-		esc_html($profile['phone']),
-		esc_html($profile['address_line']),
-		esc_html($profile['city']),
-		esc_html($profile['postal_code']),
-		esc_html($profile['country']),
-		esc_html($profile['url'])
-	);
+	// Administrator wording is plain text. The only hyperlink is generated here.
+	$requester_subject = medexos_core_clean_header_value(get_option('medexos_catalogue_subject') ?: __('Your Medexos Surgical Catalogue', 'medexos')) . ': ' . $clean_title;
+	$intro = get_option('medexos_catalogue_intro') ?: __('Thank you for requesting a Medexos catalogue. Use the link below to view the catalogue and open its PDF.', 'medexos');
+	$link_label = get_option('medexos_catalogue_link_label') ?: __('Open catalogue viewer', 'medexos');
+	$requester_body = '<p>' . sprintf(esc_html__('Hello %s,', 'medexos'), esc_html($name)) . '</p>'
+		. '<p>' . nl2br(esc_html($intro)) . '</p>'
+		. '<p><a href="' . esc_url($viewer_url) . '">' . esc_html($link_label . ' — ' . $item['title']) . '</a></p>'
+		. '<p>' . esc_html__('For pricing or product documentation, reply to this email.', 'medexos') . '</p>';
+
 	$requester_headers = array(
 		'Content-Type: text/html; charset=UTF-8',
 		'Reply-To: ' . medexos_core_clean_header_value($profile['name'] . ' <' . $recipient . '>'),
@@ -401,10 +391,10 @@ function medexos_core_handle_catalogue_request() {
 	// 2. Send separate enquiry notification to Medexos inbox.
 	$admin_subject = 'Catalogue Request [' . $id . ']: ' . $clean_title;
 	$admin_body    = sprintf(
-		"New Medexos catalogue request received:\n\nCatalogue: %s (%s)\nApproved PDF Sent: %s\n\nName: %s\nEmail: %s\nCompany: %s\nCountry: %s\n\nMessage:\n%s\n",
+		"New Medexos catalogue request received:\n\nCatalogue: %s (%s)\nCatalogue Viewer Sent: %s\n\nName: %s\nEmail: %s\nCompany: %s\nCountry: %s\n\nMessage:\n%s\n",
 		$item['title'],
 		$id,
-		$pdf_url,
+		$viewer_url,
 		$name,
 		$email,
 		$company !== '' ? $company : '(not provided)',
@@ -712,11 +702,15 @@ function medexos_core_render_admin_screen() {
 		if (is_email($email)) {
 			update_option('medexos_recipient', $email);
 		}
+		foreach (array('subject', 'intro', 'link_label') as $field) {
+			$value = wp_unslash($_POST['catalogue_copy'][$field] ?? '');
+			update_option('medexos_catalogue_' . $field, $field === 'intro' ? sanitize_textarea_field($value) : sanitize_text_field($value));
+		}
 		foreach ($catalogues as $slug => $item) {
 			$raw_url = trim((string) wp_unslash($_POST['url'][$slug] ?? ''));
 			if ($raw_url === '') {
 				delete_option('medexos_pdf_' . $slug);
-			} elseif (wp_http_validate_url($raw_url)) {
+			} elseif (filter_var($raw_url, FILTER_VALIDATE_URL) && in_array(wp_parse_url($raw_url, PHP_URL_SCHEME), array('https', 'http'), true) && !wp_parse_url($raw_url, PHP_URL_USER)) {
 				update_option('medexos_pdf_' . $slug, esc_url_raw($raw_url));
 			}
 		}
@@ -772,7 +766,7 @@ function medexos_core_render_admin_screen() {
 
 		<hr>
 		<h2><?php esc_html_e('2. Server-Side Approved PDF URLs & Enquiry Recipient', 'medexos'); ?></h2>
-		<p><?php esc_html_e('Catalogue requests resolve the PDF link exclusively on the server using the page catalogue slug. Browser-supplied URLs are never accepted. Leave a URL field blank to use the built-in approved Medexos PDF URL shown below.', 'medexos'); ?></p>
+		<p><?php esc_html_e('Catalogue requests resolve the catalogue viewer link exclusively on the server using the page catalogue slug. Browser-supplied URLs are never accepted. Leave a URL field blank to use the built-in approved Medexos PDF URL shown below.', 'medexos'); ?></p>
 		<form method="post">
 			<?php wp_nonce_field('medexos_save_catalogue_settings'); ?>
 			<table class="form-table" role="presentation">
@@ -780,13 +774,19 @@ function medexos_core_render_admin_screen() {
 					<th scope="row"><label for="medexos_recipient"><?php esc_html_e('Enquiry Recipient Email', 'medexos'); ?></label></th>
 					<td><input id="medexos_recipient" class="regular-text" type="email" name="recipient" required value="<?php echo esc_attr(medexos_core_get_recipient_email()); ?>"></td>
 				</tr>
+				<?php foreach (array('subject' => 'Email subject prefix', 'intro' => 'Email introduction', 'link_label' => 'Viewer link label') as $field => $label) : ?>
+					<tr>
+						<th scope="row"><label for="mx_email_<?php echo esc_attr($field); ?>"><?php echo esc_html($label); ?></label></th>
+						<td><textarea class="large-text" rows="2" id="mx_email_<?php echo esc_attr($field); ?>" name="catalogue_copy[<?php echo esc_attr($field); ?>]"><?php echo esc_textarea(get_option('medexos_catalogue_' . $field, '')); ?></textarea></td>
+					</tr>
+				<?php endforeach; ?>
 				<?php foreach ($catalogues as $slug => $item) : ?>
-					<?php $current = medexos_core_get_approved_pdf_url($slug); ?>
+					<?php $current = (string) get_option('medexos_pdf_' . $slug, ''); ?>
 					<tr>
 						<th scope="row"><label for="pdf_<?php echo esc_attr($slug); ?>"><?php echo esc_html($item['title']); ?></label></th>
 						<td>
 							<input id="pdf_<?php echo esc_attr($slug); ?>" class="large-text code" type="url" name="url[<?php echo esc_attr($slug); ?>]" value="<?php echo esc_attr($current); ?>">
-							<p class="description"><?php echo esc_html(sprintf('Slug: %s · Default approved URL: %s', $slug, $item['pdf_url'])); ?></p>
+							<p class="description"><?php echo esc_html(sprintf('Current PDF: %s', medexos_core_get_approved_pdf_url($slug))); ?></p>
 						</td>
 					</tr>
 				<?php endforeach; ?>

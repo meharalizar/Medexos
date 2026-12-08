@@ -280,7 +280,7 @@ function medexos_updater_run($args = array()) {
 		return isset($backup_snapshot['posts'][$post->ID]);
 	};
 
-	// 1. Sync all 22 WordPress pages in place by slug
+	// 1. Sync WordPress pages in place by slug
 	foreach ($manifest['pages'] as $page_spec) {
 		$slug        = sanitize_title((string) ($page_spec['slug'] ?? ''));
 		$title       = (string) ($page_spec['title'] ?? '');
@@ -350,14 +350,22 @@ function medexos_updater_run($args = array()) {
 				continue;
 			}
 
-			$post_id = wp_insert_post(array(
-				'post_type'    => 'page',
-				'post_name'    => $slug,
-				'post_title'   => $title,
-				'post_status'  => $init_status,
-				'post_content' => wp_slash($html_body),
-				'meta_input'   => $record_marker,
-			), true);
+			// WordPress can automatically append new top-level pages to existing menus.
+			$hide_from_menus = !empty($page_spec['is_viewer']) && remove_action('transition_post_status', '_wp_auto_add_pages_to_menu', 10);
+			try {
+				$post_id = wp_insert_post(array(
+					'post_type'    => 'page',
+					'post_name'    => $slug,
+					'post_title'   => $title,
+					'post_status'  => $init_status,
+					'post_content' => wp_slash($html_body),
+					'meta_input'   => $record_marker,
+				), true);
+			} finally {
+				if ($hide_from_menus) {
+					add_action('transition_post_status', '_wp_auto_add_pages_to_menu', 10, 3);
+				}
+			}
 
 			if (is_wp_error($post_id)) {
 				return $post_id;

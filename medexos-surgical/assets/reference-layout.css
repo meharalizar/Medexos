@@ -1990,3 +1990,32 @@ body .mx-native .mx-contact-icon-val p {
 	margin: 0;
 	overflow-wrap: anywhere;
 }
+
+.mx-catalogue-pdf {
+	overflow: hidden;
+	background: var(--mx-white);
+	border: 1px solid var(--mx-border);
+	border-radius: var(--mx-radius);
+}
+
+.mx-catalogue-pdf-toolbar {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	align-items: center;
+	justify-content: center;
+	padding: 12px;
+}
+
+.mx-catalogue-pdf-pages {
+	max-height: 75vh;
+	overflow: auto;
+	background: var(--mx-surface-tint);
+}
+
+.mx-catalogue-pdf-pages canvas:not([hidden]) {
+	display: block;
+	height: auto;
+	max-width: 100%;
+	margin-inline: auto;
+}

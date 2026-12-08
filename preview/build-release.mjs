@@ -9,7 +9,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..');
 const themeAssets = '/wp-content/themes/medexos-surgical/assets';
 const muCovers = '/wp-content/mu-plugins/medexos-core/assets/covers';
-const RELEASE_VERSION = '2.0.6';
+const RELEASE_VERSION = '2.0.7';
 const RELEASE_DATE = '2026-11-30 12:00:00';
 
 let idCounter = 1;
@@ -494,7 +494,7 @@ function buildBlockFooter() {
 	];
 }
 
-/* ---------- Full Page Builders (22 Pages) ---------- */
+/* ---------- Full Page Builders (29 Pages) ---------- */
 
 function buildHomePage() {
 	return [
@@ -1481,6 +1481,19 @@ function buildReleaseInventory(qualityCards) {
 		build: () => buildCataloguePillarPage(cat),
 	}));
 
+	const viewerPages = CATALOGUES.map((cat) => ({
+		slug: `${cat.slug}-catalogue-viewer`,
+		title: `${cat.title} Catalogue Viewer`,
+		status: 'publish',
+		is_viewer: true,
+		content_html: `<p>View the ${escapeXml(cat.title)} catalogue from Medexos Surgical Enterprises.</p>`,
+		build: () => [nativeContainer('subpage-section mx-native', [
+			heading(`${cat.title} Catalogue`, 'h1'),
+			paragraph('Use the viewer below or open the PDF directly.'),
+			mxWidget('medexos-catalogue-viewer'),
+		])],
+	}));
+
 	const guidePages = SUPPORTING_GUIDES.map((guide) => ({
 		slug: guide.slug,
 		title: guide.title,
@@ -1495,7 +1508,7 @@ function buildReleaseInventory(qualityCards) {
 		build: () => buildSupportingGuidePage(guide),
 	}));
 
-	const pages = [...mainPages, ...cataloguePages, ...guidePages].map((spec) => {
+	const pages = [...mainPages, ...cataloguePages, ...viewerPages, ...guidePages].map((spec) => {
 		resetIds();
 		const elementor_data = nativeEditorialContent(spec.build());
 		const procurement = PROCUREMENT_CONTENT[spec.slug];
@@ -1518,6 +1531,7 @@ function buildReleaseInventory(qualityCards) {
 			status: spec.status,
 			templateFile: spec.templateFile || null,
 			is_catalogue: Boolean(spec.is_catalogue),
+			is_viewer: Boolean(spec.is_viewer),
 			is_guide: Boolean(spec.is_guide),
 			rank_math: spec.rank_math,
 			content_html: spec.content_html + renderProcurementContent(spec.slug, escapeXml),
@@ -1818,7 +1832,7 @@ async function run() {
 	await fs.mkdir(path.join(rootDir, 'elementor-templates'), { recursive: true });
 	await fs.mkdir(path.join(rootDir, 'mu-plugins', 'medexos-core', 'release-data'), { recursive: true });
 
-	// 1. Write WordPress WXR Pages Import (22 pages + 9 reusable blocks + 2 shared layouts)
+	// 1. Write WordPress WXR Pages Import (29 pages + 9 reusable blocks + 2 shared layouts)
 	const wxr = buildWxrXml(inventory);
 	await fs.writeFile(path.join(rootDir, 'dist', 'medexos-pages-import.xml'), wxr, 'utf-8');
 

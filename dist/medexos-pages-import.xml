@@ -9,7 +9,7 @@
 <channel>
 	<title>Medexos Surgical Enterprises</title>
 	<link>https://medexossurgical.com</link>
-	<description>Medexos Surgical Enterprises — Integrated WordPress Pages, Custom Medexos Elementor Widgets, Reusable Blocks &amp; Shared Layouts Release (2.0.6)</description>
+	<description>Medexos Surgical Enterprises — Integrated WordPress Pages, Custom Medexos Elementor Widgets, Reusable Blocks &amp; Shared Layouts Release (2.0.7)</description>
 	<pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
 	<language>en-US</language>
 	<wp:wxr_version>1.2</wp:wxr_version>
@@ -23,7 +23,7 @@
 		<wp:author_first_name><![CDATA[Ali]]></wp:author_first_name>
 		<wp:author_last_name><![CDATA[Zar]]></wp:author_last_name>
 	</wp:author>
-	<generator>Medexos Surgical Release Builder 2.0.6</generator>
+	<generator>Medexos Surgical Release Builder 2.0.7</generator>
 	<item>
 		<title><![CDATA[Home]]></title>
 		<link>https://medexossurgical.com/</link>
@@ -73,7 +73,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.6]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.7]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -137,7 +137,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.6]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.7]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -201,7 +201,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.6]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.7]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -265,7 +265,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.6]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.7]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -329,7 +329,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.6]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.7]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -393,7 +393,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.6]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.7]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -457,7 +457,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.6]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.7]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -521,7 +521,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.6]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.7]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -585,7 +585,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.6]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.7]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -645,7 +645,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.6]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.7]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -705,7 +705,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.6]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.7]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -765,7 +765,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.6]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.7]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -829,7 +829,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.6]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.7]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -893,7 +893,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.6]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.7]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -957,7 +957,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.6]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.7]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -1021,7 +1021,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.6]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.7]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -1085,7 +1085,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.6]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.7]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -1149,7 +1149,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.6]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.7]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
@@ -1165,15 +1165,379 @@
 		</wp:postmeta>
 	</item>
 	<item>
-		<title><![CDATA[Surgical Instrument Buying Guide]]></title>
-		<link>https://medexossurgical.com/surgical-instrument-buying-guide/</link>
+		<title><![CDATA[Orthopedic Spinal Instruments Catalogue Viewer]]></title>
+		<link>https://medexossurgical.com/orthopedic-spinal-instruments-catalogue-viewer/</link>
 		<pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
 		<dc:creator><![CDATA[medexos]]></dc:creator>
 		<guid isPermaLink="false">https://medexossurgical.com/?p=2019</guid>
 		<description></description>
-		<content:encoded><![CDATA[<p>A useful purchasing enquiry starts with a precise instrument reference. Use this guide to turn a general list into a request Medexos can review item by item.</p><figure class="medexos-seo-flow"><figcaption>At a glance</figcaption><ol><li>Select the range</li><li>Record the exact reference</li><li>Confirm variants and quantities</li><li>Request a written quotation</li></ol></figure><h2>Start with the relevant catalogue</h2><p>Separate your list by specialty. Ophthalmic instruments, laryngoscopes, and retractor systems each have their own catalogue. Record the catalogue page and item code when available. If you have a reference from another supplier, share it as a reference and ask for a written comparison.</p><h2>Describe the variant</h2><p>Capture dimensions, configuration, and any packaging requirements that matter to your order. If your team supplied a photograph, include it alongside the written specification. Ask us to identify which details need confirmation before ordering.</p><h2>Make the quote easy to compare</h2><p>Use one row per item and include quantities, destination, and required delivery date. Ask the supplier to identify substitutions, exclusions, and pending details on the quotation so your team can compare offers on the same basis.</p><h2>What if I only have an instrument name?</h2><p>Send the name and any available item code, image, or dimensions. Ask for the closest catalogue reference and confirm the differences before approving an order.</p><h2>Related Medexos pages</h2><ul><li><a href="/portfolio/">Browse all seven instrument catalogues</a></li><li><a href="/plastic-surgery-instruments/">Plastic Surgery Instruments catalogue</a></li><li><a href="/ophthalmic-instruments/">Ophthalmic Instruments catalogue</a></li><li><a href="/for-professionals/">Information for professionals</a></li><li><a href="/contact/">Send a product enquiry</a></li></ul><section class="subpage-section"><h2>Keep a record your team can review</h2><div class="spec-group-grid"><article class="spec-group-card"><h3>Use one line per variant</h3><p>Keep a separate line for each length, working end and quantity, even when items share a similar name. Attach the page or figure if a table does not identify the variant clearly.</p></article><article class="spec-group-card"><h3>Record open questions</h3><p>Mark any differences between your reference and the suggested catalogue item. Before approving the quote, check that the supplier has resolved those differences and that the stated finish, material and required documents match your list.</p></article></div></section>]]></content:encoded>
+		<content:encoded><![CDATA[<p>View the Orthopedic Spinal Instruments catalogue from Medexos Surgical Enterprises.</p>]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
 		<wp:post_id>2019</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-30 12:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-30 12:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-30 12:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-30 12:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[orthopedic-spinal-instruments-catalogue-viewer]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+			<wp:meta_value><![CDATA[templates/elementor-full-width.php]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_elementor_edit_mode]]></wp:meta_key>
+			<wp:meta_value><![CDATA[builder]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_elementor_template_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[wp-page]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_elementor_version]]></wp:meta_key>
+			<wp:meta_value><![CDATA[3.25.0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_elementor_data]]></wp:meta_key>
+			<wp:meta_value><![CDATA[[{"id":"sec00004","elType":"container","isInner":false,"settings":{"content_width":"full","flex_direction":"column","padding":{"unit":"px","top":"0","right":"0","bottom":"0","left":"0","isLinked":true},"css_classes":"subpage-section mx-native","flex_gap":{"unit":"px","size":0,"column":"0","row":"0","isLinked":true}},"elements":[{"id":"w00001","elType":"widget","widgetType":"heading","settings":{"title":"Orthopedic Spinal Instruments Catalogue","header_size":"h1","_css_classes":""},"elements":[]},{"id":"w00002","elType":"widget","widgetType":"text-editor","settings":{"editor":"<p>Use the viewer below or open the PDF directly.</p>","_css_classes":""},"elements":[]},{"id":"w00003","elType":"widget","widgetType":"medexos-catalogue-viewer","settings":{},"elements":[]}]}]]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_medexos_release_slug]]></wp:meta_key>
+			<wp:meta_value><![CDATA[orthopedic-spinal-instruments-catalogue-viewer]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2.0.7]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Ophthalmic Instruments Catalogue Viewer]]></title>
+		<link>https://medexossurgical.com/ophthalmic-instruments-catalogue-viewer/</link>
+		<pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[medexos]]></dc:creator>
+		<guid isPermaLink="false">https://medexossurgical.com/?p=2020</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>View the Ophthalmic Instruments catalogue from Medexos Surgical Enterprises.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>2020</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-30 12:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-30 12:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-30 12:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-30 12:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[ophthalmic-instruments-catalogue-viewer]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+			<wp:meta_value><![CDATA[templates/elementor-full-width.php]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_elementor_edit_mode]]></wp:meta_key>
+			<wp:meta_value><![CDATA[builder]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_elementor_template_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[wp-page]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_elementor_version]]></wp:meta_key>
+			<wp:meta_value><![CDATA[3.25.0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_elementor_data]]></wp:meta_key>
+			<wp:meta_value><![CDATA[[{"id":"sec00004","elType":"container","isInner":false,"settings":{"content_width":"full","flex_direction":"column","padding":{"unit":"px","top":"0","right":"0","bottom":"0","left":"0","isLinked":true},"css_classes":"subpage-section mx-native","flex_gap":{"unit":"px","size":0,"column":"0","row":"0","isLinked":true}},"elements":[{"id":"w00001","elType":"widget","widgetType":"heading","settings":{"title":"Ophthalmic Instruments Catalogue","header_size":"h1","_css_classes":""},"elements":[]},{"id":"w00002","elType":"widget","widgetType":"text-editor","settings":{"editor":"<p>Use the viewer below or open the PDF directly.</p>","_css_classes":""},"elements":[]},{"id":"w00003","elType":"widget","widgetType":"medexos-catalogue-viewer","settings":{},"elements":[]}]}]]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_medexos_release_slug]]></wp:meta_key>
+			<wp:meta_value><![CDATA[ophthalmic-instruments-catalogue-viewer]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2.0.7]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Laryngoscopes Catalogue Viewer]]></title>
+		<link>https://medexossurgical.com/laryngoscopes-catalogue-viewer/</link>
+		<pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[medexos]]></dc:creator>
+		<guid isPermaLink="false">https://medexossurgical.com/?p=2021</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>View the Laryngoscopes catalogue from Medexos Surgical Enterprises.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>2021</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-30 12:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-30 12:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-30 12:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-30 12:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[laryngoscopes-catalogue-viewer]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+			<wp:meta_value><![CDATA[templates/elementor-full-width.php]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_elementor_edit_mode]]></wp:meta_key>
+			<wp:meta_value><![CDATA[builder]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_elementor_template_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[wp-page]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_elementor_version]]></wp:meta_key>
+			<wp:meta_value><![CDATA[3.25.0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_elementor_data]]></wp:meta_key>
+			<wp:meta_value><![CDATA[[{"id":"sec00004","elType":"container","isInner":false,"settings":{"content_width":"full","flex_direction":"column","padding":{"unit":"px","top":"0","right":"0","bottom":"0","left":"0","isLinked":true},"css_classes":"subpage-section mx-native","flex_gap":{"unit":"px","size":0,"column":"0","row":"0","isLinked":true}},"elements":[{"id":"w00001","elType":"widget","widgetType":"heading","settings":{"title":"Laryngoscopes Catalogue","header_size":"h1","_css_classes":""},"elements":[]},{"id":"w00002","elType":"widget","widgetType":"text-editor","settings":{"editor":"<p>Use the viewer below or open the PDF directly.</p>","_css_classes":""},"elements":[]},{"id":"w00003","elType":"widget","widgetType":"medexos-catalogue-viewer","settings":{},"elements":[]}]}]]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_medexos_release_slug]]></wp:meta_key>
+			<wp:meta_value><![CDATA[laryngoscopes-catalogue-viewer]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2.0.7]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Liposuction Cannulas & Accessories Catalogue Viewer]]></title>
+		<link>https://medexossurgical.com/liposuction-cannulas-accessories-catalogue-viewer/</link>
+		<pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[medexos]]></dc:creator>
+		<guid isPermaLink="false">https://medexossurgical.com/?p=2022</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>View the Liposuction Cannulas &amp; Accessories catalogue from Medexos Surgical Enterprises.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>2022</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-30 12:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-30 12:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-30 12:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-30 12:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[liposuction-cannulas-accessories-catalogue-viewer]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+			<wp:meta_value><![CDATA[templates/elementor-full-width.php]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_elementor_edit_mode]]></wp:meta_key>
+			<wp:meta_value><![CDATA[builder]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_elementor_template_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[wp-page]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_elementor_version]]></wp:meta_key>
+			<wp:meta_value><![CDATA[3.25.0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_elementor_data]]></wp:meta_key>
+			<wp:meta_value><![CDATA[[{"id":"sec00004","elType":"container","isInner":false,"settings":{"content_width":"full","flex_direction":"column","padding":{"unit":"px","top":"0","right":"0","bottom":"0","left":"0","isLinked":true},"css_classes":"subpage-section mx-native","flex_gap":{"unit":"px","size":0,"column":"0","row":"0","isLinked":true}},"elements":[{"id":"w00001","elType":"widget","widgetType":"heading","settings":{"title":"Liposuction Cannulas & Accessories Catalogue","header_size":"h1","_css_classes":""},"elements":[]},{"id":"w00002","elType":"widget","widgetType":"text-editor","settings":{"editor":"<p>Use the viewer below or open the PDF directly.</p>","_css_classes":""},"elements":[]},{"id":"w00003","elType":"widget","widgetType":"medexos-catalogue-viewer","settings":{},"elements":[]}]}]]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_medexos_release_slug]]></wp:meta_key>
+			<wp:meta_value><![CDATA[liposuction-cannulas-accessories-catalogue-viewer]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2.0.7]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Plastic Surgery Instruments Catalogue Viewer]]></title>
+		<link>https://medexossurgical.com/plastic-surgery-instruments-catalogue-viewer/</link>
+		<pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[medexos]]></dc:creator>
+		<guid isPermaLink="false">https://medexossurgical.com/?p=2023</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>View the Plastic Surgery Instruments catalogue from Medexos Surgical Enterprises.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>2023</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-30 12:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-30 12:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-30 12:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-30 12:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[plastic-surgery-instruments-catalogue-viewer]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+			<wp:meta_value><![CDATA[templates/elementor-full-width.php]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_elementor_edit_mode]]></wp:meta_key>
+			<wp:meta_value><![CDATA[builder]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_elementor_template_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[wp-page]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_elementor_version]]></wp:meta_key>
+			<wp:meta_value><![CDATA[3.25.0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_elementor_data]]></wp:meta_key>
+			<wp:meta_value><![CDATA[[{"id":"sec00004","elType":"container","isInner":false,"settings":{"content_width":"full","flex_direction":"column","padding":{"unit":"px","top":"0","right":"0","bottom":"0","left":"0","isLinked":true},"css_classes":"subpage-section mx-native","flex_gap":{"unit":"px","size":0,"column":"0","row":"0","isLinked":true}},"elements":[{"id":"w00001","elType":"widget","widgetType":"heading","settings":{"title":"Plastic Surgery Instruments Catalogue","header_size":"h1","_css_classes":""},"elements":[]},{"id":"w00002","elType":"widget","widgetType":"text-editor","settings":{"editor":"<p>Use the viewer below or open the PDF directly.</p>","_css_classes":""},"elements":[]},{"id":"w00003","elType":"widget","widgetType":"medexos-catalogue-viewer","settings":{},"elements":[]}]}]]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_medexos_release_slug]]></wp:meta_key>
+			<wp:meta_value><![CDATA[plastic-surgery-instruments-catalogue-viewer]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2.0.7]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Retractor Systems Catalogue Viewer]]></title>
+		<link>https://medexossurgical.com/retractor-systems-catalogue-viewer/</link>
+		<pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[medexos]]></dc:creator>
+		<guid isPermaLink="false">https://medexossurgical.com/?p=2024</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>View the Retractor Systems catalogue from Medexos Surgical Enterprises.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>2024</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-30 12:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-30 12:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-30 12:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-30 12:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[retractor-systems-catalogue-viewer]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+			<wp:meta_value><![CDATA[templates/elementor-full-width.php]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_elementor_edit_mode]]></wp:meta_key>
+			<wp:meta_value><![CDATA[builder]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_elementor_template_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[wp-page]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_elementor_version]]></wp:meta_key>
+			<wp:meta_value><![CDATA[3.25.0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_elementor_data]]></wp:meta_key>
+			<wp:meta_value><![CDATA[[{"id":"sec00004","elType":"container","isInner":false,"settings":{"content_width":"full","flex_direction":"column","padding":{"unit":"px","top":"0","right":"0","bottom":"0","left":"0","isLinked":true},"css_classes":"subpage-section mx-native","flex_gap":{"unit":"px","size":0,"column":"0","row":"0","isLinked":true}},"elements":[{"id":"w00001","elType":"widget","widgetType":"heading","settings":{"title":"Retractor Systems Catalogue","header_size":"h1","_css_classes":""},"elements":[]},{"id":"w00002","elType":"widget","widgetType":"text-editor","settings":{"editor":"<p>Use the viewer below or open the PDF directly.</p>","_css_classes":""},"elements":[]},{"id":"w00003","elType":"widget","widgetType":"medexos-catalogue-viewer","settings":{},"elements":[]}]}]]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_medexos_release_slug]]></wp:meta_key>
+			<wp:meta_value><![CDATA[retractor-systems-catalogue-viewer]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2.0.7]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Veterinary Orthopedic Implants Catalogue Viewer]]></title>
+		<link>https://medexossurgical.com/veterinary-orthopedic-implants-catalogue-viewer/</link>
+		<pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[medexos]]></dc:creator>
+		<guid isPermaLink="false">https://medexossurgical.com/?p=2025</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>View the Veterinary Orthopedic Implants catalogue from Medexos Surgical Enterprises.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>2025</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-30 12:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-30 12:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-30 12:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-30 12:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[veterinary-orthopedic-implants-catalogue-viewer]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+			<wp:meta_value><![CDATA[templates/elementor-full-width.php]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_elementor_edit_mode]]></wp:meta_key>
+			<wp:meta_value><![CDATA[builder]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_elementor_template_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[wp-page]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_elementor_version]]></wp:meta_key>
+			<wp:meta_value><![CDATA[3.25.0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_elementor_data]]></wp:meta_key>
+			<wp:meta_value><![CDATA[[{"id":"sec00004","elType":"container","isInner":false,"settings":{"content_width":"full","flex_direction":"column","padding":{"unit":"px","top":"0","right":"0","bottom":"0","left":"0","isLinked":true},"css_classes":"subpage-section mx-native","flex_gap":{"unit":"px","size":0,"column":"0","row":"0","isLinked":true}},"elements":[{"id":"w00001","elType":"widget","widgetType":"heading","settings":{"title":"Veterinary Orthopedic Implants Catalogue","header_size":"h1","_css_classes":""},"elements":[]},{"id":"w00002","elType":"widget","widgetType":"text-editor","settings":{"editor":"<p>Use the viewer below or open the PDF directly.</p>","_css_classes":""},"elements":[]},{"id":"w00003","elType":"widget","widgetType":"medexos-catalogue-viewer","settings":{},"elements":[]}]}]]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_medexos_release_slug]]></wp:meta_key>
+			<wp:meta_value><![CDATA[veterinary-orthopedic-implants-catalogue-viewer]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2.0.7]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Surgical Instrument Buying Guide]]></title>
+		<link>https://medexossurgical.com/surgical-instrument-buying-guide/</link>
+		<pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[medexos]]></dc:creator>
+		<guid isPermaLink="false">https://medexossurgical.com/?p=2026</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>A useful purchasing enquiry starts with a precise instrument reference. Use this guide to turn a general list into a request Medexos can review item by item.</p><figure class="medexos-seo-flow"><figcaption>At a glance</figcaption><ol><li>Select the range</li><li>Record the exact reference</li><li>Confirm variants and quantities</li><li>Request a written quotation</li></ol></figure><h2>Start with the relevant catalogue</h2><p>Separate your list by specialty. Ophthalmic instruments, laryngoscopes, and retractor systems each have their own catalogue. Record the catalogue page and item code when available. If you have a reference from another supplier, share it as a reference and ask for a written comparison.</p><h2>Describe the variant</h2><p>Capture dimensions, configuration, and any packaging requirements that matter to your order. If your team supplied a photograph, include it alongside the written specification. Ask us to identify which details need confirmation before ordering.</p><h2>Make the quote easy to compare</h2><p>Use one row per item and include quantities, destination, and required delivery date. Ask the supplier to identify substitutions, exclusions, and pending details on the quotation so your team can compare offers on the same basis.</p><h2>What if I only have an instrument name?</h2><p>Send the name and any available item code, image, or dimensions. Ask for the closest catalogue reference and confirm the differences before approving an order.</p><h2>Related Medexos pages</h2><ul><li><a href="/portfolio/">Browse all seven instrument catalogues</a></li><li><a href="/plastic-surgery-instruments/">Plastic Surgery Instruments catalogue</a></li><li><a href="/ophthalmic-instruments/">Ophthalmic Instruments catalogue</a></li><li><a href="/for-professionals/">Information for professionals</a></li><li><a href="/contact/">Send a product enquiry</a></li></ul><section class="subpage-section"><h2>Keep a record your team can review</h2><div class="spec-group-grid"><article class="spec-group-card"><h3>Use one line per variant</h3><p>Keep a separate line for each length, working end and quantity, even when items share a similar name. Attach the page or figure if a table does not identify the variant clearly.</p></article><article class="spec-group-card"><h3>Record open questions</h3><p>Mark any differences between your reference and the suggested catalogue item. Before approving the quote, check that the supplier has resolved those differences and that the stated finish, material and required documents match your list.</p></article></div></section>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>2026</wp:post_id>
 		<wp:post_date><![CDATA[2026-11-30 12:00:00]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-11-30 12:00:00]]></wp:post_date_gmt>
 		<wp:post_modified><![CDATA[2026-11-30 12:00:00]]></wp:post_modified>
@@ -1213,7 +1577,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.6]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.7]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_seo_guide]]></wp:meta_key>
@@ -1237,11 +1601,11 @@
 		<link>https://medexossurgical.com/orthopedic-spinal-and-retractor-buying-guide/</link>
 		<pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
 		<dc:creator><![CDATA[medexos]]></dc:creator>
-		<guid isPermaLink="false">https://medexossurgical.com/?p=2020</guid>
+		<guid isPermaLink="false">https://medexossurgical.com/?p=2027</guid>
 		<description></description>
 		<content:encoded><![CDATA[<p>When ordering specialist instruments, write down exactly which components you need and ask your supplier to confirm the proposed configuration.</p><figure class="medexos-seo-flow"><figcaption>At a glance</figcaption><ol><li>Choose a category</li><li>List components separately</li><li>Confirm compatibility</li><li>Approve the written specification</li></ol></figure><h2>Choose the right starting point</h2><p>Use the Orthopedic Spinal Instruments catalogue for Kerrison rongeurs, laminectomy punches, and spinal disc rongeurs. Use the Retractor Systems catalogue when you need a self-retaining retractor system or want to ask about individual blades and holders.</p><h2>Separate complete sets from replacement parts</h2><p>State whether you are requesting a complete set, an individual item, or a replacement component. For an existing system, include the model and component reference as well as any drawings or dimensions available.</p><h2>Request compatibility confirmation</h2><p>A similar-looking fitting does not establish compatibility. Ask the supplier to confirm the exact range, variant, and connection details in writing and have the proposed configuration reviewed by the responsible clinical or procurement team.</p><h2>Can I request a component without ordering a whole set?</h2><p>Send the item reference and quantity and ask which components can be quoted individually. Availability depends on the specific item.</p><h2>Related Medexos pages</h2><ul><li><a href="/orthopedic-spinal-instruments/">Orthopedic Spinal Instruments catalogue</a></li><li><a href="/retractor-systems/">Retractor Systems catalogue</a></li><li><a href="/portfolio/">View all seven catalogues</a></li><li><a href="/contact/">Discuss your specification</a></li></ul><section class="subpage-section"><h2>Keep instrument references and system components distinct</h2><div class="spec-group-grid"><article class="spec-group-card"><h3>Record the rongeur as a complete reference</h3><p>Include the bite, shaft, cutting direction and footplate pattern where applicable so the item can be compared against the catalogue.</p></article><article class="spec-group-card"><h3>List retractor components by system</h3><p>Separate complete retractors from replacement parts. Use the full MSR reference and listed variant when available, and supply the existing frame or component details when a replacement must match.</p><a class="card-link" href="/retractor-systems/">Browse retractor systems</a></article></div></section>]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>2020</wp:post_id>
+		<wp:post_id>2027</wp:post_id>
 		<wp:post_date><![CDATA[2026-11-30 12:00:00]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-11-30 12:00:00]]></wp:post_date_gmt>
 		<wp:post_modified><![CDATA[2026-11-30 12:00:00]]></wp:post_modified>
@@ -1281,7 +1645,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.6]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.7]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_seo_guide]]></wp:meta_key>
@@ -1305,11 +1669,11 @@
 		<link>https://medexossurgical.com/surgical-instrument-documentation-guide/</link>
 		<pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
 		<dc:creator><![CDATA[medexos]]></dc:creator>
-		<guid isPermaLink="false">https://medexossurgical.com/?p=2021</guid>
+		<guid isPermaLink="false">https://medexossurgical.com/?p=2028</guid>
 		<description></description>
 		<content:encoded><![CDATA[<p>Help your quality and procurement teams review the same product information by requesting documentation against the exact item references in your quotation.</p><figure class="medexos-seo-flow"><figcaption>At a glance</figcaption><ol><li>Identify the item</li><li>List required documents</li><li>Match records to the quotation</li><li>Record open questions</li></ol></figure><h2>Identify the scope of your request</h2><p>Share the catalogue reference, the quoted variant, and the intended destination market. If the quotation includes multiple product families, identify which documents you need for each family rather than requesting a generic company pack.</p><h2>Ask for product-specific information</h2><p>Where relevant, ask for the product specification, labelling or packaging details, and any applicable instructions or supporting records. Ask which documents are available for the quoted item and which require a separate enquiry.</p><h2>Review document scope before approval</h2><p>Check the product identification, issue date, and stated scope against your procurement requirements. Have your responsible team review market-specific and institutional requirements before approving a purchase.</p><h2>How do I request updated documents?</h2><p>Send the item reference and the document version or date you already have, then ask whether a newer version is available.</p><h2>Related Medexos pages</h2><ul><li><a href="/quality/">Quality and documentation enquiries</a></li><li><a href="/portfolio/">Find your catalogue reference</a></li><li><a href="/veterinary-orthopedic-implants/">Veterinary Orthopedic Implants catalogue</a></li><li><a href="/contact/">Request product information</a></li></ul><section class="subpage-section"><h2>Match documentation to the purchase line</h2><div class="spec-group-grid"><article class="spec-group-card"><h3>Name the document you need</h3><p>Tell the supplier whether the request concerns a declaration, a specification, a traceability record or packaging information. Include the item and destination for the requested document.</p></article><article class="spec-group-card"><h3>Record what has been confirmed</h3><p>Record the document title, revision date and covered models. Before approval, compare the scope with the quotation line and destination. Ask which instructions apply to the quoted model if the file covers a broader product family.</p></article></div></section>]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>2021</wp:post_id>
+		<wp:post_id>2028</wp:post_id>
 		<wp:post_date><![CDATA[2026-11-30 12:00:00]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-11-30 12:00:00]]></wp:post_date_gmt>
 		<wp:post_modified><![CDATA[2026-11-30 12:00:00]]></wp:post_modified>
@@ -1349,7 +1713,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.6]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.7]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_seo_guide]]></wp:meta_key>
@@ -1373,11 +1737,11 @@
 		<link>https://medexossurgical.com/surgical-instrument-distributor-guide/</link>
 		<pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
 		<dc:creator><![CDATA[medexos]]></dc:creator>
-		<guid isPermaLink="false">https://medexossurgical.com/?p=2022</guid>
+		<guid isPermaLink="false">https://medexossurgical.com/?p=2029</guid>
 		<description></description>
 		<content:encoded><![CDATA[<p>A distribution enquiry is easier to review when it explains your market and priorities and identifies the instrument ranges you want to assess first.</p><figure class="medexos-seo-flow"><figcaption>At a glance</figcaption><ol><li>Define the market</li><li>Shortlist the ranges</li><li>Share forecast quantities</li><li>Agree an evaluation plan</li></ol></figure><h2>Describe your market and channels</h2><p>Tell Medexos which markets you serve, the types of customers you supply, and the instrument categories you want to assess. For a market-specific request, include the destination and your documentation requirements at the outset.</p><h2>Start with an item-level shortlist</h2><p>Choose a manageable range for the first discussion. Include item references and separate the quantities you want priced now from any estimates for future orders.</p><h2>Clarify priorities before comparing offers</h2><p>State whether your focus is product availability, packaging, technical information, or the proposed ordering schedule. Ask for written confirmation of which requirements the supplier can meet for the shortlisted products.</p><h2>Where should I start if I need several ranges?</h2><p>Browse the catalogue overview, pick your priority categories, and send one enquiry identifying which items need an immediate response and which are for later evaluation.</p><h2>Related Medexos pages</h2><ul><li><a href="/for-b2b-sales/">B2B and sales enquiries</a></li><li><a href="/b2b-partnerships/">Distribution partnerships</a></li><li><a href="/laryngoscopes/">Laryngoscopes catalogue</a></li><li><a href="/liposuction-cannulas-accessories/">Liposuction Cannulas &amp; Accessories catalogue</a></li><li><a href="/portfolio/">Browse all seven catalogues</a></li><li><a href="/contact/">Contact Medexos</a></li></ul><section class="subpage-section"><h2>Separate initial demand from a repeat-order forecast</h2><div class="spec-group-grid"><article class="spec-group-card"><h3>Make the trial order clear</h3><p>List which items and quantities are for samples or an initial order, and specify the market and customers you intend to serve.</p></article><article class="spec-group-card"><h3>Discuss later requirements separately</h3><p>Separate the forecast from the initial order, then specify the packaging, language, labelling and documentation requirements for the intended market. Ask which details can be confirmed for the catalogue item and which would need a separate feasibility review.</p><a class="card-link" href="/b2b-partnerships/">Discuss distribution</a></article></div></section>]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>2022</wp:post_id>
+		<wp:post_id>2029</wp:post_id>
 		<wp:post_date><![CDATA[2026-11-30 12:00:00]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-11-30 12:00:00]]></wp:post_date_gmt>
 		<wp:post_modified><![CDATA[2026-11-30 12:00:00]]></wp:post_modified>
@@ -1417,7 +1781,7 @@
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_release_version]]></wp:meta_key>
-			<wp:meta_value><![CDATA[2.0.6]]></wp:meta_value>
+			<wp:meta_value><![CDATA[2.0.7]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_medexos_seo_guide]]></wp:meta_key>
@@ -1441,11 +1805,11 @@
 		<link>https://medexossurgical.com/medexos-block-hero/</link>
 		<pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
 		<dc:creator><![CDATA[medexos]]></dc:creator>
-		<guid isPermaLink="false">https://medexossurgical.com/?p=2023</guid>
+		<guid isPermaLink="false">https://medexossurgical.com/?p=2030</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>2023</wp:post_id>
+		<wp:post_id>2030</wp:post_id>
 		<wp:post_date><![CDATA[2026-11-30 12:00:00]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-11-30 12:00:00]]></wp:post_date_gmt>
 		<wp:post_modified><![CDATA[2026-11-30 12:00:00]]></wp:post_modified>
@@ -1486,11 +1850,11 @@
 		<link>https://medexossurgical.com/medexos-block-about/</link>
 		<pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
 		<dc:creator><![CDATA[medexos]]></dc:creator>
-		<guid isPermaLink="false">https://medexossurgical.com/?p=2024</guid>
+		<guid isPermaLink="false">https://medexossurgical.com/?p=2031</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>2024</wp:post_id>
+		<wp:post_id>2031</wp:post_id>
 		<wp:post_date><![CDATA[2026-11-30 12:00:00]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-11-30 12:00:00]]></wp:post_date_gmt>
 		<wp:post_modified><![CDATA[2026-11-30 12:00:00]]></wp:post_modified>
@@ -1531,11 +1895,11 @@
 		<link>https://medexossurgical.com/medexos-block-for-professionals/</link>
 		<pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
 		<dc:creator><![CDATA[medexos]]></dc:creator>
-		<guid isPermaLink="false">https://medexossurgical.com/?p=2025</guid>
+		<guid isPermaLink="false">https://medexossurgical.com/?p=2032</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>2025</wp:post_id>
+		<wp:post_id>2032</wp:post_id>
 		<wp:post_date><![CDATA[2026-11-30 12:00:00]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-11-30 12:00:00]]></wp:post_date_gmt>
 		<wp:post_modified><![CDATA[2026-11-30 12:00:00]]></wp:post_modified>
@@ -1576,11 +1940,11 @@
 		<link>https://medexossurgical.com/medexos-block-b2b/</link>
 		<pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
 		<dc:creator><![CDATA[medexos]]></dc:creator>
-		<guid isPermaLink="false">https://medexossurgical.com/?p=2026</guid>
+		<guid isPermaLink="false">https://medexossurgical.com/?p=2033</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>2026</wp:post_id>
+		<wp:post_id>2033</wp:post_id>
 		<wp:post_date><![CDATA[2026-11-30 12:00:00]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-11-30 12:00:00]]></wp:post_date_gmt>
 		<wp:post_modified><![CDATA[2026-11-30 12:00:00]]></wp:post_modified>
@@ -1621,11 +1985,11 @@
 		<link>https://medexossurgical.com/medexos-block-catalogue-grid/</link>
 		<pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
 		<dc:creator><![CDATA[medexos]]></dc:creator>
-		<guid isPermaLink="false">https://medexossurgical.com/?p=2027</guid>
+		<guid isPermaLink="false">https://medexossurgical.com/?p=2034</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>2027</wp:post_id>
+		<wp:post_id>2034</wp:post_id>
 		<wp:post_date><![CDATA[2026-11-30 12:00:00]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-11-30 12:00:00]]></wp:post_date_gmt>
 		<wp:post_modified><![CDATA[2026-11-30 12:00:00]]></wp:post_modified>
@@ -1666,11 +2030,11 @@
 		<link>https://medexossurgical.com/medexos-block-catalogue-request/</link>
 		<pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
 		<dc:creator><![CDATA[medexos]]></dc:creator>
-		<guid isPermaLink="false">https://medexossurgical.com/?p=2028</guid>
+		<guid isPermaLink="false">https://medexossurgical.com/?p=2035</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>2028</wp:post_id>
+		<wp:post_id>2035</wp:post_id>
 		<wp:post_date><![CDATA[2026-11-30 12:00:00]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-11-30 12:00:00]]></wp:post_date_gmt>
 		<wp:post_modified><![CDATA[2026-11-30 12:00:00]]></wp:post_modified>
@@ -1711,11 +2075,11 @@
 		<link>https://medexossurgical.com/medexos-block-contact/</link>
 		<pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
 		<dc:creator><![CDATA[medexos]]></dc:creator>
-		<guid isPermaLink="false">https://medexossurgical.com/?p=2029</guid>
+		<guid isPermaLink="false">https://medexossurgical.com/?p=2036</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>2029</wp:post_id>
+		<wp:post_id>2036</wp:post_id>
 		<wp:post_date><![CDATA[2026-11-30 12:00:00]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-11-30 12:00:00]]></wp:post_date_gmt>
 		<wp:post_modified><![CDATA[2026-11-30 12:00:00]]></wp:post_modified>
@@ -1756,11 +2120,11 @@
 		<link>https://medexossurgical.com/medexos-block-header/</link>
 		<pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
 		<dc:creator><![CDATA[medexos]]></dc:creator>
-		<guid isPermaLink="false">https://medexossurgical.com/?p=2030</guid>
+		<guid isPermaLink="false">https://medexossurgical.com/?p=2037</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>2030</wp:post_id>
+		<wp:post_id>2037</wp:post_id>
 		<wp:post_date><![CDATA[2026-11-30 12:00:00]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-11-30 12:00:00]]></wp:post_date_gmt>
 		<wp:post_modified><![CDATA[2026-11-30 12:00:00]]></wp:post_modified>
@@ -1801,11 +2165,11 @@
 		<link>https://medexossurgical.com/medexos-block-footer/</link>
 		<pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
 		<dc:creator><![CDATA[medexos]]></dc:creator>
-		<guid isPermaLink="false">https://medexossurgical.com/?p=2031</guid>
+		<guid isPermaLink="false">https://medexossurgical.com/?p=2038</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>2031</wp:post_id>
+		<wp:post_id>2038</wp:post_id>
 		<wp:post_date><![CDATA[2026-11-30 12:00:00]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-11-30 12:00:00]]></wp:post_date_gmt>
 		<wp:post_modified><![CDATA[2026-11-30 12:00:00]]></wp:post_modified>
@@ -1846,11 +2210,11 @@
 		<link>https://medexossurgical.com/medexos-shared-header/</link>
 		<pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
 		<dc:creator><![CDATA[medexos]]></dc:creator>
-		<guid isPermaLink="false">https://medexossurgical.com/?p=2032</guid>
+		<guid isPermaLink="false">https://medexossurgical.com/?p=2039</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>2032</wp:post_id>
+		<wp:post_id>2039</wp:post_id>
 		<wp:post_date><![CDATA[2026-11-30 12:00:00]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-11-30 12:00:00]]></wp:post_date_gmt>
 		<wp:post_modified><![CDATA[2026-11-30 12:00:00]]></wp:post_modified>
@@ -1890,11 +2254,11 @@
 		<link>https://medexossurgical.com/medexos-shared-footer/</link>
 		<pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
 		<dc:creator><![CDATA[medexos]]></dc:creator>
-		<guid isPermaLink="false">https://medexossurgical.com/?p=2033</guid>
+		<guid isPermaLink="false">https://medexossurgical.com/?p=2040</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>2033</wp:post_id>
+		<wp:post_id>2040</wp:post_id>
 		<wp:post_date><![CDATA[2026-11-30 12:00:00]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-11-30 12:00:00]]></wp:post_date_gmt>
 		<wp:post_modified><![CDATA[2026-11-30 12:00:00]]></wp:post_modified>
@@ -1934,11 +2298,11 @@
 		<link>https://medexossurgical.com/medexos-shared-quality/</link>
 		<pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
 		<dc:creator><![CDATA[medexos]]></dc:creator>
-		<guid isPermaLink="false">https://medexossurgical.com/?p=2034</guid>
+		<guid isPermaLink="false">https://medexossurgical.com/?p=2041</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>2034</wp:post_id>
+		<wp:post_id>2041</wp:post_id>
 		<wp:post_date><![CDATA[2026-11-30 12:00:00]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-11-30 12:00:00]]></wp:post_date_gmt>
 		<wp:post_modified><![CDATA[2026-11-30 12:00:00]]></wp:post_modified>

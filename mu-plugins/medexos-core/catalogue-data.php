@@ -277,26 +277,35 @@ function medexos_core_get_approved_pdf_url($slug) {
 		return '';
 	}
 
-	// These URLs are sent in email, so validating them must not depend on server DNS.
+	// Administrators can select a replacement PDF without a server-side fetch.
 	$override = trim((string) get_option('medexos_pdf_' . $slug, ''));
 	$parts = wp_parse_url($override);
 	if (filter_var($override, FILTER_VALIDATE_URL) && in_array($parts['scheme'] ?? '', array('https', 'http'), true) && !isset($parts['user'])) {
 		return $override;
 	}
 
-	// Default verified server-side URL from catalogue-links.json.
-	$default_url = isset($all[$slug]['pdf_url']) ? trim((string) $all[$slug]['pdf_url']) : '';
-	if ($default_url !== '') {
-		return $default_url;
-	}
-
-	// Final optional local PDF fallback if placed inside mu-plugins/medexos-core/assets/pdf/.
-	$pdf_file = isset($all[$slug]['pdf']) ? basename((string) $all[$slug]['pdf']) : '';
+	// The plugin registers the packaged PDF by filename without creating attachments.
+	$pdf_file = basename($all[$slug]['pdf'] ?? '');
 	if ($pdf_file !== '' && is_readable(MEDEXOS_MU_CORE_DIR . '/assets/pdf/' . $pdf_file)) {
-		return medexos_asset_url('pdf/' . $pdf_file);
+		return medexos_asset_url('pdf/' . rawurlencode($pdf_file));
 	}
 
-	return '';
+	return (string) ($all[$slug]['pdf_url'] ?? '');
+}
+
+/** A single server-side convention maps approved catalogue keys to viewer pages. */
+function medexos_core_catalogue_viewer_url($slug) {
+	if (!isset(medexos_catalogues()[$slug])) {
+		return '';
+	}
+	$viewer_slug = $slug . '-catalogue-viewer';
+	$page = get_page_by_path($viewer_slug, OBJECT, 'page');
+	if (!$page || $page->post_status !== 'publish' || $page->post_password ||
+		get_post_meta($page->ID, '_medexos_release_slug', true) !== $viewer_slug) {
+		return '';
+	}
+
+	return (string) get_permalink($page);
 }
 
 /**

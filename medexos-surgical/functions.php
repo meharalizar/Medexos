@@ -10,7 +10,7 @@ if (!defined('ABSPATH')) {
 	exit;
 }
 
-define('MEDEXOS_THEME_VERSION', '2.0.6');
+define('MEDEXOS_THEME_VERSION', '2.0.7');
 
 require_once get_template_directory() . '/inc/theme-options.php';
 require_once get_template_directory() . '/inc/widgets.php';

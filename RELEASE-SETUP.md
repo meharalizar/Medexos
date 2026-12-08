@@ -1,4 +1,4 @@
-# Medexos Surgical 2.0.6 staging setup
+# Medexos Surgical 2.0.7 staging setup
 
 The two installable packages are [Medexos Surgical](dist/medexos-surgical.zip) and [Medexos Core](dist/medexos-core.zip). Core is a regular WordPress plugin. Elementor Free is required for the editable demo. Rank Math Free is optional and activates the SEO integration.
 
@@ -8,10 +8,10 @@ The two installable packages are [Medexos Surgical](dist/medexos-surgical.zip) a
 2. In **Plugins → Add New → Upload Plugin**, upload `medexos-core.zip` and activate it. Install and activate **Elementor Website Builder (Free)**.
 3. Open **Appearance → Medexos Setup**. Review the preview and choose **Dry run** to see the page and layout plan.
 4. Click **Import Demo** and keep the screen open until it finishes. If the page closes or a request fails, return to Medexos Setup and click **Resume import**. The importer saves its progress after each record and resumes using the original replacement choice.
-5. Use **View website** to check the demo. Setup installs 22 pages, nine reusable blocks, three shared layouts, primary and footer menus, a static homepage and the privacy page on a fresh WordPress installation. Forms and media references come from the packaged demo. Images are served from the installed theme and plugin, so installation creates no extra Media Library attachments.
+5. Use **View website** to check the demo. Setup installs 29 pages, nine reusable blocks, three shared layouts, primary and footer menus, a static homepage and the privacy page on a fresh WordPress installation. Forms and media references come from the packaged demo. Images are served from the installed theme and plugin, so installation creates no extra Media Library attachments.
 6. Set up transactional SMTP and test receipt before using public forms. Review the legal text and replace the document placeholders before any live launch.
 
-The dashboard uploader needs a PHP upload limit large enough for the ZIPs and a writable WordPress upload and install directory. If WordPress displays an upload-size or file permission error, use your hosting panel or hosting support to adjust the limit or permissions.
+The regular Core ZIP contains all seven PDFs and the PDF.js viewer. Allow at least 32 MiB per uploaded file and a larger POST limit, with a writable WordPress upload and install directory. The shared host must serve static PDF, JavaScript module (.mjs) and WASM assets from the plugin directory. If WordPress displays an upload-size or file permission error, use your hosting panel or hosting support to adjust the limit or permissions.
 
 ## Existing site and legacy plugin migration
 
@@ -30,9 +30,11 @@ The dashboard uploader needs a PHP upload limit large enough for the ZIPs and a 
 
 ## Forms and mail
 
-Contact and quotation share the editable **Medexos Enquiry & Quotation Form** widget. Catalogue pages contain the **Medexos Request Catalogue Form** widget with the correct range selected. The enquiry recipient is configurable in **Tools → Medexos Catalogue & SEO**. Enter an authorized address and save. SMTP credentials belong in the host's secure SMTP plugin settings.
+Contact and quotation share the editable **Medexos Enquiry & Quotation Form** widget. Catalogue request pages contain the **Medexos Request Catalogue Form** widget with the correct range selected. The importer creates a separate published viewer page for each range. On existing sites, run the default import after the upgrade to add any missing viewer pages before visitors request catalogues. Viewer pages are excluded from the demo menus. The enquiry recipient is configurable in **Tools → Medexos Catalogue & SEO**. Enter an authorized address and save. The same screen lets administrators edit the visitor email subject prefix, introduction, link label and individual PDF URL overrides. Blank overrides use the packaged files. A cross-origin override that does not permit inline access can still be opened using the viewer’s fallback link. Edit the form heading, introduction and submit label or the viewer height and PDF link label in Elementor. SMTP credentials belong in the host's secure SMTP plugin settings.
 
-Use an authenticated WordPress mail transport and an authorized From address. Submit a staging test for each catalogue and verify that the visitor receives the approved clickable PDF link with zero attachments and that Medexos receives the separate notification. Test both general and catalogue-related quotation enquiries and check the relevant inboxes. Local mail capture checks message construction and WordPress-level failure handling.
+Use an authenticated WordPress mail transport and an authorized From address. Submit a staging test for each catalogue and verify that the visitor receives the approved clickable viewer-page link with zero attachments and that Medexos receives the separate notification. Test both general and catalogue-related quotation enquiries and check the relevant inboxes. Local mail capture checks message construction and WordPress-level failure handling.
+
+Viewer pages and their PDFs have public, shareable URLs. The request form emails the viewer address, and it does not grant or restrict access.
 
 ## Rollback
 

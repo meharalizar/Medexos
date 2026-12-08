@@ -290,6 +290,8 @@ function medexos_demo_screen() {
 	$ready = medexos_demo_dependencies();
 	$job = get_option(MEDEXOS_DEMO_JOB);
 	$paused = $job && empty($job['complete']);
+	$manifest = medexos_updater_load_manifest();
+	$total = is_wp_error($manifest) ? 1 : count(medexos_demo_sequence($manifest)) + 1;
 	wp_enqueue_script('medexos-demo', MEDEXOS_CORE_PLUGIN_URL . 'demo-import.js', array(), MEDEXOS_MU_CORE_VERSION, true);
 	wp_localize_script('medexos-demo', 'medexosDemo', array(
 		'url' => admin_url('admin-ajax.php'), 'nonce' => wp_create_nonce('medexos_demo'), 'paused' => (bool) $paused,
@@ -298,7 +300,7 @@ function medexos_demo_screen() {
 	<div class="wrap" id="medexos-demo">
 		<h1>Medexos Setup</h1>
 		<img width="460" style="max-width:100%;height:auto" src="<?php echo esc_url(get_theme_file_uri('assets/medexos-homepage-hero-clean.png')); ?>" alt="Medexos surgical instrument hero artwork">
-		<p>Import 22 Medexos pages, nine reusable Elementor blocks and three shared layouts. On a fresh site, setup also assigns the homepage, menus and site-wide layouts. All catalogue and enquiry forms are built into the pages.</p>
+		<p>Import 29 Medexos pages, including seven dedicated catalogue viewers, plus nine reusable Elementor blocks and three shared layouts. The seven packaged PDFs are registered from the plugin at the current site URL. On a fresh site, setup also assigns the homepage, menus and site-wide layouts. All catalogue and enquiry forms are built into the pages.</p>
 		<p><a href="<?php echo esc_url(home_url('/')); ?>">View website</a> · <a href="<?php echo esc_url(admin_url('themes.php?page=medexos-theme-options')); ?>">Theme Options</a></p>
 		<?php foreach (array('header' => 'Edit Header', 'footer' => 'Edit Footer', 'quality' => 'Edit Quality Layout') as $region => $label) :
 			$id = medexos_get_assigned_layout_id($region);
@@ -316,7 +318,7 @@ function medexos_demo_screen() {
 			<button class="button button-primary" data-medexos="step" <?php disabled(is_wp_error($ready)); ?>><?php echo $paused ? 'Resume import' : 'Import Demo'; ?></button>
 			<button class="button" data-medexos="rollback" <?php disabled(!get_option(MEDEXOS_DEMO_BACKUP)); ?>>Roll back demo</button>
 		</p>
-		<progress id="medexos-demo-progress" value="<?php echo esc_attr(!empty($job['complete']) ? 35 : ($job['done'] ?? 0)); ?>" max="35" style="width: min(100%,30rem)"></progress>
+		<progress id="medexos-demo-progress" value="<?php echo esc_attr(!empty($job['complete']) ? $total : ($job['done'] ?? 0)); ?>" max="<?php echo esc_attr($total); ?>" style="width: min(100%,30rem)"></progress>
 		<p id="medexos-demo-status" role="status" aria-live="polite"><?php if ($paused) { echo 'An unfinished import can be resumed.'; } elseif (!empty($job['complete'])) { echo 'Demo import finished. Open the website to review it.'; } ?></p>
 		<ul id="medexos-demo-plan"></ul>
 	</div>
