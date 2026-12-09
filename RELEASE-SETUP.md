@@ -1,4 +1,4 @@
-# Medexos Surgical 2.0.9 staging setup
+# Medexos Surgical 2.0.10 staging setup
 
 The two installable packages are [Medexos Surgical](dist/medexos-surgical.zip) and [Medexos Core](dist/medexos-core.zip). Core is a regular WordPress plugin. Elementor Free is required for the editable demo. Rank Math Free is optional and activates the SEO integration.
 
@@ -16,10 +16,14 @@ The regular Core ZIP contains all seven PDFs and the PDF.js viewer. Allow at lea
 ## Existing site and legacy plugin migration
 
 1. Make a full database and files backup on staging. Keep copies of the installed theme and old plugin files.
-2. Use the same dashboard upload screens to upload the 2.0.9 theme and regular Core ZIPs. Choose **Replace current with uploaded** for each installed package and verify both remain active. Keep Elementor Free active. Have the host remove the old Medexos MU loader from the must-use plugin directory after taking the backup. Deactivate the legacy Medexos Catalogue Requests and Medexos SEO under **Plugins**, if present. Install or activate the regular Core ZIP. Core displays a notice and leaves conflicting plugins in place until an administrator resolves the conflict.
+2. Use the same dashboard upload screens to upload the 2.0.10 theme and regular Core ZIPs. Confirm WordPress’s replacement prompt for each installed package and verify both remain active. Keep Elementor Free active. Have the host remove the old Medexos MU loader from the must-use plugin directory after taking the backup. Deactivate the legacy Medexos Catalogue Requests and Medexos SEO under **Plugins**, if present. Install or activate the regular Core ZIP. Core displays a notice and leaves conflicting plugins in place until an administrator resolves the conflict.
 3. Run **Appearance → Medexos Setup → Dry run** with replacement unchecked. The importer keeps populated pages, Elementor data, shared layouts, menus, homepage settings, recipient settings, and editorial changes by default. It creates missing demo records. The default also keeps already-imported form widget settings. Existing site menu assignments and theme options stay under administrator control.
 4. To bring selected changes into an edited site, import into a separate staging copy and copy the desired Elementor containers into the existing pages. To replace the matching editorial layouts in bulk, use a backed-up staging copy, select **Replace content and Elementor layouts of matching records in place**, run the dry run, then explicitly confirm the import. Matching posts retain their IDs, slugs, and existing publication status. Review all content before publication.
 5. **Tools → Medexos Release Updater** remains available for page and layout updates with its own dry run and rollback. It does not assign site menus or homepage settings.
+
+### Upgrading an imported 2.0.9 site
+
+Installing 2.0.10 updates the theme styles and plugin code. The default import preserves the Elementor content already saved in WordPress. To apply the restored demo layouts to populated pages and shared layouts, import into a separate staging copy and copy the sections you need. The **Replace content and Elementor layouts of matching records in place** option replaces existing Elementor edits on matching pages and shared layouts while retaining their IDs and slugs. Back up first and use **Roll back demo** to recover the previous saved records if you need to undo that import.
 
 ## Header and footer editing
 

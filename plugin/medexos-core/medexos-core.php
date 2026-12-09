@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Medexos Core
  * Description: Demo import, Elementor layouts and forms, catalogue email, Rank Math support and release updates for Medexos Surgical.
- * Version: 2.0.9
+ * Version: 2.0.10
  * Requires PHP: 7.4
  * Author: Ali Zar
  */
@@ -39,7 +39,7 @@ add_action('plugins_loaded', function () {
 	define('MEDEXOS_CORE_PLUGIN_URL', plugin_dir_url(__FILE__));
 	// These constants also support sites and layouts built with the previous Core.
 	define('MEDEXOS_MU_CORE_LOADED', true);
-	define('MEDEXOS_MU_CORE_VERSION', '2.0.9');
+	define('MEDEXOS_MU_CORE_VERSION', '2.0.10');
 	define('MEDEXOS_MU_CORE_DIR', __DIR__ . '/medexos-core');
 	define('MEDEXOS_MU_CORE_URL', plugins_url('medexos-core', __FILE__));
 
