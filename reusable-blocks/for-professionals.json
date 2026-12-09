@@ -21,41 +21,194 @@
       },
       "elements": [
         {
-          "id": "w00004",
-          "elType": "widget",
-          "widgetType": "medexos-image-content",
+          "id": "sec00010",
+          "elType": "container",
+          "isInner": false,
           "settings": {
-            "variant": "audience_right",
-            "section_heading": "For Professionals",
-            "number_badge": "01",
-            "heading": "Supporting the people who use our instruments.",
-            "body_primary": "Browse our instrument ranges across orthopedic spine, ophthalmic microsurgery, plastic surgery, laryngoscopes, liposuction cannulas, retractor systems, and veterinary implants.",
-            "checklist": [
-              {
-                "_id": "r00001",
-                "text": "Seven specialty product catalogues"
-              },
-              {
-                "_id": "r00002",
-                "text": "Item-code and material reference sheets"
-              },
-              {
-                "_id": "r00003",
-                "text": "Direct specification support"
-              }
-            ],
-            "image": {
-              "id": "",
-              "url": "/wp-content/themes/medexos-surgical/assets/healthcare-professional.jpg"
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
             },
-            "image_alt": "Healthcare professional in clinical coat with stethoscope",
-            "primary_btn_text": "Learn more",
-            "primary_btn_link": {
-              "url": "/for-professionals/"
+            "css_classes": "audience mx-native",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
             },
-            "primary_btn_style": "crimson"
+            "html_tag": "section"
           },
-          "elements": []
+          "elements": [
+            {
+              "id": "w0000f",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "For Professionals",
+                "header_size": "h2",
+                "_css_classes": ""
+              },
+              "elements": []
+            },
+            {
+              "id": "sec0000e",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "audience-panel",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "sec0000d",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "css_classes": "audience-copy",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w00006",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "01",
+                        "header_size": "span",
+                        "_css_classes": "audience-num"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00007",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Supporting the people who use our instruments.",
+                        "header_size": "h3",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00008",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Browse our instrument ranges across orthopedic spine, ophthalmic microsurgery, plastic surgery, laryngoscopes, liposuction cannulas, retractor systems, and veterinary orthopedic implants.</p>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00009",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<ul class=\"checks\"><li>Seven specialty product catalogues</li><li>Item-code and material reference sheets</li><li>Direct specification support</li></ul>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "sec0000b",
+                      "elType": "container",
+                      "isInner": false,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": true
+                        },
+                        "css_classes": "actions mx-native-actions",
+                        "flex_gap": {
+                          "unit": "px",
+                          "size": 0,
+                          "column": "0",
+                          "row": "0",
+                          "isLinked": true
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "w0000a",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "settings": {
+                            "text": "Learn more",
+                            "link": {
+                              "url": "/for-professionals/"
+                            },
+                            "_css_classes": "mx-native-button mx-button-alt"
+                          },
+                          "elements": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "w0000c",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "id": "",
+                      "url": "/wp-content/themes/medexos-surgical/assets/healthcare-professional.jpg",
+                      "alt": "Healthcare professional in clinical coat with stethoscope"
+                    },
+                    "image_size": "full",
+                    "_css_classes": "mx-audience-image"
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
         }
       ]
     }

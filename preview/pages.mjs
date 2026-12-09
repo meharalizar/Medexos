@@ -1,3 +1,4 @@
+import { renderProcurementContent } from './procurement-content.mjs';
 import { BUSINESS, CATALOGUES, CATALOGUE_BY_SLUG, SUPPORTING_GUIDES } from './catalogues-data.mjs';
 
 export { BUSINESS, CATALOGUES, SUPPORTING_GUIDES };
@@ -118,6 +119,70 @@ function renderGuidesStrip() {
 	</div>`;
 }
 
+const PREFOOTER_CREDENTIALS = [
+	{
+		label: 'ISO 9001',
+		scope: 'Quality Management System',
+		img: 'credential-marks/quality-management.svg',
+		alt: 'Illustration of a quality management checklist',
+	},
+	{
+		label: 'ISO 13485',
+		scope: 'Medical Devices QMS',
+		img: 'credential-marks/device-documentation.svg',
+		alt: 'Illustration of medical device documentation',
+	},
+	{
+		label: 'CE Marking',
+		scope: 'Applicable products only',
+		img: 'credential-marks/ce-mark.png',
+		alt: 'CE Marking',
+		isCe: true,
+	},
+	{
+		label: 'SIMAP',
+		scope: 'Association Membership',
+		img: 'credential-marks/simap-logo.png',
+		alt: 'SIMAP',
+	},
+	{
+		label: 'SCCI',
+		scope: 'Chamber Membership',
+		img: 'credential-marks/scci-logo.png',
+		alt: 'SCCI',
+	},
+	{
+		label: 'FDA / cGMP',
+		scope: 'Manufacturing requirements; not FDA approval',
+		img: 'credential-marks/manufacturing-records.svg',
+		alt: 'Illustration of manufacturing records',
+	},
+];
+
+function renderCredentialsStrip() {
+	return `
+	<aside class="mx-credentials" aria-labelledby="mx-credentials-heading">
+		<div class="mx-credentials__inner">
+			<div class="mx-credentials__head">
+				<span class="mx-credentials__kicker">Quality &amp; Compliance</span>
+				<h2 id="mx-credentials-heading">Quality Standards &amp; Memberships</h2>
+			</div>
+			<ul class="mx-credentials__grid">
+				${PREFOOTER_CREDENTIALS.map(
+					(cred) => `
+					<li class="mx-credentials__card">
+						<div class="mx-credentials__logo-stage">
+							<img src="${ASSET}/${cred.img}" alt="${escapeHtml(cred.alt)}" class="${cred.isCe ? 'mx-credentials__img mx-credentials__img--ce' : 'mx-credentials__img'}" loading="lazy" decoding="async">
+						</div>
+						<span class="mx-credentials__label">${escapeHtml(cred.label)}</span>
+						<small class="mx-credentials__scope">${escapeHtml(cred.scope)}</small>
+					</li>`
+				).join('')}
+			</ul>
+		</div>
+	</aside>`;
+}
+
 function renderHeader(currentRoute) {
 	const isHome = currentRoute === '/';
 	const isAbout = currentRoute === '/who-we-are/';
@@ -171,7 +236,7 @@ function renderHeader(currentRoute) {
 			<span>Menu</span>
 		</button>
 
-		<nav aria-label="Primary navigation" id="primary-nav">
+		<nav aria-label="Primary navigation" id="primary-nav" class="mx-primary-nav">
 			<ul class="nav">
 				<li class="${isHome ? 'current-menu-item' : ''}">
 					<a href="/"${isHome ? ' aria-current="page"' : ''}>Home</a>
@@ -804,6 +869,35 @@ export const PAGES = {
 				</div>
 			</section>
 
+			<section class="subpage-section compact">
+				<div class="mx-cert-library">
+					<div class="mx-cert-library-head">
+						<span class="ref-kicker">Documentation Library</span>
+						<h2>Certificates &amp; Supporting Documents</h2>
+						<p>Certificate scans and supporting documents.</p>
+					</div>
+					<div class="mx-cert-grid">
+						${[
+							['ISO 9001 Certificate', 'Quality management system certificate'],
+							['ISO 13485 Certificate', 'Medical devices quality management system certificate'],
+							['CE Declaration of Conformity', 'Product conformity documentation'],
+							['SIMAP Membership', 'Association membership document'],
+							['SCCI Membership', 'Chamber membership document'],
+							['FDA / cGMP', 'Supporting manufacturing documentation'],
+						]
+							.map(
+								([title, desc]) => `
+							<article class="mx-cert-card">
+								<img src="${ASSET}/certificates/certificate-placeholder.svg" alt="${escapeHtml(title)} document placeholder" loading="lazy">
+								<h3>${escapeHtml(title)}</h3>
+								<p>${escapeHtml(desc)}</p>
+							</article>`
+							)
+							.join('')}
+					</div>
+				</div>
+			</section>
+
 			${renderContactBand('Need product specifications or compliance documentation?', 'Send your shortlisted item codes and destination market to receive direct documentation guidance from Medexos.')}`;
 		},
 	},
@@ -1258,6 +1352,8 @@ export const CATALOGUE_PAGES = Object.fromEntries(
 					</ol>
 				</section>
 
+				${renderProcurementContent(cat.slug, escapeHtml, ARROW_SVG)}
+
 				<section class="subpage-section compact" id="request-catalogue">
 					<div class="catalogue-action-grid">
 						<div class="catalogue-detail-panel">
@@ -1377,6 +1473,8 @@ export const GUIDE_PAGES = Object.fromEntries(
 					</article>
 				</section>
 
+				${renderProcurementContent(guide.slug, escapeHtml, ARROW_SVG)}
+
 				${renderContactBand()}`;
 			},
 		},
@@ -1426,6 +1524,8 @@ ${renderHeader(route)}
 <main id="main" class="wrap">
 ${page.renderBody()}
 </main>
+
+${renderCredentialsStrip()}
 
 ${renderFooter()}
 

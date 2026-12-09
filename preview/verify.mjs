@@ -2,6 +2,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { PROCUREMENT_CONTENT } from './procurement-content.mjs';
 import {
 	BUSINESS,
 	PAGES,
@@ -41,6 +42,8 @@ const CUSTOM_WIDGET_FILES = [
 	'widget-catalogue-detail.php',
 	'widget-request-catalogue-form.php',
 	'widget-contact-details.php',
+	'widget-enquiry-form.php',
+	'widget-catalogue-viewer.php',
 	'widget-feature-cards.php',
 	'widget-image-content.php',
 	'widget-procurement-steps.php',
@@ -68,7 +71,8 @@ const REQUIRED_FILES = [
 	'medexos-surgical/index.php',
 	'medexos-surgical/inc/theme-options.php',
 	'medexos-surgical/inc/widgets.php',
-	'medexos-surgical/inc/mu-installer.php',
+	'plugin/medexos-core/medexos-core.php',
+	'mu-plugins/medexos-core/demo-importer.php',
 	'medexos-surgical/templates/elementor-full-width.php',
 	'medexos-surgical/assets/reference-layout.css',
 	'medexos-surgical/assets/menu.js',
@@ -87,7 +91,7 @@ const REQUIRED_FILES = [
 	...CATALOGUES.map((item) => `mu-plugins/medexos-core/assets/covers/${item.coverFile}`),
 	...REUSABLE_BLOCK_FILES.map((f) => `reusable-blocks/${f}`),
 	'dist/medexos-surgical.zip',
-	'dist/medexos-mu-plugins.zip',
+	'dist/medexos-core.zip',
 	'dist/medexos-reusable-blocks.zip',
 	'dist/medexos-pages-import.xml',
 	'dist/medexos-theme-options.json',
@@ -147,7 +151,7 @@ async function verify() {
 		}
 	}
 
-	// Verify WXR XML parses cleanly with Python ElementTree and contains all 22 pages + 9 blocks + 2 shared layouts
+	// Verify WXR XML parses cleanly with Python ElementTree and contains all 29 pages + 9 blocks + 3 shared layouts
 	const wxrCheck = execFileSync(
 		'python3',
 		[
@@ -178,11 +182,11 @@ for it in items:
         blocks.append(slug)
     elif pt == 'medexos_layout':
         layouts.append(slug)
-assert len(pages) == 22, f'Expected 22 pages in WXR, got {len(pages)}'
+assert len(pages) == 29, f'Expected 29 pages in WXR, got {len(pages)}'
 assert len(blocks) == 9, f'Expected 9 reusable blocks in WXR, got {len(blocks)}'
-assert len(layouts) == 2, f'Expected 2 shared layouts in WXR, got {len(layouts)}'
+assert len(layouts) == 3, f'Expected 3 shared layouts in WXR, got {len(layouts)}'
 drafts = sorted(s for s, st in pages if st == 'draft')
-assert drafts == [], f'Expected all 22 staging pages published, got drafts: {drafts}'
+assert drafts == [], f'Expected all 29 staging pages published, got drafts: {drafts}'
 published_slugs = {s for s, st in pages if st == 'publish'}
 for req_legal in ('legal-notice', 'privacy-policy', 'terms-and-conditions'):
     assert req_legal in published_slugs, f'Expected {req_legal} published in staging WXR'
@@ -193,12 +197,42 @@ print(json.dumps({'pages': len(pages), 'blocks': len(blocks), 'layouts': len(lay
 	);
 	JSON.parse(wxrCheck.trim());
 
-	// Verify pages-manifest.json matches all 22 pages + 9 blocks + 2 layouts
+	// Verify pages-manifest.json matches all 29 pages + 9 blocks + 2 layouts
 	const manifest = JSON.parse(
 		await fs.readFile(path.join(rootDir, 'mu-plugins', 'medexos-core', 'release-data', 'pages-manifest.json'), 'utf-8')
 	);
-	if (manifest.pages.length !== 22 || manifest.reusable_blocks.length !== 9 || manifest.shared_layouts.length !== 2) {
+	if (manifest.pages.length !== 29 || manifest.reusable_blocks.length !== 9 || manifest.shared_layouts.length !== 3) {
 		throw new Error('pages-manifest.json count mismatch');
+	}
+
+	for (const catalogue of CATALOGUES) {
+		const slug = `${catalogue.slug}-catalogue-viewer`;
+		const page = manifest.pages.find((entry) => entry.slug === slug && entry.is_viewer);
+		if (!page?.elementor_data.some((section) => section.elements.some((widget) => widget.widgetType === 'medexos-catalogue-viewer'))) {
+			throw new Error(`Missing dedicated Elementor viewer for ${catalogue.slug}`);
+		}
+		const filename = new URL(catalogue.pdfUrl).pathname.split('/').pop();
+		const pdf = await fs.readFile(path.join(rootDir, 'mu-plugins/medexos-core/assets/pdf', filename));
+		if (pdf.subarray(0, 5).toString() !== '%PDF-') {
+			throw new Error(`Invalid catalogue PDF header: ${filename}`);
+		}
+	}
+
+	for (const [slug, [title, cards]] of Object.entries(PROCUREMENT_CONTENT)) {
+		const page = manifest.pages.find((entry) => entry.slug === slug);
+		const route = slug === 'home' ? '/' : `/${slug}/`;
+		const widgets = function flatten(nodes) {
+			return nodes.flatMap((node) => [node, ...flatten(node.elements || [])]);
+		}(page?.elementor_data || []);
+		const expectedHeadings = [title, ...cards.map(([heading]) => heading)];
+		for (const heading of expectedHeadings) {
+			if (!widgets.some((widget) => widget.widgetType === 'heading' && widget.settings.title === heading)) {
+				throw new Error(`${slug} is missing the native Heading widget for "${heading}"`);
+			}
+		}
+		if (!renderPageHtml(route)?.includes(title)) {
+			throw new Error(`${route} is missing the new procurement section in the static preview`);
+		}
 	}
 
 	// Verify exact approved hero across front-page.php, home.json, and homepage preview
@@ -213,8 +247,12 @@ print(json.dumps({'pages': len(pages), 'blocks': len(blocks), 'layouts': len(lay
 	}
 
 	const homeTemplateRaw = await fs.readFile(path.join(rootDir, 'elementor-templates', 'home.json'), 'utf-8');
-	if (!homeTemplateRaw.includes('"widgetType": "medexos-hero"') || !homeTemplateRaw.includes('"use_global_hero": "yes"')) {
-		throw new Error('elementor-templates/home.json must use custom medexos-hero widget with global clean hero default');
+	if (
+		!homeTemplateRaw.includes('mx-native-hero') ||
+		!homeTemplateRaw.includes('medexos-homepage-hero-clean.png') ||
+		!homeTemplateRaw.includes('MEDEXOS.<span>')
+	) {
+		throw new Error('The home template must use the editable hero, restored MEDEXOS headline markup, and approved clean image');
 	}
 
 	const homePreviewHtml = renderPageHtml('/');
@@ -223,6 +261,23 @@ print(json.dumps({'pages': len(pages), 'blocks': len(blocks), 'layouts': len(lay
 	}
 	if (homePreviewHtml.includes('medexos-homepage-hero.jpg') || homePreviewHtml.includes('Code_Generated_Image')) {
 		throw new Error('Homepage preview must not reference legacy hero images');
+	}
+	if (homePreviewHtml.includes('Start with the right catalogue')) {
+		throw new Error('Homepage preview must not append bolted-on procurement guidance below Contact CTA');
+	}
+
+	// Verify restored Quality template & Documentation Library
+	const qualityTemplateRaw = await fs.readFile(path.join(rootDir, 'elementor-templates', 'quality.json'), 'utf-8');
+	if (!qualityTemplateRaw.includes('quote-band') || !qualityTemplateRaw.includes('mx-cert-library')) {
+		throw new Error('elementor-templates/quality.json must contain quote-band and mx-cert-library sections');
+	}
+
+	// Verify 6 editable pre-footer Quality cards template
+	const sharedQualityRaw = await fs.readFile(path.join(rootDir, 'elementor-templates', 'quality-cards-section.json'), 'utf-8');
+	for (const label of ['ISO 9001', 'ISO 13485', 'CE Marking', 'SIMAP', 'SCCI', 'FDA / cGMP']) {
+		if (!sharedQualityRaw.includes(label)) {
+			throw new Error(`quality-cards-section.json missing card "${label}"`);
+		}
 	}
 
 	// Verify all 22 rendered preview HTML routes
@@ -247,6 +302,13 @@ print(json.dumps({'pages': len(pages), 'blocks': len(blocks), 'layouts': len(lay
 		) {
 			throw new Error(`Header social links, Catalogue Downloads, or WhatsApp CTA missing on ${route}`);
 		}
+		if (
+			!html.includes('class="mx-credentials"') ||
+			!html.includes('Quality Standards &amp; Memberships') ||
+			!html.includes('FDA / cGMP')
+		) {
+			throw new Error(`Pre-footer 6-card Quality strip missing on ${route}`);
+		}
 
 		// Verify buying guides are excluded from BOTH header and footer menus (content remains intact)
 		const headerMatch = html.match(/<div class="mx-site-header-shell[\s\S]*?<\/header>\s*<\/div>/);
@@ -263,6 +325,12 @@ print(json.dumps({'pages': len(pages), 'blocks': len(blocks), 'layouts': len(lay
 			}
 		}
 
+		if (route === '/quality/') {
+			if (!html.includes('class="quote-band"') || !html.includes('class="mx-cert-library"')) {
+				throw new Error('Quality page preview missing quote-band or mx-cert-library');
+			}
+		}
+
 		if (route === '/contact/') {
 			if (
 				!html.includes('Muhammad Omer') ||
@@ -270,6 +338,7 @@ print(json.dumps({'pages': len(pages), 'blocks': len(blocks), 'layouts': len(lay
 				!html.includes('muhammad-omer-portrait.png') ||
 				!html.includes('medexos-map-placeholder.png') ||
 				!html.includes('mx-owner-brand-logo') ||
+				!html.includes('quote-action-list') ||
 				html.includes('Open in Google Maps') ||
 				html.includes('maps.google.com')
 			) {
@@ -320,7 +389,7 @@ print(json.dumps({'pages': len(pages), 'blocks': len(blocks), 'layouts': len(lay
 	}
 
 	// Verify installable ZIP packages cleanly exclude preview/ and node_modules/
-	for (const zipRel of ['dist/medexos-surgical.zip', 'dist/medexos-mu-plugins.zip', 'dist/medexos-reusable-blocks.zip']) {
+	for (const zipRel of ['dist/medexos-surgical.zip', 'dist/medexos-core.zip', 'dist/medexos-reusable-blocks.zip']) {
 		const listing = execFileSync('python3', ['-m', 'zipfile', '-l', path.join(rootDir, zipRel)], {
 			encoding: 'utf-8',
 		});
@@ -328,6 +397,34 @@ print(json.dumps({'pages': len(pages), 'blocks': len(blocks), 'layouts': len(lay
 			throw new Error(`${zipRel} must not contain preview/ or node_modules/ files`);
 		}
 	}
+
+	// Check the archives against their respective source trees and against each other.
+	execFileSync('python3', ['-c', `
+from pathlib import Path
+from zipfile import ZipFile
+
+def files_at(root, excluded=()):
+    root = Path(root)
+    return {
+        file.relative_to(root).as_posix(): file.read_bytes()
+        for file in root.rglob('*') if file.is_file() and not any(part in excluded for part in file.relative_to(root).parts)
+    }
+
+def packaged(path, prefix=''):
+    with ZipFile(path) as archive:
+        return {
+            entry.filename[len(prefix):]: archive.read(entry)
+            for entry in archive.infolist()
+            if not entry.is_dir() and entry.filename.startswith(prefix)
+        }
+
+core = {**files_at('plugin/medexos-core'), **{
+    'medexos-core/' + path: contents for path, contents in files_at('mu-plugins/medexos-core').items()
+}}
+assert core == packaged('dist/medexos-core.zip', 'medexos-core/'), 'Regular Core ZIP differs from source'
+assert files_at('medexos-surgical', ['medexos-homepage-hero.jpg', 'mu-bundle', 'mu-installer.php']) == packaged('dist/medexos-surgical.zip', 'medexos-surgical/'), 'Theme ZIP differs from source'
+assert files_at('reusable-blocks') == packaged('dist/medexos-reusable-blocks.zip'), 'Reusable block ZIP differs from source'
+`], { cwd: rootDir, stdio: 'inherit' });
 
 	// Verify medexos-surgical/functions.php excludes buying guides from header/footer fallback menus
 	const functionsPhp = await fs.readFile(path.join(rootDir, 'medexos-surgical', 'functions.php'), 'utf-8');
@@ -360,7 +457,7 @@ print(json.dumps({'pages': len(pages), 'blocks': len(blocks), 'layouts': len(lay
 	}
 
 	console.log(
-		`Verified ${REQUIRED_FILES.length} release artifacts, WXR import (22 pages + 9 reusable blocks + 2 shared layouts), 10 custom Elementor widgets, ${allRoutes.length} preview routes (${Object.keys(PAGES).length} site + ${Object.keys(CATALOGUE_PAGES).length} commercial catalogues + ${Object.keys(GUIDE_PAGES).length} guides), ${internalLinkChecks} internal links, and ${assetChecks} assets.`
+		`Verified ${REQUIRED_FILES.length} release artifacts, WXR import (29 pages + 9 reusable blocks + 3 shared layouts), 12 custom Elementor widgets, ${allRoutes.length} preview routes (${Object.keys(PAGES).length} site + ${Object.keys(CATALOGUE_PAGES).length} commercial catalogues + ${Object.keys(GUIDE_PAGES).length} guides), ${internalLinkChecks} internal links, and ${assetChecks} assets.`
 	);
 }
 

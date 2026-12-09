@@ -122,7 +122,7 @@ if (!function_exists('medexos_catalogues')) {
 				'pdf'             => 'Laryngoscope-Catalogue.pdf',
 				'pdf_url'         => 'https://medexossurgical.com/wp-content/uploads/2026/11/Laryngoscope-Catalogue.pdf',
 				'cover'           => 'covers/laryngoscopes.jpg',
-				'pages_count'     => 'Diagnostic & Airway edition',
+				'pages_count'     => '14-page edition',
 				'code_series'     => 'MLY-100 to MLY-700',
 				'description'     => 'AISI 304 stainless steel ISO 7376 compatible Macintosh, Miller, and McCoy Flexi-Tip laryngoscope blades, handles, and sets in LED, Halogen, and Fiber Optic.',
 				'seo_title'       => 'Fiber Optic Laryngoscopes Supplier & Bulk Catalogue | Medexos',
@@ -148,7 +148,7 @@ if (!function_exists('medexos_catalogues')) {
 				'pdf'             => 'Liposuction-Cannulas-Accessories-Catalogue.pdf',
 				'pdf_url'         => 'https://medexossurgical.com/wp-content/uploads/2026/11/Liposuction-Cannulas-Accessories-Catalogue.pdf',
 				'cover'           => 'covers/liposuction-cannulas-accessories.jpg',
-				'pages_count'     => '38-page edition',
+				'pages_count'     => '43-page edition',
 				'code_series'     => 'MLC-01 to MLC-206+',
 				'description'     => 'Infiltration cannulas, Stevens and Cobra style suction cannulas, power grip handles, and Luer Lock, Super Luer Lock, Threaded, and 60cc Smart Hub connectors.',
 				'seo_title'       => 'Liposuction Cannulas Wholesale Supplier & Catalogue | Medexos',
@@ -277,15 +277,16 @@ function medexos_core_get_approved_pdf_url($slug) {
 		return '';
 	}
 
-	// Optional admin override stored in WordPress options (validated as HTTPS/HTTP URL).
+	// These URLs are sent in email, so validating them must not depend on server DNS.
 	$override = trim((string) get_option('medexos_pdf_' . $slug, ''));
-	if ($override !== '' && wp_http_validate_url($override)) {
+	$parts = wp_parse_url($override);
+	if (filter_var($override, FILTER_VALIDATE_URL) && in_array($parts['scheme'] ?? '', array('https', 'http'), true) && !isset($parts['user'])) {
 		return $override;
 	}
 
 	// Default verified server-side URL from catalogue-links.json.
 	$default_url = isset($all[$slug]['pdf_url']) ? trim((string) $all[$slug]['pdf_url']) : '';
-	if ($default_url !== '' && wp_http_validate_url($default_url)) {
+	if ($default_url !== '') {
 		return $default_url;
 	}
 

@@ -66,3 +66,42 @@ class Medexos_Core_Elementor {
 		}
 	}
 }
+
+/**
+ * Resolve packaged media on the actual installation without changing editor data.
+ * A chosen Media Library image or edited external URL takes precedence.
+ */
+add_filter('elementor/frontend/builder_content_data', 'medexos_core_resolve_packaged_media');
+
+function medexos_core_resolve_packaged_media($elements) {
+	foreach ($elements as &$element) {
+		if (!empty($element['elements'])) {
+			$element['elements'] = medexos_core_resolve_packaged_media($element['elements']);
+		}
+
+		$image = $element['settings']['image'] ?? array();
+		$url = $image['url'] ?? '';
+		if (!empty($image['id']) || !is_string($url)) {
+			continue;
+		}
+
+		$theme_prefix = '/wp-content/themes/medexos-surgical/assets/';
+		$cover_prefix = '/wp-content/mu-plugins/medexos-core/assets/covers/';
+		if (strpos($url, $theme_prefix) === 0) {
+			$file = substr($url, strlen($theme_prefix));
+			$element['settings']['image']['url'] = get_template_directory_uri() . '/assets/' . $file;
+			if (
+				$file === 'medexos-homepage-hero-clean.png' &&
+				strpos($element['settings']['_css_classes'] ?? '', 'mx-native-hero-image') !== false &&
+				function_exists('medexos_hero_image_data')
+			) {
+				$hero = medexos_hero_image_data();
+				$element['settings']['image']['url'] = $hero['url'];
+				$element['settings']['image']['alt'] = $hero['alt'];
+			}
+		} elseif (strpos($url, $cover_prefix) === 0) {
+			$element['settings']['image']['url'] = MEDEXOS_MU_CORE_URL . '/assets/covers/' . basename($url);
+		}
+	}
+	return $elements;
+}

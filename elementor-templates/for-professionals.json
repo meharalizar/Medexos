@@ -4,7 +4,7 @@
   "type": "page",
   "content": [
     {
-      "id": "sec00005",
+      "id": "sec0000a",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -17,54 +17,1117 @@
           "bottom": "0",
           "left": "0",
           "isLinked": true
-        }
+        },
+        "css_classes": "page-hero mx-native",
+        "flex_gap": {
+          "unit": "px",
+          "size": 0,
+          "column": "0",
+          "row": "0",
+          "isLinked": true
+        },
+        "html_tag": "section"
       },
       "elements": [
         {
-          "id": "w00004",
-          "elType": "widget",
-          "widgetType": "medexos-image-content",
+          "id": "sec00008",
+          "elType": "container",
+          "isInner": false,
           "settings": {
-            "variant": "audience_right",
-            "section_heading": "For Healthcare & Veterinary Professionals",
-            "number_badge": "01",
-            "heading": "Clinical clarity across seven specialist instrument catalogues.",
-            "body_primary": "Medexos supports surgeons, clinic managers, operating-room procurement staff, and veterinary orthopedic teams with clearly coded catalogues and direct specification assistance.",
-            "checklist": [
-              {
-                "_id": "r00001",
-                "text": "Fast PDF catalogue delivery to your inbox"
-              },
-              {
-                "_id": "r00002",
-                "text": "Exact dimensions, edge tiers, and hub specifications"
-              },
-              {
-                "_id": "r00003",
-                "text": "Compatibility checks for retractor blades and bone screws"
-              }
-            ],
-            "image": {
-              "id": "",
-              "url": "/wp-content/themes/medexos-surgical/assets/healthcare-professional.jpg"
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
             },
-            "image_alt": "Healthcare professional reviewing Medexos clinical instrumentation",
-            "primary_btn_text": "Browse All 7 Catalogues",
-            "primary_btn_link": {
-              "url": "/portfolio/"
-            },
-            "primary_btn_style": "crimson",
-            "secondary_btn_text": "Ask a Specification Question",
-            "secondary_btn_link": {
-              "url": "/contact/"
+            "css_classes": "page-hero-copy",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
             }
           },
+          "elements": [
+            {
+              "id": "w00003",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<nav class=\"breadcrumb\" aria-label=\"Breadcrumb\"><a href=\"/\">Home</a><span aria-hidden=\"true\">/</span><span aria-current=\"page\">For Professionals</span></nav>",
+                "_css_classes": "mx-native-breadcrumb"
+              },
+              "elements": []
+            },
+            {
+              "id": "w00004",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "For Healthcare & Veterinary Professionals",
+                "header_size": "span",
+                "_css_classes": "ref-kicker"
+              },
+              "elements": []
+            },
+            {
+              "id": "w00005",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Instruments built around clinical requirements.",
+                "header_size": "h1",
+                "_css_classes": ""
+              },
+              "elements": []
+            },
+            {
+              "id": "w00006",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Explore seven specialty surgical catalogues covering human healthcare and veterinary orthopedic procedures, review exact item dimensions and edge grades, and request specification details directly from Medexos.</p>",
+                "_css_classes": "page-hero-lead"
+              },
+              "elements": []
+            },
+            {
+              "id": "sec00007",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "actions mx-native-actions",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "w00001",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Catalogue downloads",
+                    "link": {
+                      "url": "/portfolio/"
+                    },
+                    "_css_classes": "mx-native-button mx-button-navy"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00002",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Request product info",
+                    "link": {
+                      "url": "/contact/?enquiry=specification"
+                    },
+                    "_css_classes": "mx-native-button mx-button-white"
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w00009",
+          "elType": "widget",
+          "widgetType": "image",
+          "settings": {
+            "image": {
+              "id": "",
+              "url": "/wp-content/themes/medexos-surgical/assets/healthcare-professional.jpg",
+              "alt": "Healthcare professional in clinical coat with stethoscope"
+            },
+            "image_size": "full",
+            "_css_classes": "page-hero-media"
+          },
           "elements": []
         }
       ]
     },
     {
-      "id": "sec0000d",
+      "id": "sec0001e",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        },
+        "css_classes": "subpage-section mx-native",
+        "flex_gap": {
+          "unit": "px",
+          "size": 0,
+          "column": "0",
+          "row": "0",
+          "isLinked": true
+        },
+        "html_tag": "section"
+      },
+      "elements": [
+        {
+          "id": "w0001b",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Clinical enquiry workflow",
+            "header_size": "span",
+            "_css_classes": "ref-kicker"
+          },
+          "elements": []
+        },
+        {
+          "id": "w0001c",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Four clear steps from specialty selection to instrument delivery.",
+            "header_size": "h2",
+            "_css_classes": ""
+          },
+          "elements": []
+        },
+        {
+          "id": "sec0001d",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "css_classes": "steps-grid",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "sec0000e",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "surface-card",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "w0000b",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "01",
+                    "header_size": "div",
+                    "_css_classes": "surface-card-num"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0000c",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Select Specialty",
+                    "header_size": "h3",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0000d",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Open the matching catalogue page for orthopedic spine, ophthalmic, airway, aesthetic, retractor, or veterinary sets.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "sec00012",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "surface-card",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "w0000f",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "02",
+                    "header_size": "div",
+                    "_css_classes": "surface-card-num"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00010",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Inspect Codes",
+                    "header_size": "h3",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00011",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Request the approved PDF catalogue by email and verify bite sizes, tip widths, hub fittings, or blade profiles.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "sec00016",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "surface-card",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "w00013",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "03",
+                    "header_size": "div",
+                    "_css_classes": "surface-card-num"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00014",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Confirm Variants",
+                    "header_size": "h3",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00015",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Check straight vs. curved tips, edge tiers (Supercut / TC), locking options, and compatibility in writing.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "sec0001a",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "surface-card",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "w00017",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "04",
+                    "header_size": "div",
+                    "_css_classes": "surface-card-num"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00018",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Request Quotation",
+                    "header_size": "h3",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00019",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Submit your itemized reference list via our Contact page or WhatsApp for a written quotation and documentation pack.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec00048",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        },
+        "css_classes": "subpage-section compact mx-native",
+        "flex_gap": {
+          "unit": "px",
+          "size": 0,
+          "column": "0",
+          "row": "0",
+          "isLinked": true
+        },
+        "html_tag": "section"
+      },
+      "elements": [
+        {
+          "id": "w00044",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Specialty catalogue directory",
+            "header_size": "span",
+            "_css_classes": "ref-kicker"
+          },
+          "elements": []
+        },
+        {
+          "id": "w00045",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Explore all seven clinical & veterinary ranges.",
+            "header_size": "h2",
+            "_css_classes": ""
+          },
+          "elements": []
+        },
+        {
+          "id": "sec00046",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "css_classes": "disciplines-grid",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "sec00025",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "discipline-item",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "w00021",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "MRP / MRQ / MRE / MRG / 3003",
+                    "header_size": "span",
+                    "_css_classes": "spec-series-code"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00022",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Orthopedic Spinal Instruments",
+                    "header_size": "h3",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00023",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Kerrison bone punches, cervical laminectomy punches, 130° curved foramenotomy punches, and Ferris-Smith spinal disc rongeurs across 18 cm, 20 cm, and 23 cm shafts.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00024",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Open catalogue page",
+                    "link": {
+                      "url": "/orthopedic-spinal-instruments/"
+                    },
+                    "_css_classes": "mx-native-button mx-button-link"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "sec0002a",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "discipline-item",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "w00026",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "MTA / MTB / MTC / MTD / MTP / MTN",
+                    "header_size": "span",
+                    "_css_classes": "spec-series-code"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00027",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Ophthalmic Instruments",
+                    "header_size": "h3",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00028",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Titanium micro-ophthalmic tying and toothed forceps, corneal suturing and capsulorhexis forceps, IOL forceps, prechoppers, Castroviejo and Barraquer needle holders, and conjunctiva scissors.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00029",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Open catalogue page",
+                    "link": {
+                      "url": "/ophthalmic-instruments/"
+                    },
+                    "_css_classes": "mx-native-button mx-button-link"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "sec0002f",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "discipline-item",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "w0002b",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "MLY-100 to MLY-700",
+                    "header_size": "span",
+                    "_css_classes": "spec-series-code"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0002c",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Laryngoscopes",
+                    "header_size": "h3",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0002d",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>AISI 304 stainless steel ISO 7376 compatible Macintosh, Miller, and McCoy Flexi-Tip laryngoscope blades, autoclavable LED/Halogen/Fiber Optic handles, and 3- or 4-blade sets.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0002e",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Open catalogue page",
+                    "link": {
+                      "url": "/laryngoscopes/"
+                    },
+                    "_css_classes": "mx-native-button mx-button-link"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "sec00034",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "discipline-item",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "w00030",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "MLC-01 to MLC-206+",
+                    "header_size": "span",
+                    "_css_classes": "spec-series-code"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00031",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Liposuction Cannulas & Accessories",
+                    "header_size": "h3",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00032",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Tumescent infiltration cannulas, Stevens and Cobra suction/harvesting cannulas, fixed power-grip and threaded handles, and Luer Lock, Super Luer Lock, Threaded, and 60cc Smart Hub connectors.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00033",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Open catalogue page",
+                    "link": {
+                      "url": "/liposuction-cannulas-accessories/"
+                    },
+                    "_css_classes": "mx-native-button mx-button-link"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "sec00039",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "discipline-item",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "w00035",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "MPC / MPS / MPJ / MPAM / MPAN",
+                    "header_size": "span",
+                    "_css_classes": "spec-series-code"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00036",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Plastic Surgery Instruments",
+                    "header_size": "h3",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00037",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Comprehensive 135-page plastic and reconstructive surgery catalogue covering Standard, Supercut, Tungsten Carbide (TC), and Supercut Plus scissors, TC needle holders, forceps, osteotomes, and rhinoplasty/brow-lift instruments.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00038",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Open catalogue page",
+                    "link": {
+                      "url": "/plastic-surgery-instruments/"
+                    },
+                    "_css_classes": "mx-native-button mx-button-link"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "sec0003e",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "discipline-item",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "w0003a",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Medexos Retractor Series",
+                    "header_size": "span",
+                    "_css_classes": "spec-series-code"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0003b",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Retractor Systems",
+                    "header_size": "h3",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0003c",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Self-retaining surgical retractor frames, ratcheted spreader arms, articulated wing-nut and cam-lock blade holders, interchangeable blades, and complete theatre sets or spare parts.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0003d",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Open catalogue page",
+                    "link": {
+                      "url": "/retractor-systems/"
+                    },
+                    "_css_classes": "mx-native-button mx-button-link"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "sec00043",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "discipline-item",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "w0003f",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "MI-TTAC / MI-TTAP / MI-STP / MI-CL",
+                    "header_size": "span",
+                    "_css_classes": "spec-series-code"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00040",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Veterinary Orthopedic Implants",
+                    "header_size": "h3",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00041",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Titanium Standard and Cut-to-Length TTA cages, TTA plates and forks, break-off bone anchors, tubular, buttress and angled blade plates, Caspar cervical plates, and 3.0 mm/3.5 mm bone screws.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00042",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Open catalogue page",
+                    "link": {
+                      "url": "/veterinary-orthopedic-implants/"
+                    },
+                    "_css_classes": "mx-native-button mx-button-link"
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec00047",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "css_classes": "actions mx-native-actions",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "w0001f",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Open Catalogue Hub",
+                "link": {
+                  "url": "/portfolio/"
+                },
+                "_css_classes": "mx-native-button mx-button-navy"
+              },
+              "elements": []
+            },
+            {
+              "id": "w00020",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Read Surgical Buying Guide",
+                "link": {
+                  "url": "/surgical-instrument-buying-guide/"
+                },
+                "_css_classes": "mx-native-button mx-button-white"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec0004a",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -81,172 +1144,234 @@
       },
       "elements": [
         {
-          "id": "w0000c",
-          "elType": "widget",
-          "widgetType": "medexos-feature-cards",
+          "id": "sec00068",
+          "elType": "container",
+          "isInner": false,
           "settings": {
-            "kicker": "Clinical Specialties Supported",
-            "heading": "Jump Directly to Your Discipline",
-            "columns": "3",
-            "columns_tablet": "2",
-            "columns_mobile": "1",
-            "cards": [
-              {
-                "_id": "r00006",
-                "tag": "01 · 13-page edition",
-                "title": "Orthopedic Spinal Instruments",
-                "description": "Kerrison bone punches, cervical laminectomy punches, 130° curved foramenotomy punches, and Ferris-Smith spinal disc rongeurs across 18 cm, 20 cm, and 23 cm shafts.",
-                "link_label": "Open Catalogue Page",
-                "link_url": {
-                  "url": "/orthopedic-spinal-instruments/"
-                }
-              },
-              {
-                "_id": "r00007",
-                "tag": "02 · 62-page edition",
-                "title": "Ophthalmic Instruments",
-                "description": "Titanium micro-ophthalmic tying and toothed forceps, corneal suturing and capsulorhexis forceps, IOL forceps, prechoppers, Castroviejo and Barraquer needle holders, and conjunctiva scissors.",
-                "link_label": "Open Catalogue Page",
-                "link_url": {
-                  "url": "/ophthalmic-instruments/"
-                }
-              },
-              {
-                "_id": "r00008",
-                "tag": "03 · Diagnostic & Airway edition",
-                "title": "Laryngoscopes",
-                "description": "AISI 304 stainless steel ISO 7376 compatible Macintosh, Miller, and McCoy Flexi-Tip laryngoscope blades, autoclavable LED/Halogen/Fiber Optic handles, and 3- or 4-blade sets.",
-                "link_label": "Open Catalogue Page",
-                "link_url": {
-                  "url": "/laryngoscopes/"
-                }
-              },
-              {
-                "_id": "r00009",
-                "tag": "04 · 38-page edition",
-                "title": "Liposuction Cannulas & Accessories",
-                "description": "Tumescent infiltration cannulas, Stevens and Cobra suction/harvesting cannulas, fixed power-grip and threaded handles, and Luer Lock, Super Luer Lock, Threaded, and 60cc Smart Hub connectors.",
-                "link_label": "Open Catalogue Page",
-                "link_url": {
-                  "url": "/liposuction-cannulas-accessories/"
-                }
-              },
-              {
-                "_id": "r0000a",
-                "tag": "05 · 135-page edition",
-                "title": "Plastic Surgery Instruments",
-                "description": "Comprehensive 135-page plastic and reconstructive surgery catalogue covering Standard, Supercut, Tungsten Carbide (TC), and Supercut Plus scissors, TC needle holders, forceps, osteotomes, and rhinoplasty/brow-lift instruments.",
-                "link_label": "Open Catalogue Page",
-                "link_url": {
-                  "url": "/plastic-surgery-instruments/"
-                }
-              },
-              {
-                "_id": "r0000b",
-                "tag": "06 · 18-page edition",
-                "title": "Retractor Systems",
-                "description": "Self-retaining surgical retractor frames, ratcheted spreader arms, articulated wing-nut and cam-lock blade holders, interchangeable blades, and complete theatre sets or spare parts.",
-                "link_label": "Open Catalogue Page",
-                "link_url": {
-                  "url": "/retractor-systems/"
-                }
-              }
-            ]
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "css_classes": "ref-contact mx-native",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            },
+            "html_tag": "section",
+            "_element_id": "contact"
           },
-          "elements": []
-        }
-      ]
-    },
-    {
-      "id": "sec00013",
-      "elType": "container",
-      "isInner": false,
-      "settings": {
-        "content_width": "full",
-        "flex_direction": "column",
-        "padding": {
-          "unit": "px",
-          "top": "0",
-          "right": "0",
-          "bottom": "0",
-          "left": "0",
-          "isLinked": true
-        }
-      },
-      "elements": [
-        {
-          "id": "w00012",
-          "elType": "widget",
-          "widgetType": "medexos-procurement-steps",
-          "settings": {
-            "kicker": "Clinical Buying Workflow",
-            "heading": "How Clinics & Hospitals Request Quotes",
-            "columns": "4",
-            "columns_tablet": "2",
-            "columns_mobile": "1",
-            "steps": [
-              {
-                "_id": "r0000e",
-                "step_code": "STEP 01",
-                "title": "Request Specialty PDF",
-                "description": "Select your specialty catalogue and receive the approved PDF download link automatically."
+          "elements": [
+            {
+              "id": "sec00067",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "ref-contact-panel",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                }
               },
-              {
-                "_id": "r0000f",
-                "step_code": "STEP 02",
-                "title": "Shortlist Item Codes",
-                "description": "Note reference codes, shaft lengths, tip profiles, or tray quantities."
-              },
-              {
-                "_id": "r00010",
-                "step_code": "STEP 03",
-                "title": "Confirm Variants & Docs",
-                "description": "Verify lock mechanisms, edge grades, and required product records in writing."
-              },
-              {
-                "_id": "r00011",
-                "step_code": "STEP 04",
-                "title": "Receive Written Quote",
-                "description": "Compare clear line-item pricing and estimated lead times before ordering."
-              }
-            ]
-          },
-          "elements": []
-        }
-      ]
-    },
-    {
-      "id": "sec00015",
-      "elType": "container",
-      "isInner": false,
-      "settings": {
-        "content_width": "full",
-        "flex_direction": "column",
-        "padding": {
-          "unit": "px",
-          "top": "0",
-          "right": "0",
-          "bottom": "0",
-          "left": "0",
-          "isLinked": true
-        }
-      },
-      "elements": [
-        {
-          "id": "w00014",
-          "elType": "widget",
-          "widgetType": "medexos-contact-details",
-          "settings": {
-            "layout": "cta_band",
-            "kicker": "Feel free to send us a request",
-            "heading": "Have a question?\nWe're here to help.",
-            "intro": "Reach our team in Sialkot via WhatsApp, telephone, email, or our structured Contact & Quotation page.",
-            "sub_heading": "Let's talk about your requirements.",
-            "sub_body": "Our team assists with product specifications, approved catalogue PDF requests, and wholesale or distributor quotations.",
-            "show_whatsapp": "yes",
-            "show_address": "yes"
-          },
-          "elements": []
+              "elements": [
+                {
+                  "id": "sec00060",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "css_classes": "mx-contact-cta-intro",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w0005d",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Feel free to send us a request",
+                        "header_size": "span",
+                        "_css_classes": "ref-kicker"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0005e",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Need details on a specific instrument pattern?",
+                        "header_size": "h2",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0005f",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Send us the catalogue reference code or clinical description via WhatsApp, phone, or our Contact page.</p>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "sec00066",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "css_classes": "mx-contact-cta-actions",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w00061",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Let's talk about your requirements.",
+                        "header_size": "h3",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00062",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Share your catalogue item codes, target quantities, or destination market and our team will respond directly.</p>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "sec00065",
+                      "elType": "container",
+                      "isInner": false,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": true
+                        },
+                        "css_classes": "actions mx-native-actions",
+                        "flex_gap": {
+                          "unit": "px",
+                          "size": 0,
+                          "column": "0",
+                          "row": "0",
+                          "isLinked": true
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "w0004c",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "settings": {
+                            "text": "WhatsApp Enquiry",
+                            "link": {
+                              "url": "https://wa.me/923296324928",
+                              "is_external": "on"
+                            },
+                            "_css_classes": "mx-native-button mx-button-navy mx-button-no-arrow"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w00063",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "settings": {
+                            "text": "Contact & Quote",
+                            "link": {
+                              "url": "/contact/"
+                            },
+                            "_css_classes": "mx-native-button mx-button-white"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w00064",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "settings": {
+                            "text": "+92 329 6324928",
+                            "link": {
+                              "url": "tel:+923296324928"
+                            },
+                            "_css_classes": "mx-native-button mx-button-white mx-button-no-arrow"
+                          },
+                          "elements": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     }

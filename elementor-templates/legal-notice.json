@@ -4,7 +4,7 @@
   "type": "page",
   "content": [
     {
-      "id": "sec00003",
+      "id": "sec0000e",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -12,34 +12,268 @@
         "flex_direction": "column",
         "padding": {
           "unit": "px",
-          "top": "44",
-          "right": "44",
-          "bottom": "44",
-          "left": "44",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
           "isLinked": true
         },
-        "background_background": "classic",
-        "background_color": "#FFFFFF"
+        "css_classes": "page-hero mx-native single-col",
+        "flex_gap": {
+          "unit": "px",
+          "size": 0,
+          "column": "0",
+          "row": "0",
+          "isLinked": true
+        },
+        "html_tag": "section"
       },
       "elements": [
         {
-          "id": "w00001",
-          "elType": "widget",
-          "widgetType": "heading",
+          "id": "sec0000d",
+          "elType": "container",
+          "isInner": false,
           "settings": {
-            "title": "Legal Notice",
-            "header_size": "h1"
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "css_classes": "page-hero-copy",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            }
           },
-          "elements": []
+          "elements": [
+            {
+              "id": "w00009",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<nav class=\"breadcrumb\" aria-label=\"Breadcrumb\"><a href=\"/\">Home</a><span aria-hidden=\"true\">/</span><span aria-current=\"page\">Legal Notice</span></nav>",
+                "_css_classes": "mx-native-breadcrumb"
+              },
+              "elements": []
+            },
+            {
+              "id": "w0000a",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Published for staging review",
+                "header_size": "span",
+                "_css_classes": "ref-kicker"
+              },
+              "elements": []
+            },
+            {
+              "id": "w0000b",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Legal Notice",
+                "header_size": "h1",
+                "_css_classes": ""
+              },
+              "elements": []
+            },
+            {
+              "id": "w0000c",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Website publisher identification and legal information for Medexos Surgical Enterprises. Published for staging review; complete the statutory fields below before live deployment.</p>",
+                "_css_classes": "page-hero-lead"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec00012",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        },
+        "css_classes": "subpage-section compact mx-native",
+        "flex_gap": {
+          "unit": "px",
+          "size": 0,
+          "column": "0",
+          "row": "0",
+          "isLinked": true
+        },
+        "html_tag": "section"
+      },
+      "elements": [
+        {
+          "id": "sec00010",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "css_classes": "staging-completion-note",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "w0000f",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<strong>Details to Complete Before Live Deployment</strong><ul><li>Registered legal entity structure (e.g., sole proprietorship, partnership, or private limited company) and official registration number</li><li>Applicable tax, NTN, VAT, or export registration numbers</li><li>Verified chamber of commerce or medical device / regulatory registration identifiers, if applicable</li><li>Approved governing law and dispute resolution / jurisdiction statement</li></ul>",
+                "_css_classes": ""
+              },
+              "elements": []
+            }
+          ]
         },
         {
-          "id": "w00002",
-          "elType": "widget",
-          "widgetType": "text-editor",
+          "id": "sec00011",
+          "elType": "container",
+          "isInner": false,
           "settings": {
-            "editor": "<p>Website publisher identification and legal information for Medexos Surgical Enterprises. Published for staging review; complete the statutory fields below before live deployment.</p><div class=\"staging-completion-note\"><strong>Details to Complete Before Live Deployment</strong><ul><li>Registered legal entity structure (e.g., sole proprietorship, partnership, or private limited company) and official registration number</li><li>Applicable tax, NTN, VAT, or export registration numbers</li><li>Verified chamber of commerce or medical device / regulatory registration identifiers, if applicable</li><li>Approved governing law and dispute resolution / jurisdiction statement</li></ul></div><h2>1. Publisher &amp; Business Information</h2><p><strong>Medexos Surgical Enterprises</strong><br>Owner: Muhammad Omer<br>Head Marala Road, Kotli Loharan, Sialkot – 51220, Pakistan<br>Telephone / WhatsApp: +92 329 6324928<br>Email: info@medexossurgical.com</p><h2>2. Company Registration &amp; Tax Identifiers</h2><p>Legal entity structure, company registration number, NTN / sales tax / export registration identifiers, and any applicable regulatory licensing references must be inserted here once confirmed.</p><h2>3. Liability for Content &amp; External Links</h2><p>Website information is prepared carefully for clinical and B2B procurement reference. External links (such as WhatsApp, Instagram, and LinkedIn) lead to third-party services outside the control of Medexos Surgical Enterprises.</p><h2>4. Intellectual Property</h2><p>Texts, product catalogues, technical illustrations, and Medexos brand marks remain the property of Medexos Surgical Enterprises or their respective rights holders.</p>"
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "css_classes": "legal-doc",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            },
+            "html_tag": "article"
           },
-          "elements": []
+          "elements": [
+            {
+              "id": "w00001",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "1. Publisher &amp; Business Information",
+                "header_size": "h2",
+                "_css_classes": ""
+              },
+              "elements": []
+            },
+            {
+              "id": "w00002",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p><strong>Medexos Surgical Enterprises</strong><br>Owner: Muhammad Omer<br>Head Marala Road, Kotli Loharan, Sialkot – 51220, Pakistan<br>Telephone / WhatsApp: +92 329 6324928<br>Email: info@medexossurgical.com</p>",
+                "_css_classes": ""
+              },
+              "elements": []
+            },
+            {
+              "id": "w00003",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "2. Company Registration &amp; Tax Identifiers",
+                "header_size": "h2",
+                "_css_classes": ""
+              },
+              "elements": []
+            },
+            {
+              "id": "w00004",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Legal entity structure, company registration number, NTN / sales tax / export registration identifiers, and any applicable regulatory licensing references must be inserted here once confirmed.</p>",
+                "_css_classes": ""
+              },
+              "elements": []
+            },
+            {
+              "id": "w00005",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "3. Liability for Content &amp; External Links",
+                "header_size": "h2",
+                "_css_classes": ""
+              },
+              "elements": []
+            },
+            {
+              "id": "w00006",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Website information is prepared carefully for clinical and B2B procurement reference. External links (such as WhatsApp, Instagram, and LinkedIn) lead to third-party services outside the control of Medexos Surgical Enterprises.</p>",
+                "_css_classes": ""
+              },
+              "elements": []
+            },
+            {
+              "id": "w00007",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "4. Intellectual Property",
+                "header_size": "h2",
+                "_css_classes": ""
+              },
+              "elements": []
+            },
+            {
+              "id": "w00008",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Texts, product catalogues, technical illustrations, and Medexos brand marks remain the property of Medexos Surgical Enterprises or their respective rights holders.</p>",
+                "_css_classes": ""
+              },
+              "elements": []
+            }
+          ]
         }
       ]
     }

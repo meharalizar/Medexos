@@ -136,13 +136,48 @@ function medexos_core_clean_header_value($value) {
 }
 
 /**
+ * Logs a mail delivery failure without exposing private visitor details (emails).
+ *
+ * @param string   $context Short identifier (e.g. catalogue slug or contact).
+ * @param string[] $errors  Captured wp_mail_failed error messages.
+ */
+function medexos_core_log_mail_failure($context, $errors = array()) {
+	$clean_context = sanitize_key((string) $context);
+	$sanitized     = array();
+	foreach ((array) $errors as $msg) {
+		$msg = preg_replace('/[^\s<>@,;:"\']+@[^\s<>@,;:"\']+/', '[redacted-email]', (string) $msg);
+		$msg = trim(preg_replace('/\s+/', ' ', (string) $msg));
+		if ($msg !== '') {
+			$sanitized[] = substr($msg, 0, 200);
+		}
+	}
+	$detail = !empty($sanitized) ? implode(' | ', $sanitized) : 'wp_mail() returned false';
+	error_log('Medexos mail failure [' . $clean_context . ']: ' . $detail);
+}
+
+/**
+ * Replaces the default "WordPress" sender name with Medexos Surgical Enterprises
+ * while preserving any custom sender name configured by an SMTP plugin.
+ *
+ * @param string $name Current From name.
+ * @return string
+ */
+function medexos_core_mail_from_name($name) {
+	if (trim((string) $name) === '' || strcasecmp(trim((string) $name), 'WordPress') === 0) {
+		$profile = medexos_core_business_profile();
+		return !empty($profile['name']) ? $profile['name'] : 'Medexos Surgical Enterprises';
+	}
+	return $name;
+}
+
+/**
  * Renders the single-catalogue request form & cover layout: [medexos_catalogue id="..."]
  *
  * @param array<string, string> $atts Shortcode attributes.
  * @return string
  */
 function medexos_core_render_catalogue_shortcode($atts) {
-	$a   = shortcode_atts(array('id' => '', 'layout' => 'full'), $atts);
+	$a   = shortcode_atts(array('id' => '', 'layout' => 'full', 'submit_label' => '', 'form_heading' => '', 'form_intro' => ''), $atts);
 	$all = medexos_catalogues();
 	$id  = sanitize_key((string) $a['id']);
 
@@ -191,12 +226,12 @@ function medexos_core_render_catalogue_shortcode($atts) {
 		</div>
 
 		<div>
-			<h2><?php esc_html_e('Request the catalogue PDF', 'medexos'); ?></h2>
-			<p><?php esc_html_e('Submit your details below and we will email the approved PDF download link for this catalogue automatically.', 'medexos'); ?></p>
+			<h2><?php echo esc_html($a['form_heading'] ?: __('Request the catalogue PDF', 'medexos')); ?></h2>
+			<p><?php echo esc_html($a['form_intro'] ?: __('Submit your details and we will email a link to this catalogue’s viewer.', 'medexos')); ?></p>
 
 			<?php if ($state === 'sent') : ?>
 				<p class="notice notice-ok" role="status">
-					<?php esc_html_e('Thank you. Your catalogue request was submitted and the approved PDF link has been emailed to you. Please check your inbox and spam folder.', 'medexos'); ?>
+					<?php esc_html_e('Thank you. Your catalogue request was submitted and the catalogue viewer link has been emailed to you. Please check your inbox and spam folder.', 'medexos'); ?>
 				</p>
 			<?php elseif ($state === 'rate_limited') : ?>
 				<p class="notice notice-err" role="alert">
@@ -258,7 +293,7 @@ function medexos_core_render_catalogue_shortcode($atts) {
 				</p>
 
 				<div class="actions">
-					<button type="submit"><?php esc_html_e('Email Me the Catalogue PDF', 'medexos'); ?></button>
+					<button type="submit"><?php echo esc_html($a['submit_label'] ?: __('Email Me the Catalogue PDF', 'medexos')); ?></button>
 					<a class="button white" href="<?php echo esc_url($quote_url); ?>"><?php esc_html_e('Request Quote Instead', 'medexos'); ?></a>
 				</div>
 			</form>
@@ -306,17 +341,20 @@ function medexos_core_handle_catalogue_request() {
 		$redirect_with('error');
 	}
 
-	$rl_key = medexos_core_rate_limit_key('cat');
+	$rl_key = medexos_core_rate_limit_key('cat_' . $id);
 	if (get_transient($rl_key)) {
 		$redirect_with('rate_limited');
 	}
 	set_transient($rl_key, 1, 60);
 
-	// Server-side approved PDF lookup only.
-	$pdf_url   = medexos_core_get_approved_pdf_url($id);
+	// Resolve both destinations from the approved catalogue key.
+	$viewer_url = medexos_core_catalogue_viewer_url($id);
+	$pdf_url    = medexos_core_get_approved_pdf_url($id);
 	$recipient = medexos_core_get_recipient_email();
 
-	if ($pdf_url === '' || !is_email($recipient)) {
+	if ($viewer_url === '' || $pdf_url === '' || !is_email($recipient)) {
+		delete_transient($rl_key);
+		medexos_core_log_mail_failure('catalogue_' . $id, array('Missing public viewer page, approved PDF URL or valid recipient email.'));
 		$redirect_with('mail_error');
 	}
 
@@ -330,29 +368,22 @@ function medexos_core_handle_catalogue_request() {
 	};
 
 	add_action('wp_mail_failed', $capture_fail);
+	add_filter('wp_mail_from_name', 'medexos_core_mail_from_name');
 
 	$clean_title = medexos_core_clean_header_value($item['title']);
 	$clean_email = medexos_core_clean_header_value($email);
 
-	// 1. Send approved PDF link to requester.
-	$requester_subject = 'Your Medexos Surgical Catalogue: ' . $clean_title;
-	$requester_body    = sprintf(
-		"Hello %s,\n\nThank you for requesting the %s catalogue from %s.\n\nDownload your approved PDF catalogue here:\n%s\n\nCatalogue Reference Series: %s\n\nTo request a written wholesale quotation, bulk pricing, or product documentation, reply to this email or message us on WhatsApp at %s.\n\nBest regards,\n%s\n%s, %s - %s, %s\n%s",
-		$name,
-		$item['title'],
-		$profile['name'],
-		$pdf_url,
-		$item['code_series'],
-		$profile['phone'],
-		$profile['name'],
-		$profile['address_line'],
-		$profile['city'],
-		$profile['postal_code'],
-		$profile['country'],
-		$profile['url']
-	);
+	// Administrator wording is plain text. The only hyperlink is generated here.
+	$requester_subject = medexos_core_clean_header_value(get_option('medexos_catalogue_subject') ?: __('Your Medexos Surgical Catalogue', 'medexos')) . ': ' . $clean_title;
+	$intro = get_option('medexos_catalogue_intro') ?: __('Thank you for requesting a Medexos catalogue. Use the link below to view the catalogue and open its PDF.', 'medexos');
+	$link_label = get_option('medexos_catalogue_link_label') ?: __('Open catalogue viewer', 'medexos');
+	$requester_body = '<p>' . sprintf(esc_html__('Hello %s,', 'medexos'), esc_html($name)) . '</p>'
+		. '<p>' . nl2br(esc_html($intro)) . '</p>'
+		. '<p><a href="' . esc_url($viewer_url) . '">' . esc_html($link_label . ' — ' . $item['title']) . '</a></p>'
+		. '<p>' . esc_html__('For pricing or product documentation, reply to this email.', 'medexos') . '</p>';
+
 	$requester_headers = array(
-		'Content-Type: text/plain; charset=UTF-8',
+		'Content-Type: text/html; charset=UTF-8',
 		'Reply-To: ' . medexos_core_clean_header_value($profile['name'] . ' <' . $recipient . '>'),
 	);
 	$ok_requester = wp_mail($email, $requester_subject, $requester_body, $requester_headers);
@@ -360,10 +391,10 @@ function medexos_core_handle_catalogue_request() {
 	// 2. Send separate enquiry notification to Medexos inbox.
 	$admin_subject = 'Catalogue Request [' . $id . ']: ' . $clean_title;
 	$admin_body    = sprintf(
-		"New Medexos catalogue request received:\n\nCatalogue: %s (%s)\nApproved PDF Sent: %s\n\nName: %s\nEmail: %s\nCompany: %s\nCountry: %s\n\nMessage:\n%s\n",
+		"New Medexos catalogue request received:\n\nCatalogue: %s (%s)\nCatalogue Viewer Sent: %s\n\nName: %s\nEmail: %s\nCompany: %s\nCountry: %s\n\nMessage:\n%s\n",
 		$item['title'],
 		$id,
-		$pdf_url,
+		$viewer_url,
 		$name,
 		$email,
 		$company !== '' ? $company : '(not provided)',
@@ -376,12 +407,19 @@ function medexos_core_handle_catalogue_request() {
 	);
 	$ok_admin = wp_mail($recipient, $admin_subject, $admin_body, $admin_headers);
 
+	remove_filter('wp_mail_from_name', 'medexos_core_mail_from_name');
 	remove_action('wp_mail_failed', $capture_fail);
 
 	if (!$ok_requester || !$ok_admin || !empty($mail_errors)) {
-		if (defined('WP_DEBUG') && WP_DEBUG && !empty($mail_errors)) {
-			error_log('Medexos catalogue mail failure (' . $id . '): ' . implode(' | ', $mail_errors));
+		delete_transient($rl_key);
+		$status_flags = array();
+		if (!$ok_requester) {
+			$status_flags[] = 'requester_failed';
 		}
+		if (!$ok_admin) {
+			$status_flags[] = 'admin_failed';
+		}
+		medexos_core_log_mail_failure('catalogue_' . $id, array_merge($status_flags, $mail_errors));
 		$redirect_with('mail_error');
 	}
 
@@ -396,7 +434,8 @@ add_action('admin_post_medexos_core_catalogue_request', 'medexos_core_handle_cat
  *
  * @return string
  */
-function medexos_core_render_contact_form_shortcode() {
+function medexos_core_render_contact_form_shortcode($settings = array()) {
+	$settings = is_array($settings) ? $settings : array();
 	$all          = medexos_catalogues();
 	$profile      = medexos_core_business_profile();
 	$state        = isset($_GET['contact_status']) ? sanitize_key(wp_unslash($_GET['contact_status'])) : '';
@@ -495,8 +534,8 @@ function medexos_core_render_contact_form_shortcode() {
 				</div>
 			</div>
 
-			<label for="c-message"><?php esc_html_e('Catalogue References, Quantities & Requirements *', 'medexos'); ?></label>
-			<textarea id="c-message" name="message" maxlength="3000" required placeholder="<?php esc_attr_e('Share item codes, quantities, target destination, or documentation needed...', 'medexos'); ?>"></textarea>
+			<label for="c-message"><?php echo esc_html($settings['message_label'] ?? __('Catalogue References, Quantities & Requirements *', 'medexos')); ?></label>
+			<textarea id="c-message" name="message" maxlength="3000" required placeholder="<?php echo esc_attr($settings['message_placeholder'] ?? __('Share item codes, quantities, target destination, or documentation needed...', 'medexos')); ?>"></textarea>
 
 			<p>
 				<label class="check">
@@ -508,7 +547,7 @@ function medexos_core_render_contact_form_shortcode() {
 				</label>
 			</p>
 
-			<button type="submit"><?php esc_html_e('Send Enquiry', 'medexos'); ?></button>
+			<button type="submit"><?php echo esc_html($settings['submit_label'] ?? __('Send Enquiry', 'medexos')); ?></button>
 		</form>
 	</div>
 	<?php
@@ -539,14 +578,17 @@ function medexos_core_handle_contact_submit() {
 	}
 
 	$enquiry_type = sanitize_key(wp_unslash($_POST['enquiry_type'] ?? 'general'));
-	$cat_slug     = sanitize_key(wp_unslash($_POST['catalogue'] ?? ''));
-	$name         = sanitize_text_field(wp_unslash($_POST['name'] ?? ''));
-	$email        = sanitize_email(wp_unslash($_POST['email'] ?? ''));
-	$company      = sanitize_text_field(wp_unslash($_POST['company'] ?? ''));
-	$country      = sanitize_text_field(wp_unslash($_POST['country'] ?? ''));
-	$message      = sanitize_textarea_field(wp_unslash($_POST['message'] ?? ''));
+	if (!in_array($enquiry_type, array('general', 'quote', 'distributor', 'documentation'), true)) {
+		$enquiry_type = 'general';
+	}
+	$cat_slug = sanitize_key(wp_unslash($_POST['catalogue'] ?? ''));
+	$name     = sanitize_text_field(wp_unslash($_POST['name'] ?? ''));
+	$email    = sanitize_email(wp_unslash($_POST['email'] ?? ''));
+	$company  = sanitize_text_field(wp_unslash($_POST['company'] ?? ''));
+	$country  = sanitize_text_field(wp_unslash($_POST['country'] ?? ''));
+	$message  = sanitize_textarea_field(wp_unslash($_POST['message'] ?? ''));
 
-	if ($name === '' || !is_email($email) || $country === '' || $message === '' || strlen($message) > 3000) {
+	if ($name === '' || strlen($name) > 100 || !is_email($email) || $country === '' || $message === '' || strlen($message) > 3000) {
 		$redirect_with('error');
 	}
 
@@ -558,6 +600,8 @@ function medexos_core_handle_contact_submit() {
 
 	$recipient = medexos_core_get_recipient_email();
 	if (!is_email($recipient)) {
+		delete_transient($rl_key);
+		medexos_core_log_mail_failure('contact_' . $enquiry_type, array('Missing valid recipient email.'));
 		$redirect_with('mail_error');
 	}
 
@@ -578,8 +622,23 @@ function medexos_core_handle_contact_submit() {
 		'Reply-To: ' . medexos_core_clean_header_value($name . ' <' . $email . '>'),
 	);
 
+	$mail_errors  = array();
+	$capture_fail = function ($wp_error) use (&$mail_errors) {
+		if (is_wp_error($wp_error)) {
+			$mail_errors[] = $wp_error->get_error_message();
+		}
+	};
+	add_action('wp_mail_failed', $capture_fail);
+	add_filter('wp_mail_from_name', 'medexos_core_mail_from_name');
+
 	$ok = wp_mail($recipient, $subject, $body, $headers);
-	if (!$ok) {
+
+	remove_filter('wp_mail_from_name', 'medexos_core_mail_from_name');
+	remove_action('wp_mail_failed', $capture_fail);
+
+	if (!$ok || !empty($mail_errors)) {
+		delete_transient($rl_key);
+		medexos_core_log_mail_failure('contact_' . $enquiry_type, $mail_errors);
 		$redirect_with('mail_error');
 	}
 
@@ -643,11 +702,15 @@ function medexos_core_render_admin_screen() {
 		if (is_email($email)) {
 			update_option('medexos_recipient', $email);
 		}
+		foreach (array('subject', 'intro', 'link_label') as $field) {
+			$value = wp_unslash($_POST['catalogue_copy'][$field] ?? '');
+			update_option('medexos_catalogue_' . $field, $field === 'intro' ? sanitize_textarea_field($value) : sanitize_text_field($value));
+		}
 		foreach ($catalogues as $slug => $item) {
 			$raw_url = trim((string) wp_unslash($_POST['url'][$slug] ?? ''));
 			if ($raw_url === '') {
 				delete_option('medexos_pdf_' . $slug);
-			} elseif (wp_http_validate_url($raw_url)) {
+			} elseif (filter_var($raw_url, FILTER_VALIDATE_URL) && in_array(wp_parse_url($raw_url, PHP_URL_SCHEME), array('https', 'http'), true) && !wp_parse_url($raw_url, PHP_URL_USER)) {
 				update_option('medexos_pdf_' . $slug, esc_url_raw($raw_url));
 			}
 		}
@@ -703,7 +766,7 @@ function medexos_core_render_admin_screen() {
 
 		<hr>
 		<h2><?php esc_html_e('2. Server-Side Approved PDF URLs & Enquiry Recipient', 'medexos'); ?></h2>
-		<p><?php esc_html_e('Catalogue requests resolve the PDF link exclusively on the server using the page catalogue slug. Browser-supplied URLs are never accepted. Leave a URL field blank to use the built-in approved Medexos PDF URL shown below.', 'medexos'); ?></p>
+		<p><?php esc_html_e('Catalogue requests resolve the catalogue viewer link exclusively on the server using the page catalogue slug. Browser-supplied URLs are never accepted. Leave a URL field blank to use the built-in approved Medexos PDF URL shown below.', 'medexos'); ?></p>
 		<form method="post">
 			<?php wp_nonce_field('medexos_save_catalogue_settings'); ?>
 			<table class="form-table" role="presentation">
@@ -711,13 +774,19 @@ function medexos_core_render_admin_screen() {
 					<th scope="row"><label for="medexos_recipient"><?php esc_html_e('Enquiry Recipient Email', 'medexos'); ?></label></th>
 					<td><input id="medexos_recipient" class="regular-text" type="email" name="recipient" required value="<?php echo esc_attr(medexos_core_get_recipient_email()); ?>"></td>
 				</tr>
+				<?php foreach (array('subject' => 'Email subject prefix', 'intro' => 'Email introduction', 'link_label' => 'Viewer link label') as $field => $label) : ?>
+					<tr>
+						<th scope="row"><label for="mx_email_<?php echo esc_attr($field); ?>"><?php echo esc_html($label); ?></label></th>
+						<td><textarea class="large-text" rows="2" id="mx_email_<?php echo esc_attr($field); ?>" name="catalogue_copy[<?php echo esc_attr($field); ?>]"><?php echo esc_textarea(get_option('medexos_catalogue_' . $field, '')); ?></textarea></td>
+					</tr>
+				<?php endforeach; ?>
 				<?php foreach ($catalogues as $slug => $item) : ?>
-					<?php $current = medexos_core_get_approved_pdf_url($slug); ?>
+					<?php $current = (string) get_option('medexos_pdf_' . $slug, ''); ?>
 					<tr>
 						<th scope="row"><label for="pdf_<?php echo esc_attr($slug); ?>"><?php echo esc_html($item['title']); ?></label></th>
 						<td>
 							<input id="pdf_<?php echo esc_attr($slug); ?>" class="large-text code" type="url" name="url[<?php echo esc_attr($slug); ?>]" value="<?php echo esc_attr($current); ?>">
-							<p class="description"><?php echo esc_html(sprintf('Slug: %s · Default approved URL: %s', $slug, $item['pdf_url'])); ?></p>
+							<p class="description"><?php echo esc_html(sprintf('Current PDF: %s', medexos_core_get_approved_pdf_url($slug))); ?></p>
 						</td>
 					</tr>
 				<?php endforeach; ?>

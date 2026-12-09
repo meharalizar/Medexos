@@ -191,11 +191,15 @@ add_filter('rank_math/json_ld', function ($data, $jsonld) {
 
 	if (empty($org_node['logo'])) {
 		if (function_exists('medexos_get_logo_urls')) {
-			$logos            = medexos_get_logo_urls();
-			$org_node['logo'] = $logos['desktop'];
+			$logos    = medexos_get_logo_urls();
+			$logo_url = (string) ($logos['desktop'] ?? '');
 		} else {
-			$org_node['logo'] = get_template_directory_uri() . '/assets/logo.png';
+			$logo_url = get_template_directory_uri() . '/assets/logo.png';
 		}
+		if ($logo_url !== '' && strpos($logo_url, 'http') !== 0) {
+			$logo_url = home_url($logo_url);
+		}
+		$org_node['logo'] = $logo_url;
 	}
 
 	$data[$org_key !== null ? $org_key : 'Organization'] = $org_node;

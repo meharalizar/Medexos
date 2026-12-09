@@ -4,111 +4,6 @@
   "type": "page",
   "content": [
     {
-      "id": "sec00002",
-      "elType": "container",
-      "isInner": false,
-      "settings": {
-        "content_width": "full",
-        "flex_direction": "column",
-        "padding": {
-          "unit": "px",
-          "top": "0",
-          "right": "0",
-          "bottom": "0",
-          "left": "0",
-          "isLinked": true
-        }
-      },
-      "elements": [
-        {
-          "id": "w00001",
-          "elType": "widget",
-          "widgetType": "medexos-image-content",
-          "settings": {
-            "variant": "intro_split",
-            "kicker": "Long-Term Distribution Partnerships",
-            "heading": "Grow your regional surgical portfolio with Medexos.",
-            "body_primary": "We collaborate with established medical distributors, surgical dealers, and veterinary implant stockists who value reliable item-code continuity, clear communication, and transparent commercial quoting.",
-            "body_secondary": "Share your target market, customer channels, and priority instrument categories to begin a structured partnership evaluation.",
-            "meta_strip": "Regional Distributors | Veterinary Implants | Recurring Supply Programs",
-            "image": {
-              "id": "",
-              "url": "/wp-content/themes/medexos-surgical/assets/b2b-consultant.jpg"
-            },
-            "image_alt": "Medexos B2B partnership consultation",
-            "primary_btn_text": "Start a Partnership Enquiry",
-            "primary_btn_link": {
-              "url": "/contact/?enquiry=distributor"
-            },
-            "primary_btn_style": "navy",
-            "secondary_btn_text": "Read Distributor Guide",
-            "secondary_btn_link": {
-              "url": "/surgical-instrument-distributor-guide/"
-            }
-          },
-          "elements": []
-        }
-      ]
-    },
-    {
-      "id": "sec00008",
-      "elType": "container",
-      "isInner": false,
-      "settings": {
-        "content_width": "full",
-        "flex_direction": "column",
-        "padding": {
-          "unit": "px",
-          "top": "0",
-          "right": "0",
-          "bottom": "0",
-          "left": "0",
-          "isLinked": true
-        }
-      },
-      "elements": [
-        {
-          "id": "w00007",
-          "elType": "widget",
-          "widgetType": "medexos-procurement-steps",
-          "settings": {
-            "kicker": "Partner Onboarding",
-            "heading": "How Distribution Evaluations Work",
-            "columns": "4",
-            "columns_tablet": "2",
-            "columns_mobile": "1",
-            "steps": [
-              {
-                "_id": "r00003",
-                "step_code": "STAGE 01",
-                "title": "Market & Channel Profile",
-                "description": "Outline the countries, clinical segments, and hospital or vet networks you serve."
-              },
-              {
-                "_id": "r00004",
-                "step_code": "STAGE 02",
-                "title": "Priority Catalogue Shortlist",
-                "description": "Choose initial high-demand ranges from our seven specialty catalogues."
-              },
-              {
-                "_id": "r00005",
-                "step_code": "STAGE 03",
-                "title": "Commercial & Sample Review",
-                "description": "Align on evaluation items, pricing tiers, packaging, and documentation scope."
-              },
-              {
-                "_id": "r00006",
-                "step_code": "STAGE 04",
-                "title": "Ongoing Supply Cadence",
-                "description": "Establish repeatable replenishment schedules with direct Sialkot account support."
-              }
-            ]
-          },
-          "elements": []
-        }
-      ]
-    },
-    {
       "id": "sec0000a",
       "elType": "container",
       "isInner": false,
@@ -122,30 +17,401 @@
           "bottom": "0",
           "left": "0",
           "isLinked": true
-        }
+        },
+        "css_classes": "page-hero mx-native",
+        "flex_gap": {
+          "unit": "px",
+          "size": 0,
+          "column": "0",
+          "row": "0",
+          "isLinked": true
+        },
+        "html_tag": "section"
       },
       "elements": [
         {
+          "id": "sec00008",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "css_classes": "page-hero-copy",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "w00003",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<nav class=\"breadcrumb\" aria-label=\"Breadcrumb\"><a href=\"/\">Home</a><span aria-hidden=\"true\">/</span><a href=\"/for-b2b-sales/\">For B2B / Sales</a><span aria-hidden=\"true\">/</span><span aria-current=\"page\">B2B Partnerships</span></nav>",
+                "_css_classes": "mx-native-breadcrumb"
+              },
+              "elements": []
+            },
+            {
+              "id": "w00004",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "B2B Partnerships",
+                "header_size": "span",
+                "_css_classes": "ref-kicker"
+              },
+              "elements": []
+            },
+            {
+              "id": "w00005",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Start a commercial distribution partnership with Medexos.",
+                "header_size": "h1",
+                "_css_classes": ""
+              },
+              "elements": []
+            },
+            {
+              "id": "w00006",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>A direct, focused entry point for regional surgical distributors, importers, and procurement partners evaluating Medexos Surgical Enterprises for recurring instrument and veterinary implant supply.</p>",
+                "_css_classes": "page-hero-lead"
+              },
+              "elements": []
+            },
+            {
+              "id": "sec00007",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "actions mx-native-actions",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "w00001",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Request partnership review",
+                    "link": {
+                      "url": "/contact/?enquiry=partnership"
+                    },
+                    "_css_classes": "mx-native-button mx-button-navy"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00002",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "WhatsApp Enquiry",
+                    "link": {
+                      "url": "https://wa.me/923296324928",
+                      "is_external": "on"
+                    },
+                    "_css_classes": "mx-native-button mx-button-white mx-button-no-arrow"
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        },
+        {
           "id": "w00009",
           "elType": "widget",
-          "widgetType": "medexos-catalogue-grid",
+          "widgetType": "image",
           "settings": {
-            "kicker": "Explore our portfolio",
-            "heading": "Our catalogues.",
-            "intro": "Open any of our seven dedicated catalogue pages to inspect verified product groupings, request the approved PDF catalogue by email, or submit a quotation request.",
-            "show_hub_button": "yes",
-            "columns": "3",
-            "columns_tablet": "2",
-            "columns_mobile": "1",
-            "show_edition_meta": "yes",
-            "cta_label": "View catalogue & request PDF"
+            "image": {
+              "id": "",
+              "url": "/wp-content/themes/medexos-surgical/assets/b2b-consultant.jpg",
+              "alt": "Medical equipment B2B consultant in a surgical instruments showroom"
+            },
+            "image_size": "full",
+            "_css_classes": "page-hero-media"
           },
           "elements": []
         }
       ]
     },
     {
-      "id": "sec0000c",
+      "id": "sec00018",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        },
+        "css_classes": "subpage-section mx-native",
+        "flex_gap": {
+          "unit": "px",
+          "size": 0,
+          "column": "0",
+          "row": "0",
+          "isLinked": true
+        },
+        "html_tag": "section"
+      },
+      "elements": [
+        {
+          "id": "sec00017",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "css_classes": "two-col-grid",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "sec0000e",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "surface-card",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "w0000b",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Why partner with Medexos",
+                    "header_size": "span",
+                    "_css_classes": "ref-kicker"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0000c",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Direct manufacturer access across seven product lines.",
+                    "header_size": "h3",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0000d",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<ul class=\"checks\"><li>Single point of contact in Sialkot for quotes, catalogues, and documentation</li><li>Seven complete specialty PDFs spanning human surgical &amp; veterinary orthopedic ranges</li><li>Transparent item-code quoting for repeat distributor stock orders</li><li>Direct WhatsApp, telephone, and email follow-up</li></ul>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "sec00016",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "surface-card soft",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "w0000f",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "What to share first",
+                    "header_size": "span",
+                    "_css_classes": "ref-kicker"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00010",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Introduce your market and priority ranges.",
+                    "header_size": "h3",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00011",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Include your company name, country/region, priority Medexos catalogues, and estimated initial order scope. Our commercial team will respond directly with catalogue access and next steps.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "sec00015",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "css_classes": "actions mx-native-actions actions-bottom",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w00012",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Open Contact Form",
+                        "link": {
+                          "url": "/contact/?enquiry=partnership"
+                        },
+                        "_css_classes": "mx-native-button mx-button-navy"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00013",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "For B2B / Sales",
+                        "link": {
+                          "url": "/for-b2b-sales/"
+                        },
+                        "_css_classes": "mx-native-button mx-button-white"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00014",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Product Portfolio",
+                        "link": {
+                          "url": "/portfolio/"
+                        },
+                        "_css_classes": "mx-native-button mx-button-white"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec0001a",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -162,20 +428,234 @@
       },
       "elements": [
         {
-          "id": "w0000b",
-          "elType": "widget",
-          "widgetType": "medexos-contact-details",
+          "id": "sec00038",
+          "elType": "container",
+          "isInner": false,
           "settings": {
-            "layout": "cta_band",
-            "kicker": "Feel free to send us a request",
-            "heading": "Have a question?\nWe're here to help.",
-            "intro": "Reach our team in Sialkot via WhatsApp, telephone, email, or our structured Contact & Quotation page.",
-            "sub_heading": "Let's talk about your requirements.",
-            "sub_body": "Our team assists with product specifications, approved catalogue PDF requests, and wholesale or distributor quotations.",
-            "show_whatsapp": "yes",
-            "show_address": "yes"
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "css_classes": "ref-contact mx-native",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            },
+            "html_tag": "section",
+            "_element_id": "contact"
           },
-          "elements": []
+          "elements": [
+            {
+              "id": "sec00037",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "ref-contact-panel",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "sec00030",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "css_classes": "mx-contact-cta-intro",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w0002d",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Feel free to send us a request",
+                        "header_size": "span",
+                        "_css_classes": "ref-kicker"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0002e",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Ready to evaluate a Medexos distribution partnership?",
+                        "header_size": "h2",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0002f",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Message our team on WhatsApp or send a structured partnership enquiry on the Contact page.</p>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "sec00036",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "css_classes": "mx-contact-cta-actions",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w00031",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Let's talk about your requirements.",
+                        "header_size": "h3",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00032",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Share your catalogue item codes, target quantities, or destination market and our team will respond directly.</p>",
+                        "_css_classes": ""
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "sec00035",
+                      "elType": "container",
+                      "isInner": false,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": true
+                        },
+                        "css_classes": "actions mx-native-actions",
+                        "flex_gap": {
+                          "unit": "px",
+                          "size": 0,
+                          "column": "0",
+                          "row": "0",
+                          "isLinked": true
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "w0001c",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "settings": {
+                            "text": "WhatsApp Enquiry",
+                            "link": {
+                              "url": "https://wa.me/923296324928",
+                              "is_external": "on"
+                            },
+                            "_css_classes": "mx-native-button mx-button-navy mx-button-no-arrow"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w00033",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "settings": {
+                            "text": "Contact & Quote",
+                            "link": {
+                              "url": "/contact/"
+                            },
+                            "_css_classes": "mx-native-button mx-button-white"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w00034",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "settings": {
+                            "text": "+92 329 6324928",
+                            "link": {
+                              "url": "tel:+923296324928"
+                            },
+                            "_css_classes": "mx-native-button mx-button-white mx-button-no-arrow"
+                          },
+                          "elements": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     }

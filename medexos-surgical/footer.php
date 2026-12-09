@@ -14,6 +14,10 @@ if (!defined('ABSPATH')) {
 </main>
 
 <?php
+if (!medexos_render_assigned_layout('quality')) {
+	get_template_part('inc/prefooter-credentials');
+}
+
 if (!medexos_render_assigned_layout('footer')) {
 	echo medexos_render_footer_component(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 }

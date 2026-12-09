@@ -10,7 +10,7 @@ if (!defined('ABSPATH')) {
 
 get_header();
 
-$has_cat_sidebar = medexos_is_catalogue_context() && is_active_sidebar('medexos-catalogue-sidebar');
+$has_cat_sidebar = medexos_is_catalogue_context() && medexos_sidebar_has_real_widgets('medexos-catalogue-sidebar');
 if ($has_cat_sidebar) :
 	?>
 	<div class="mx-catalogue-with-sidebar">

@@ -85,7 +85,7 @@ class Medexos_Widget_Catalogue_Grid extends Widget_Base {
 		$this->add_responsive_control('columns', array(
 			'label'          => __('Columns', 'medexos'),
 			'type'           => Controls_Manager::SELECT,
-			'default'        => '3',
+			'default'        => '4',
 			'tablet_default' => '2',
 			'mobile_default' => '1',
 			'options'        => array(
@@ -103,7 +103,7 @@ class Medexos_Widget_Catalogue_Grid extends Widget_Base {
 			'label'        => __('Show Edition Label on Cards', 'medexos'),
 			'type'         => Controls_Manager::SWITCHER,
 			'return_value' => 'yes',
-			'default'      => 'yes',
+			'default'      => 'no',
 		));
 
 		$this->add_control('cta_label', array(
@@ -170,9 +170,9 @@ class Medexos_Widget_Catalogue_Grid extends Widget_Base {
 			if (function_exists('medexos_render_catalogues_grid')) {
 				echo medexos_render_catalogues_grid(array( // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 					'slugs'     => !empty($s['selected_catalogues']) && is_array($s['selected_catalogues']) ? $s['selected_catalogues'] : array(),
-					'columns'   => absint($s['columns'] ?? 3),
+					'columns'   => absint($s['columns'] ?? 4),
 					'cta_label' => (string) ($s['cta_label'] ?? __('View catalogue & request PDF', 'medexos')),
-					'show_meta' => ($s['show_edition_meta'] ?? 'yes') === 'yes',
+					'show_meta' => ($s['show_edition_meta'] ?? 'no') === 'yes',
 				));
 			}
 			?>

@@ -1,88 +1,49 @@
-# Medexos Surgical — Integrated WordPress Release & Staging Setup Guide
+# Medexos Surgical 2.0.9 staging setup
 
-> **Release Version**: `2.0.1` · **Theme & Core Author**: Ali Zar · **Target**: WordPress Staging (do not deploy straight to live without completing the staging checklist and pending legal/asset items below).
+The two installable packages are [Medexos Surgical](dist/medexos-surgical.zip) and [Medexos Core](dist/medexos-core.zip). Core is a regular WordPress plugin. Elementor Free is required for the editable demo. Rank Math Free is optional and activates the SEO integration.
 
----
+## Fresh WordPress site
 
-## Release Deliverables
+1. In **Appearance → Themes → Add New → Upload Theme**, upload `medexos-surgical.zip` and activate it.
+2. In **Plugins → Add New → Upload Plugin**, upload `medexos-core.zip` and activate it. Install and activate **Elementor Website Builder (Free)**.
+3. Open **Appearance → Medexos Setup**. Review the preview and choose **Dry run** to see the page and layout plan.
+4. Click **Import Demo** and keep the screen open until it finishes. If the page closes or a request fails, return to Medexos Setup and click **Resume import**. The importer saves its progress after each record and resumes using the original replacement choice.
+5. Use **View website** to check the demo. Setup installs 29 pages, nine reusable blocks, three shared layouts, primary and footer menus, a static homepage and the privacy page on a fresh WordPress installation. Forms and media references come from the packaged demo. Images are served from the installed theme and plugin, so installation creates no extra Media Library attachments.
+6. Set up transactional SMTP and test receipt before using public forms. Review the legal text and replace the document placeholders before any live launch.
 
-| Deliverable | Path | Purpose |
-|---|---|---|
-| Installable WordPress Theme ZIP | `dist/medexos-surgical.zip` | Medexos Surgical v2.0.1 theme with Appearance → Medexos Theme Options, Header/Footer Layout Manager, Footer Columns 1–4 + Catalogue Sidebar widgets, buying guides excluded from header/footer menus, bundled MU-plugin setup action, `medexos-homepage-hero-clean.png`, and Contact page staging visuals. |
-| Standalone Medexos Core MU-Plugin ZIP | `dist/medexos-mu-plugins.zip` | Must-use loader (`medexos-mu-loader.php`) + `medexos-core/`: 10 custom Elementor Free widgets (including DOPPKON-aligned Contact hero card, Muhammad Omer portrait/intro with separate Medexos logo, and visual placeholder map/address layouts), Shared Layouts CPT, server-side 7-catalogue PDF delivery, Rank Math Free integration, and repeatable Existing-Site Updater. |
-| WordPress Pages Import (WXR 1.2) | `dist/medexos-pages-import.xml` | Primary import containing all **22 published staging pages** (including published Legal Notice, Privacy Policy, and Terms & Conditions with explicit missing-detail notes), **9 Reusable Blocks**, and **2 Shared Layouts**, built with Medexos Elementor widgets + Rank Math metadata. |
-| Theme Options JSON (Standalone) | `dist/medexos-theme-options.json` | Validated Theme Options payload for Appearance → Medexos Theme Options → Export / Import JSON (kept separate from Pages XML). |
-| Reusable Blocks Bundle | `reusable-blocks/*.json` & `dist/medexos-reusable-blocks.zip` | 9 ready-to-insert editable block copies (`hero`, `about`, `for-professionals`, `b2b`, `catalogue-grid`, `catalogue-request`, `contact`, `header`, `footer`). |
-| Canonical Catalogue URL Map | `dist/catalogue-links.json` | Exact 7-slug-to-approved-PDF URL mapping used server-side by email delivery. |
-| Commercial Keyword Map | `KEYWORD-MAP.md` | One primary commercial keyword per catalogue/commercial page, supporting variants, and transparent `Unverified` volume/KD notes. |
-| Page Inventory & Pending Items | `PAGE-MAP.md` | Full 22-page route map, Contact visual placeholder list, and legal details required before live launch. |
+The regular Core ZIP contains all seven PDFs and the PDF.js viewer. Allow at least 32 MiB per uploaded file and a larger POST limit, with a writable WordPress upload and install directory. The shared host must serve static PDF, JavaScript module (.mjs) and WASM assets from the plugin directory. If WordPress displays an upload-size or file permission error, use your hosting panel or hosting support to adjust the limit or permissions.
 
----
+## Existing site and legacy plugin migration
 
-## Path A — Fresh WordPress Staging Installation
+1. Make a full database and files backup on staging. Keep copies of the installed theme and old plugin files.
+2. Use the same dashboard upload screens to upload the 2.0.9 theme and regular Core ZIPs. Choose **Replace current with uploaded** for each installed package and verify both remain active. Keep Elementor Free active. Have the host remove the old Medexos MU loader from the must-use plugin directory after taking the backup. Deactivate the legacy Medexos Catalogue Requests and Medexos SEO under **Plugins**, if present. Install or activate the regular Core ZIP. Core displays a notice and leaves conflicting plugins in place until an administrator resolves the conflict.
+3. Run **Appearance → Medexos Setup → Dry run** with replacement unchecked. The importer keeps populated pages, Elementor data, shared layouts, menus, homepage settings, recipient settings, and editorial changes by default. It creates missing demo records. The default also keeps already-imported form widget settings. Existing site menu assignments and theme options stay under administrator control.
+4. To bring selected changes into an edited site, import into a separate staging copy and copy the desired Elementor containers into the existing pages. To replace the matching editorial layouts in bulk, use a backed-up staging copy, select **Replace content and Elementor layouts of matching records in place**, run the dry run, then explicitly confirm the import. Matching posts retain their IDs, slugs, and existing publication status. Review all content before publication.
+5. **Tools → Medexos Release Updater** remains available for page and layout updates with its own dry run and rollback. It does not assign site menus or homepage settings.
 
-1. **Install Prerequisites**: Activate **Elementor (Free)** and **Rank Math SEO (Free)** (keep Rank Math Free as the sole SEO plugin).
-2. **Install the Theme**: Go to **Appearance → Themes → Add New → Upload Theme**, upload `dist/medexos-surgical.zip`, and click **Activate**.
-3. **Install Medexos Core (MU-Plugin)**:
-   - *Option 1 (Admin UI if host allows file writes)*: Open **Appearance → Medexos MU Setup**, review the filesystem permission table, and click **Install Medexos MU-Plugin Now**.
-   - *Option 2 (Manual / Managed Hosting)*: Upload and extract `dist/medexos-mu-plugins.zip` directly into `wp-content/mu-plugins/` so `wp-content/mu-plugins/medexos-mu-loader.php` and `wp-content/mu-plugins/medexos-core/` sit at the root of `mu-plugins/`. Confirm it appears under **Plugins → Must-Use**.
-4. **Import All 22 Pages, 9 Reusable Blocks & 2 Shared Layouts**:
-   - Go to **Tools → Import → WordPress → Run Importer** and upload `dist/medexos-pages-import.xml`.
-   - Assign author, check **Download and import file attachments** if prompted, and complete import.
-   - Open **Elementor → Tools → Regenerate CSS & Data** and click **Regenerate Files & Data**.
-5. **Finalize Site Settings**:
-   - **Settings → Reading**: Set **Your homepage displays** to **A static page** → Homepage: **Home**.
-   - **Settings → Permalinks**: Set to **Post name** (`/%postname%/`) and save.
-   - **Appearance → Medexos Theme Options**: Review Branding, Header, Contact/WhatsApp, Homepage Hero (`medexos-homepage-hero-clean.png` is pre-set), Footer, and Header & Footer Layouts (or import `dist/medexos-theme-options.json` via the Export / Import JSON tab).
-   - **Appearance → Menus**: Optionally create a custom menu and assign it to **Primary navigation (Desktop)** (or leave unassigned to use the built-in Medexos dropdown menu).
-   - **Appearance → Widgets**: Optionally populate **Footer Columns 1–4** and **Catalogue Sidebar** using the four native Medexos widgets (empty areas stay hidden automatically).
+## Header and footer editing
 
----
+- Open **Appearance → Medexos Setup → Edit Header / Edit Footer** for the published layouts assigned globally. **Edit Quality Layout** opens the shared Quality cards. The layout selectors and optional Home and catalogue overrides are under **Appearance → Medexos Theme Options → Header & Footer Layouts**.
+- In Elementor, the header widget controls the navigation selection, top bar, social icons, catalogue and WhatsApp buttons, sticky behavior, background colours, plus responsive logo width, bar padding and menu typography. Theme Options controls the actual logo files, global palette, global fonts, contact values and button details. Widget settings override the corresponding Theme Options toggles on an assigned layout.
+- Use **Appearance → Menus** to edit the primary and footer links, and optionally assign a separate mobile menu. Use **Appearance → Widgets** for custom footer columns. The Elementor footer widget controls default column count, summary, copyright, contact visibility, background, responsive column spacing and link typography.
+- The shared layouts are editable Elementor Free containers with Medexos header/footer widgets. Their internal navigation and footer markup remains widget-driven. Arbitrary drag-and-drop editing of individual header rows, per-breakpoint element reordering, and the Flatsome UX Builder are outside this release.
 
-## Path B — Updating an Existing Medexos Site (Zero Duplicates)
+## Quality artwork
 
-1. **Back Up First**: Take a full database + `wp-content/` snapshot via your hosting panel or backup plugin before touching staging.
-2. **Upgrade Theme & Medexos Core**:
-   - Upload `dist/medexos-surgical.zip` under **Appearance → Themes → Add New → Upload Theme** (replace current with uploaded). Existing `medexos_theme_options` and Customizer `medexos_whatsapp_number` settings are preserved and migrated non-destructively.
-   - Install/update `medexos-mu-plugins.zip` into `wp-content/mu-plugins/` (or use **Appearance → Medexos MU Setup**).
-   - Deactivate any legacy standalone `medexos-catalogue-requests` or `medexos-seo` plugins once Medexos Core MU is active.
-3. **Run the Repeatable Release Updater**:
-   - Open **Tools → Medexos Release Updater** (or run `wp medexos update-site --dry-run --publish-legal` via WP-CLI).
-   - Keep **Publish Legal Notice, Privacy Policy, and Terms and Conditions on staging if currently Draft** checked for this staging release (all other existing page statuses remain preserved).
-   - Click **1. Preview Changes (Dry Run)** to inspect every slug match (`update_in_place` / `update_and_publish` vs. `create`) and confirm existing page IDs and URLs will be preserved.
-   - Leave **Overwrite existing Rank Math SEO fields** unchecked to preserve administrator overrides.
-   - Click **2. Apply In-Place Update Now**. The updater automatically saves a pre-update backup snapshot before modifying any page, resolves target-site media references without assuming source-site IDs, updates matched pages/blocks/layouts in place, and clears Elementor CSS cache.
-   - **Idempotency**: Running the updater a second time updates in place with **zero duplicate pages, blocks, layouts, or media**.
-4. **Rollback Procedure**:
-   - For immediate page/meta rollback, click **Restore Pre-Update Snapshot (Rollback)** on **Tools → Medexos Release Updater** (or run `wp medexos update-site --rollback`).
-   - For full site rollback, restore the hosting database + `wp-content/` backup taken in Step 1.
+Open **Appearance → Medexos Setup → Edit Quality Layout**. Each card has its own Elementor Image widget. Select it, choose a file from Media Library and update the page. On an existing site, the default import keeps your assigned layout and its images. Copy the revised image widgets from a fresh staging import or replace them directly in the assigned layout.
 
----
+The release uses the supplied CE artwork and sourced SIMAP and SCCI graphics. ISO 9001, ISO 13485 and FDA / cGMP use editorial illustrations.
 
-## Reusable Blocks vs. Shared Layouts
+The supplied ISO 9001 and ISO 13485 graphics use ISO organization branding and do not name an issuing certification body. The project handoff calls for the certification body's permitted artwork. The supplied FDA/cGMP artwork says “Crafted in our FDA Registered Facility.” The project documentation does not verify that claim for a named Medexos facility. The imported layout therefore retains the editorial illustrations for all three cards. To replace them, use the assigned layout once you have the current certificates and mark-use terms, or verifiable facility registration details and wording suitable for the documented status.
 
-- **Reusable Blocks** (`Templates → Saved Templates` & `reusable-blocks/*.json`): Inserted into pages as **independent editable copies**. Editing a copy on one page does not alter other pages.
-- **Shared Layouts** (`Medexos Layouts` CPT, assigned in **Appearance → Medexos Theme Options → Header & Footer Layouts**): Single source of truth for Global Header, Global Footer, and optional Home / Catalogue overrides. Editing a Shared Layout updates every assigned location automatically while enforcing strictly one header and one footer per page.
+## Forms and mail
 
----
+Contact and quotation share the editable **Medexos Enquiry & Quotation Form** widget. Catalogue request pages contain the **Medexos Request Catalogue Form** widget with the correct range selected. The importer creates a separate published viewer page for each range. On existing sites, run the default import after the upgrade to add any missing viewer pages before visitors request catalogues. Viewer pages are excluded from the demo menus. The enquiry recipient is configurable in **Tools → Medexos Catalogue & SEO**. Enter an authorized address and save. The same screen lets administrators edit the visitor email subject prefix, introduction, link label and individual PDF URL overrides. Blank overrides use the packaged files. A cross-origin override that does not permit inline access can still be opened using the viewer’s fallback link. Edit the form heading, introduction and submit label or the viewer height and PDF link label in Elementor. SMTP credentials belong in the host's secure SMTP plugin settings.
 
-## WordPress Mail & SMTP Configuration (Catalogue Delivery)
+Use an authenticated WordPress mail transport and an authorized From address. Submit a staging test for each catalogue and verify that the visitor receives the approved clickable viewer-page link with zero attachments and that Medexos receives the separate notification. Test both general and catalogue-related quotation enquiries and check the relevant inboxes. Local mail capture checks message construction and WordPress-level failure handling.
 
-1. Install an authenticated SMTP plugin (such as **WP Mail SMTP** or **FluentSMTP**) configured for `info@medexossurgical.com` with valid SPF, DKIM, and DMARC records on `medexossurgical.com`.
-2. Open **Tools → Medexos Catalogue & SEO**:
-   - Confirm the **Enquiry Recipient Email** (`info@medexossurgical.com`).
-   - Verify all 7 server-side approved PDF URLs (read strictly on the server from the validated catalogue slug—visitor form input can never specify or override a PDF URL).
-   - Run **3. Staging SMTP Delivery Test** and verify inbox delivery.
-3. Built-in safeguards on catalogue and contact forms: WordPress nonce verification, hidden honeypot trap, HMAC-signed minimum submission elapsed check, IP-scoped transient rate limiting (60s), header-injection CR/LF stripping, and clear user-facing error / rate-limit / mail-failure notices.
+Viewer pages and their PDFs have public, shareable URLs. The request form emails the viewer address, and it does not grant or restrict access.
 
----
+## Rollback
 
-## Staging Acceptance Checklist
-
-- [ ] Install `dist/medexos-surgical.zip` and `dist/medexos-mu-plugins.zip` on staging; confirm `Author: Ali Zar` and zero fatal errors with Elementor both active and temporarily deactivated.
-- [ ] Import `dist/medexos-pages-import.xml` (fresh site) or run **Tools → Medexos Release Updater** twice (existing site) and verify zero duplicate pages, blocks, or media.
-- [ ] Open Home, Contact, Portfolio, and a Catalogue page in **Elementor Free** and confirm all **Medexos Surgical** custom widgets load cleanly with no missing widgets.
-- [ ] Change a setting in **Appearance → Medexos Theme Options** (e.g., WhatsApp label or phone) and confirm global propagation across header, footer, and widgets; test JSON export/import round-trip.
-- [ ] Test Shared Header / Footer assignment and verify strictly one header and one footer render on Home, Portfolio, and Catalogue pages.
-- [ ] Inspect `<script type="application/ld+json">` and meta tags with **Rank Math Free** active; confirm no duplicate JSON-LD and no fabricated offers/ratings/certifications.
-- [ ] Submit all 7 commercial catalogue request forms on staging and verify each requester receives the exact matching PDF URL from `dist/catalogue-links.json` and `info@medexossurgical.com` receives the separate enquiry alert.
+Use **Appearance → Medexos Setup → Roll back demo** to restore the most recent demo run's saved pages and settings and move newly created demo pages to Trash. It removes the menus created for that run. Back up later edits before rolling back. For changes made through **Tools → Medexos Release Updater**, use that screen's snapshot rollback instead. Restore the full hosting snapshot when reverting files or changes outside the recorded demo run.

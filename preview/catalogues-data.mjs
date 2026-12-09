@@ -173,7 +173,7 @@ export const CATALOGUES = [
 		pdfFile: 'Laryngoscope-Catalogue.pdf',
 		pdfUrl: 'https://medexossurgical.com/wp-content/uploads/2026/11/Laryngoscope-Catalogue.pdf',
 		coverFile: 'laryngoscopes.jpg',
-		editionMeta: 'Diagnostic & Airway edition',
+		editionMeta: '14-page edition',
 		codeSeries: 'MLY-100 to MLY-700',
 		focusKeyword: 'fiber optic laryngoscopes supplier',
 		seoTitle: 'Fiber Optic Laryngoscopes Supplier & Bulk Catalogue | Medexos',
@@ -242,7 +242,7 @@ export const CATALOGUES = [
 		pdfFile: 'Liposuction-Cannulas-Accessories-Catalogue.pdf',
 		pdfUrl: 'https://medexossurgical.com/wp-content/uploads/2026/11/Liposuction-Cannulas-Accessories-Catalogue.pdf',
 		coverFile: 'liposuction-cannulas-accessories.jpg',
-		editionMeta: '38-page edition',
+		editionMeta: '43-page edition',
 		codeSeries: 'MLC-01 to MLC-206+',
 		focusKeyword: 'liposuction cannulas wholesale supplier',
 		seoTitle: 'Liposuction Cannulas Wholesale Supplier & Catalogue | Medexos',
@@ -251,7 +251,7 @@ export const CATALOGUES = [
 		summary:
 			'Tumescent infiltration cannulas, Stevens and Cobra suction/harvesting cannulas, fixed power-grip and threaded handles, and Luer Lock, Super Luer Lock, Threaded, and 60cc Smart Hub connectors.',
 		commercialIntro:
-			'Spanning 38 pages of MLC-series reference codes, the Medexos Liposuction Cannulas & Accessories catalogue supports aesthetic surgery clinics, body-contouring suppliers, and medical distributors. Buyers can match exact cannula diameters (1.0 mm to 4.0 mm), working lengths (4 cm to 35 cm), port geometries, and hub systems—including Luer Lock, Super Luer Lock, Threaded Hub, and 60cc Smart Hub connectors.',
+			'The 43-page Medexos Liposuction Cannulas & Accessories PDF includes MLC-series references for aesthetic surgery clinics, body-contouring suppliers, and medical distributors. Buyers can match exact cannula diameters (1.0 mm to 4.0 mm), working lengths (4 cm to 35 cm), port geometries, and hub systems—including Luer Lock, Super Luer Lock, Threaded Hub, and 60cc Smart Hub connectors.',
 		groups: [
 			{
 				code: 'Hub Systems',

@@ -10,11 +10,21 @@ if (!defined('ABSPATH')) {
 	exit;
 }
 
-define('MEDEXOS_THEME_VERSION', '2.0.1');
+define('MEDEXOS_THEME_VERSION', '2.0.9');
 
 require_once get_template_directory() . '/inc/theme-options.php';
 require_once get_template_directory() . '/inc/widgets.php';
-require_once get_template_directory() . '/inc/mu-installer.php';
+add_action('admin_menu', function () {
+	add_theme_page('Medexos Setup', 'Medexos Setup', 'manage_options', 'medexos-setup', function () {
+		if (function_exists('medexos_demo_screen')) {
+			medexos_demo_screen();
+			return;
+		}
+		echo '<div class="wrap"><h1>Medexos Setup</h1><p>' . esc_html(defined('MEDEXOS_CORE_CONFLICT')
+			? MEDEXOS_CORE_CONFLICT
+			: __('Upload and activate the regular Medexos Core ZIP under Plugins → Add New → Upload Plugin. Then return here to import the demo.', 'medexos')) . '</p></div>';
+	});
+});
 
 add_action('after_setup_theme', function () {
 	add_theme_support('title-tag');
@@ -196,18 +206,68 @@ function medexos_is_active_slug($slugs) {
  * @return bool
  */
 function medexos_uses_page_builder() {
-	if (is_page_template('templates/elementor-full-width.php')) {
-		return true;
+	$post_id = get_queried_object_id();
+
+	// If the static homepage relies on Medexos Elementor widgets but Medexos Core MU is not loaded,
+	// fall back to front-page.php so the homepage never renders blank.
+	if ($post_id && is_front_page() && !defined('MEDEXOS_MU_CORE_LOADED')) {
+		$raw_el = (string) get_post_meta($post_id, '_elementor_data', true);
+		if ($raw_el !== '' && strpos($raw_el, '"widgetType":"medexos-') !== false) {
+			return false;
+		}
 	}
 
-	$post_id = get_queried_object_id();
 	if (!$post_id || !did_action('elementor/loaded')) {
 		return false;
 	}
 
 	$document = \Elementor\Plugin::$instance->documents->get($post_id);
 
-	return $document && $document->is_built_with_elementor();
+	return $document && $document->is_built_with_elementor() && !empty($document->get_elements_data());
+}
+
+/**
+ * Checks whether a registered sidebar contains user-configured widgets rather than
+ * only WordPress's auto-migrated default starter blocks (Search, Recent Posts,
+ * Recent Comments, Archives, Categories).
+ *
+ * @param string $sidebar_id Registered sidebar ID.
+ * @return bool
+ */
+function medexos_sidebar_has_real_widgets($sidebar_id) {
+	if (!is_active_sidebar($sidebar_id)) {
+		return false;
+	}
+
+	$sidebars = wp_get_sidebars_widgets();
+	$widgets  = isset($sidebars[$sidebar_id]) && is_array($sidebars[$sidebar_id]) ? $sidebars[$sidebar_id] : array();
+	if (empty($widgets)) {
+		return false;
+	}
+
+	$block_widgets = (array) get_option('widget_block', array());
+	foreach ($widgets as $widget_id) {
+		if (strpos((string) $widget_id, 'block-') !== 0) {
+			return true;
+		}
+		$num = (int) substr((string) $widget_id, 6);
+		if (!isset($block_widgets[$num]['content'])) {
+			continue;
+		}
+		$content = trim((string) $block_widgets[$num]['content']);
+		$is_wp_starter = (
+			strpos($content, '<!-- wp:archives') !== false ||
+			strpos($content, '<!-- wp:categories') !== false ||
+			strpos($content, '<!-- wp:latest-posts') !== false ||
+			strpos($content, '<!-- wp:latest-comments') !== false ||
+			strpos($content, '<!-- wp:search') !== false
+		);
+		if (!$is_wp_starter) {
+			return true;
+		}
+	}
+
+	return false;
 }
 
 /**
@@ -407,12 +467,22 @@ function medexos_render_header_component($overrides = array()) {
 						'container'  => false,
 						'menu_class' => 'nav',
 					));
-				} elseif (has_nav_menu('primary')) {
+				} elseif (has_nav_menu('primary') || has_nav_menu('mobile')) {
+					$use_mobile_menu = has_nav_menu('mobile') && get_nav_menu_locations()['mobile'] !== (get_nav_menu_locations()['primary'] ?? 0);
 					wp_nav_menu(array(
 						'theme_location' => 'primary',
 						'container'      => false,
-						'menu_class'     => 'nav',
+						'menu_class'     => $use_mobile_menu ? 'nav mx-desktop-menu' : 'nav',
+						'fallback_cb'    => false,
 					));
+					if ($use_mobile_menu) {
+						wp_nav_menu(array(
+							'theme_location' => 'mobile',
+							'container'      => false,
+							'menu_class'     => 'nav mx-mobile-menu',
+							'fallback_cb'    => false,
+						));
+					}
 				} else {
 					$home_active           = medexos_is_active_slug(array(''));
 					$about_active          = medexos_is_active_slug(array('who-we-are'));
@@ -526,12 +596,12 @@ function medexos_render_footer_component($overrides = array()) {
 	$privacy_url      = get_privacy_policy_url() ? get_privacy_policy_url() : medexos_published_page_url('privacy-policy');
 	$terms_url        = medexos_published_page_url('terms-and-conditions');
 
-	// Detect active footer widget areas (1–4) and hide empty ones automatically.
+	// Detect active footer widget areas (1–4) and hide empty ones (or unmodified WP starter widgets) automatically.
 	$active_sidebars = array();
 	if ($use_widget_areas) {
 		for ($i = 1; $i <= 4; $i++) {
 			$sid = 'medexos-footer-' . $i;
-			if (is_active_sidebar($sid)) {
+			if (medexos_sidebar_has_real_widgets($sid)) {
 				$active_sidebars[] = $sid;
 			}
 		}
@@ -580,6 +650,9 @@ function medexos_render_footer_component($overrides = array()) {
 
 				<div>
 					<p class="footer-heading"><?php esc_html_e('Company', 'medexos'); ?></p>
+					<?php if (has_nav_menu('footer')) :
+						wp_nav_menu(array('theme_location' => 'footer', 'container' => false, 'menu_class' => 'footer-links', 'depth' => 1, 'fallback_cb' => false));
+					else : ?>
 					<ul class="footer-links">
 						<li><a href="<?php echo esc_url(home_url('/')); ?>"><?php esc_html_e('Home', 'medexos'); ?></a></li>
 						<li><a href="<?php echo esc_url(medexos_page_url('who-we-are')); ?>"><?php esc_html_e('About Medexos', 'medexos'); ?></a></li>
@@ -587,6 +660,7 @@ function medexos_render_footer_component($overrides = array()) {
 						<li><a href="<?php echo esc_url(medexos_catalogue_downloads_url()); ?>"><?php echo esc_html($opts['catalogue_btn_label']); ?></a></li>
 						<li><a href="<?php echo esc_url(medexos_page_url('contact')); ?>"><?php esc_html_e('Contact', 'medexos'); ?></a></li>
 					</ul>
+					<?php endif; ?>
 				</div>
 
 				<?php if ($grid_cols >= 3) : ?>
@@ -656,9 +730,9 @@ function medexos_render_catalogues_grid($args = array()) {
 	$items       = medexos_items();
 	$arrow       = medexos_arrow_icon_svg();
 	$contact_url = medexos_page_url('contact');
-	$columns     = !empty($args['columns']) ? absint($args['columns']) : 3;
+	$columns     = !empty($args['columns']) ? absint($args['columns']) : 4;
 	$cta_label   = !empty($args['cta_label']) ? (string) $args['cta_label'] : __('View catalogue & request PDF', 'medexos');
-	$show_meta   = !isset($args['show_meta']) || !empty($args['show_meta']);
+	$show_meta   = !empty($args['show_meta']);
 	$filter_slug = !empty($args['slugs']) && is_array($args['slugs']) ? array_map('sanitize_key', $args['slugs']) : array();
 
 	if (!empty($filter_slug) && !empty($items)) {

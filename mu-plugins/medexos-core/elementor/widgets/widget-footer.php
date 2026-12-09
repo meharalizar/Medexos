@@ -94,6 +94,17 @@ class Medexos_Widget_Footer extends Widget_Base {
 			),
 		));
 
+		$this->add_responsive_control('column_gap', array(
+			'label' => __('Column spacing', 'medexos'),
+			'type' => Controls_Manager::SLIDER,
+			'size_units' => array('px'),
+			'selectors' => array('{{WRAPPER}} .footer-inner' => 'gap: {{SIZE}}{{UNIT}};'),
+		));
+		$this->add_group_control(\Elementor\Group_Control_Typography::get_type(), array(
+			'name' => 'links_typography',
+			'selector' => '{{WRAPPER}} .footer-links a',
+		));
+
 		$this->end_controls_section();
 	}
 

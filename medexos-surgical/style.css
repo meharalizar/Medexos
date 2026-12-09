@@ -2,7 +2,7 @@
 Theme Name: Medexos Surgical
 Author: Ali Zar
 Description: Integrated surgical instruments theme for Medexos Surgical Enterprises with Theme Options, Header/Footer Layout Manager, native Medexos widgets, Elementor Free custom widget support, and verified catalogue delivery.
-Version: 2.0.1
+Version: 2.0.9
 Requires at least: 6.0
 Tested up to: 6.7
 Requires PHP: 7.4
@@ -254,7 +254,7 @@ img {
 	object-position: left center;
 }
 
-#primary-nav {
+.mx-primary-nav {
 	display: flex;
 	align-items: center;
 }
@@ -657,7 +657,7 @@ img {
 		font-size: 0.875rem;
 	}
 
-	#primary-nav {
+	.mx-primary-nav {
 		order: 4;
 		flex-basis: 100%;
 		display: none;
@@ -666,7 +666,7 @@ img {
 		margin-top: 2px;
 	}
 
-	#primary-nav.open {
+	.mx-primary-nav.open {
 		display: block;
 	}
 
@@ -805,7 +805,6 @@ img {
 		font-size: 0.9rem;
 	}
 
-	#primary-nav,
 	.mx-primary-nav {
 		order: 4;
 	}
@@ -973,4 +972,244 @@ img {
 		transition-duration: 0.01ms !important;
 		animation-duration: 0.01ms !important;
 	}
+}
+
+/* Quality standards & memberships logo-card strip (Medexos navy / white / crimson). */
+.mx-credentials {
+	background: var(--mx-surface-tint, #f3f7fc);
+	color: var(--mx-navy-deep, #062c48);
+	border-top: 3px solid var(--mx-crimson, #a3192a);
+	border-bottom: 1px solid var(--mx-border-strong, rgba(7, 70, 107, 0.18));
+}
+.mx-credentials__inner {
+	max-width: 1220px;
+	padding: 2.25rem 1.25rem;
+	margin: 0 auto;
+}
+.mx-credentials__head {
+	text-align: center;
+	margin-bottom: 1.5rem;
+}
+.mx-credentials__kicker {
+	display: inline-block;
+	font-family: var(--mx-font-display, sans-serif);
+	font-size: 0.72rem;
+	font-weight: 700;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+	color: var(--mx-crimson, #a3192a);
+	margin-bottom: 0.35rem;
+}
+.mx-credentials h2 {
+	margin: 0;
+	font-family: var(--mx-font-display, sans-serif);
+	font-size: 1.4rem;
+	font-weight: 700;
+	color: var(--mx-navy-deep, #062c48);
+	line-height: 1.25;
+}
+.mx-credentials ul.mx-credentials__grid {
+	display: grid;
+	grid-template-columns: repeat(6, minmax(0, 1fr));
+	gap: 0.875rem;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	align-items: stretch;
+}
+.mx-credentials__card {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: flex-start;
+	gap: 0.35rem;
+	height: 100%;
+	text-align: center;
+	background: var(--mx-white, #ffffff);
+	border: 1px solid var(--mx-border-strong, rgba(7, 70, 107, 0.18));
+	border-top: 3px solid var(--mx-navy, #07466b);
+	border-radius: var(--mx-radius, 6px);
+	padding: 1.1rem 0.7rem 1rem;
+	box-shadow: var(--mx-shadow, 0 10px 28px rgba(7, 48, 84, 0.06));
+	line-height: 1.3;
+	transition: transform 0.18s ease, box-shadow 0.18s ease, border-top-color 0.18s ease;
+}
+.mx-credentials__card:hover {
+	transform: translateY(-2px);
+	box-shadow: var(--mx-shadow-lift, 0 18px 38px rgba(7, 48, 84, 0.10));
+	border-top-color: var(--mx-crimson, #a3192a);
+}
+.mx-credentials__logo-stage {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 100%;
+	height: 62px;
+	margin-bottom: 0.25rem;
+	flex-shrink: 0;
+}
+.mx-credentials__img {
+	display: block;
+	max-width: 140px;
+	max-height: 56px;
+	width: auto;
+	height: auto;
+	object-fit: contain;
+}
+.mx-credentials__img--ce {
+	max-width: 78px;
+	max-height: 55px;
+	aspect-ratio: 284 / 200;
+}
+.mx-credentials__label {
+	font-family: var(--mx-font-display, sans-serif);
+	font-weight: 700;
+	font-size: 0.92rem;
+	color: var(--mx-navy-deep, #062c48);
+}
+.mx-credentials__scope {
+	color: var(--mx-muted, #4b5c6e);
+	font-size: 0.74rem;
+}
+@media (max-width: 1023px) {
+	.mx-credentials ul.mx-credentials__grid {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+}
+@media (max-width: 540px) {
+	.mx-credentials ul.mx-credentials__grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+/* Quality page Documentation Library (6 replaceable document slots) */
+.mx-cert-library {
+	background: var(--mx-surface-tint, #f3f7fc);
+	border: 1px solid var(--mx-border);
+	border-radius: var(--mx-radius);
+	padding: clamp(28px, 4.5vw, 52px);
+}
+.mx-cert-library-head {
+	text-align: center;
+	max-width: 680px;
+	margin: 0 auto 28px;
+}
+.mx-cert-library-head h2 {
+	margin: 10px 0 12px;
+	font-size: clamp(1.65rem, 2.5vw, 2.1rem);
+	color: var(--mx-navy-deep);
+}
+.mx-cert-library-head p {
+	margin: 0;
+	font-size: 0.96rem;
+	color: var(--mx-muted);
+}
+.mx-cert-grid {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 18px;
+	align-items: stretch;
+}
+.mx-cert-card {
+	background: var(--mx-white);
+	border: 1px solid var(--mx-border);
+	border-top: 3px solid var(--mx-navy);
+	border-radius: var(--mx-radius);
+	box-shadow: var(--mx-shadow);
+	padding: 18px 16px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	text-align: center;
+	gap: 10px;
+	height: 100%;
+}
+.mx-cert-card img {
+	display: block;
+	width: 100%;
+	max-width: 220px;
+	height: auto;
+	aspect-ratio: 300 / 390;
+	object-fit: contain;
+	border-radius: 4px;
+}
+.mx-cert-card h3 {
+	margin: 4px 0 0;
+	font-size: 1.02rem;
+	color: var(--mx-navy-deep);
+}
+.mx-cert-card p {
+	margin: 0;
+	font-size: 0.86rem;
+	color: var(--mx-muted);
+}
+@media (max-width: 960px) {
+	.mx-cert-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+@media (max-width: 600px) {
+	.mx-cert-grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+/* Keep the imported six-card row aligned on existing and fresh installs. */
+body .medexos-shared-quality .elementor-element-qgrid01.e-con {
+	display: grid;
+	grid-template-columns: repeat(6, minmax(0, 1fr));
+	gap: clamp(10px, 1.1vw, 16px);
+	align-items: stretch;
+}
+
+body .medexos-shared-quality .elementor-element-qgrid01.e-con > .e-con {
+	width: 100%;
+	min-width: 0;
+	height: 100%;
+	justify-content: flex-start;
+	transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+body .medexos-shared-quality .elementor-element-qgrid01.e-con > .e-con:hover {
+	transform: translateY(-2px);
+	box-shadow: var(--mx-shadow-lift, 0 18px 38px rgba(7, 48, 84, 0.10));
+	border-top-color: var(--mx-crimson, #a3192a);
+}
+
+.medexos-shared-quality .elementor-element-qgrid01 .elementor-widget-image {
+	width: 100%;
+	min-height: 62px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.medexos-shared-quality .elementor-element-qgrid01 .elementor-widget-image img {
+	max-width: min(100%, 140px);
+	max-height: 56px;
+	width: auto;
+	height: auto;
+	object-fit: contain;
+	object-position: center;
+}
+
+@media (max-width: 1023px) {
+	body .medexos-shared-quality .elementor-element-qgrid01.e-con {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 540px) {
+	body .medexos-shared-quality .elementor-element-qgrid01.e-con {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+/* Optional mobile menu uses the same responsive header and controls. */
+.mx-primary-nav .mx-mobile-menu {
+	display: none;
+}
+@media (max-width: 1040px) {
+	.mx-primary-nav .mx-desktop-menu { display: none; }
+	.mx-primary-nav .mx-mobile-menu { display: flex; }
 }

@@ -21,32 +21,179 @@
       },
       "elements": [
         {
-          "id": "w00001",
-          "elType": "widget",
-          "widgetType": "medexos-image-content",
+          "id": "sec0000d",
+          "elType": "container",
+          "isInner": false,
           "settings": {
-            "variant": "intro_split",
-            "kicker": "What we do",
-            "heading": "Our dedication is to surgical instrumentation.",
-            "body_primary": "Medexos Surgical Enterprises supplies surgical instruments and veterinary orthopedic implants across seven dedicated catalogue lines. We work directly with clinical buyers, hospital procurement teams, and international distributors to review item codes, materials, and supply requirements.",
-            "body_secondary": "From individual specialty catalogues to ongoing wholesale, bulk order, and private-label discussions, our team in Sialkot is ready to assist.",
-            "meta_strip": "7 Specialty Catalogues | Human & Veterinary Ranges | Wholesale & B2B Supply",
-            "image": {
-              "id": "",
-              "url": "/wp-content/themes/medexos-surgical/assets/manufacturing-precision.jpg"
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
             },
-            "image_alt": "Precision CNC manufacturing, technical blueprint, and finished Medexos surgical instruments",
-            "primary_btn_text": "For professionals",
-            "primary_btn_link": {
-              "url": "/for-professionals/"
+            "css_classes": "ref-intro mx-native",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
             },
-            "primary_btn_style": "navy",
-            "secondary_btn_text": "For B2B / Sales",
-            "secondary_btn_link": {
-              "url": "/for-b2b-sales/"
-            }
+            "html_tag": "section"
           },
-          "elements": []
+          "elements": [
+            {
+              "id": "w0000b",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "id": "",
+                  "url": "/wp-content/themes/medexos-surgical/assets/manufacturing-precision.jpg",
+                  "alt": "Precision CNC manufacturing, technical blueprint, and finished Medexos surgical instruments"
+                },
+                "image_size": "full",
+                "_css_classes": "intro-visual"
+              },
+              "elements": []
+            },
+            {
+              "id": "sec0000c",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "css_classes": "mx-intro-copy",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "w00003",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "What we do",
+                    "header_size": "span",
+                    "_css_classes": "ref-kicker"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00004",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Our dedication is to surgical instrumentation.",
+                    "header_size": "h2",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00005",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Medexos Surgical Enterprises supplies surgical instruments and veterinary orthopedic implants across seven dedicated catalogue lines. We work directly with clinical buyers, hospital procurement teams, and international distributors to review item codes, materials, and supply requirements.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00006",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>From individual specialty catalogues to ongoing wholesale, bulk order, and private-label discussions, our team in Sialkot is ready to assist.</p>",
+                    "_css_classes": ""
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w00007",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>7 Specialty Catalogues · Human &amp; Veterinary Ranges · Wholesale &amp; B2B Supply</p>",
+                    "_css_classes": "intro-meta"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "sec0000a",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "css_classes": "actions mx-native-actions",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w00008",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "For professionals",
+                        "link": {
+                          "url": "/for-professionals/"
+                        },
+                        "_css_classes": "mx-native-button mx-button-navy"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w00009",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "For B2B / Sales",
+                        "link": {
+                          "url": "/for-b2b-sales/"
+                        },
+                        "_css_classes": "mx-native-button mx-button-white"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     }
